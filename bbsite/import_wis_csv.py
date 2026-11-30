@@ -88,7 +88,11 @@ def clean(raw, season):
     raw = re.sub(r'\s+', ' ', str(raw)).strip()
     prospect = '(Prospect)' in raw
     name = re.sub(r'\s*\(AAA\)', '', raw.replace('(Prospect)', '')).strip().replace('Unknown Palmer', 'Billy Palmer')
-    keep = prospect or str(season).split('.')[0] == SEASON
+    sn = str(season).split('.')[0]
+    # Rows with a modern Season (e.g. 2026: Matt Gage, Lucas Giolito, Phil Maton, Alan Rangel, Ryan Weiss) are
+    # roster-filler players WIS requires for 25-man rosters. Per Joe: keep them in box scores only -- no season
+    # stats on team pages and no player profiles -- so they are dropped here.
+    keep = prospect or sn == SEASON
     if name in KNOWN: stored = KNOWN[name]
     else:
         first, last = name.rsplit(' ', 1); stored = f"{last}, {first}"
