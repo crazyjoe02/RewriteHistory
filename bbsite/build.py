@@ -1553,6 +1553,7 @@ def main():
         return out
 
     write("leaders/index.html", "leaders_index.html", seasons=seasons)
+    season_qual = {}  # season -> (min AB, min IP) for that season's rate-stat qualifiers
 
     for season in seasons:
         batting_rows = all_batting[season]
@@ -1570,6 +1571,7 @@ def main():
             team_games = max(live_games, default=162)
         min_ab = int(round(3.1 * team_games))
         min_ip = team_games  # 1.0 * team games, B-Ref convention
+        season_qual[season] = (min_ab, min_ip)
 
         _tb_rows = []
         for _r in batting_rows:
@@ -1672,6 +1674,69 @@ def main():
           batting_categories=career_batting_categories,
           pitching_categories=career_pitching_categories,
           min_ab=career_min_ab, min_ip=career_min_ip)
+
+    # --- Single-season leaders ---
+    # One row per player per season (a traded player's stints are combined, like the
+    # bold 2TM rows on player pages), ranked across every loaded season. Rate stats use
+    # each season's own qualifier, so the in-progress season qualifies on games played
+    # so far. Stats from the current season are flagged with an asterisk.
+    current_season = latest_season
+    ss_batting_pool, ss_pitching_pool = [], []
+    for pid, pdata in players.items():
+        for kind, rows_all, totals_fn, pool in (
+                ("bat", pdata["batting"], compute_batting_totals, ss_batting_pool),
+                ("pit", pdata["pitching"], compute_pitching_totals, ss_pitching_pool)):
+            by_season = defaultdict(list)
+            for r in rows_all:
+                by_season[int(r["SN"])].append(r)
+            for sn, grp in by_season.items():
+                if sn not in season_qual:
+                    continue
+                row = dict(totals_fn(grp)) if len(grp) > 1 else dict(grp[0])
+                row["PlayerID"] = pid
+                row["Player"] = pdata["name"]
+                row["LastName"] = pdata["last_name"]
+                row["Teams"] = "/".join(r["Team"] for r in grp)
+                row["Season"] = sn
+                row["Current"] = (sn == current_season)
+                row["_minAB"], row["_minIP"] = season_qual[sn]
+                row["_qualAB"] = float(row.get("AB") or 0) >= row["_minAB"]
+                row["_qualIP"] = float(row.get("IP") or 0) >= row["_minIP"]
+                pool.append(row)
+
+    def ss_top(pool, key, fmt, reverse=True, qual=None, n=10):
+        cand = [r for r in pool if r.get(key) not in (None, "") and (qual is None or r[qual])]
+        cand.sort(key=lambda r: float(r[key]), reverse=reverse)
+        out = []
+        for r in cand[:n]:
+            r2 = dict(r)
+            r2["display"] = fmt.format(float(r[key])) + ("*" if r["Current"] else "")
+            out.append(r2)
+        return out
+
+    ss_batting_categories = [
+        {"label": "AVG", "rows": ss_top(ss_batting_pool, "AVG", "{:.3f}", qual="_qualAB")},
+        {"label": "HR", "rows": ss_top(ss_batting_pool, "HR", "{:.0f}")},
+        {"label": "RBI", "rows": ss_top(ss_batting_pool, "RBI", "{:.0f}")},
+        {"label": "Runs", "rows": ss_top(ss_batting_pool, "R", "{:.0f}")},
+        {"label": "Hits", "rows": ss_top(ss_batting_pool, "H", "{:.0f}")},
+        {"label": "SB", "rows": ss_top(ss_batting_pool, "SB", "{:.0f}")},
+        {"label": "OPS", "rows": ss_top(ss_batting_pool, "OPS", "{:.3f}", qual="_qualAB")},
+        {"label": "WAR", "rows": ss_top(ss_batting_pool, "WAR", "{:.1f}")},
+    ]
+    ss_pitching_categories = [
+        {"label": "Wins", "rows": ss_top(ss_pitching_pool, "W", "{:.0f}")},
+        {"label": "WAR", "rows": ss_top(ss_pitching_pool, "WAR", "{:.1f}")},
+        {"label": "ERA", "rows": ss_top(ss_pitching_pool, "ERA", "{:.2f}", reverse=False, qual="_qualIP")},
+        {"label": "Strikeouts", "rows": ss_top(ss_pitching_pool, "SO", "{:.0f}")},
+        {"label": "Saves", "rows": ss_top(ss_pitching_pool, "SV", "{:.0f}")},
+        {"label": "WHIP", "rows": ss_top(ss_pitching_pool, "WHIP", "{:.2f}", reverse=False, qual="_qualIP")},
+    ]
+    write("leaders/single-season.html", "single_season_leaders.html",
+          batting_categories=ss_batting_categories,
+          pitching_categories=ss_pitching_categories,
+          current_season=current_season,
+          season_qual=[(sn, season_qual[sn][0], season_qual[sn][1]) for sn in seasons if sn in season_qual])
 
     # --- Manager pages ---
     managers = defaultdict(lambda: {"name": None, "seasons": []})
@@ -1871,6 +1936,12 @@ def main():
         "name": "Career Leaders",
         "sub": "All-time totals",
         "url": "leaders/career.html",
+    })
+    search_entries.append({
+        "type": "Leaders",
+        "name": "Single-Season Leaders",
+        "sub": "Best individual seasons",
+        "url": "leaders/single-season.html",
     })
     for season in seasons:
         search_entries.append({

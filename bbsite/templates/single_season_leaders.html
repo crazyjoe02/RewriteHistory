@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Single-Season Leaders{% endblock %}
+{% block breadcrumb %}
+<div class="breadcrumb">
+<a href="{{ root }}index.html">Home</a> &rsaquo;
+<a href="{{ root }}leaders/index.html">League Leaders</a> &rsaquo; Single-Season Leaders
+</div>
+{% endblock %}
+{% block content %}
+<h1 class="page-title">Single-Season Leaders</h1>
+<div class="subtitle">Best individual seasons through the {{ latest_season }} season &middot; National League and American Association combined</div>
+<div class="subtitle">See <a href="{{ root }}war-explained.html">how WAR is calculated</a> on this site. Also see the <a href="{{ root }}leaders/career.html">Career Leaders</a>.</div>
+
+{% macro board(categories) %}
+<div class="league-columns">
+{% for cat in categories %}
+<div>
+    <h3>{{ cat.label }}</h3>
+    <div class="table-wrap">
+    <table class="stats">
+        <thead><tr><th>#</th><th class="left">Player</th><th class="left">Team(s)</th><th>Season</th><th>{{ cat.label }}</th></tr></thead>
+        <tbody>
+        {% for row in cat.rows %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td class="left" data-sort="{{ row.LastName }}"><a href="{{ root }}players/{{ row.PlayerID }}.html">{{ row.Player }}</a></td>
+            <td class="left">{% for t in row.Teams.split('/') %}<a href="{{ root }}teams/{{ t }}/{{ row.Season }}.html">{{ t }}</a>{% if not loop.last %}/{% endif %}{% endfor %}</td>
+            <td><a href="{{ root }}leaders/{{ row.Season }}.html">{{ row.Season }}</a></td>
+            <td>{{ row.display }}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+</div>
+{% endfor %}
+</div>
+{% endmacro %}
+
+<h2 class="section-title">Batting</h2>
+{{ board(batting_categories) }}
+
+<h2 class="section-title">Pitching</h2>
+{{ board(pitching_categories) }}
+
+<div class="standings-note">
+<strong>*</strong> &mdash; Current season ({{ current_season }}); totals update as new games are imported.
+</div>
+<div class="standings-note">
+Rate-stat leaders (AVG, OPS, ERA, WHIP) must meet that season's qualifier: 3.1 at-bats or 1.0 inning pitched per team-game.
+{% for sn, ab, ip in season_qual %}{{ sn }}: {{ ab }} AB / {{ ip }} IP{% if not loop.last %} &middot; {% endif %}{% endfor %}.
+The {{ current_season }} qualifier scales with games played so far.
+</div>
+{% endblock %}
