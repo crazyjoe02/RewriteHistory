@@ -79,6 +79,39 @@ def discover_seasons():
     return sorted(seasons)
 
 
+def precise_rates(row, grp, kind):
+    """Recompute rate stats unrounded from counting stats so leaderboards can show one more
+    decimal place than standard (AVG/OPS 4, ERA/WHIP 3). `row` holds the summed totals,
+    `grp` the per-season/per-team source rows it was built from."""
+    f = lambda k: float(row.get(k) or 0)
+    if kind == "bat" and f("AB") > 0:
+        row["AVG"] = f("H") / f("AB")
+        tb = f("H") + f("2B") + 2 * f("3B") + 3 * f("HR")
+        # 1885 exports have no SF column, but their OBP still counts sac flies:
+        # recover each stint's SF from its stored OBP so OPS matches WIS.
+        sf = 0.0
+        for g in grp:
+            gv = lambda k: float(g.get(k) or 0)
+            if g.get("SF") not in (None, ""):
+                sf += gv("SF")
+            elif gv("OBP") > 0:
+                on = gv("H") + gv("BB") + gv("HBP")
+                sf += max(0, round(on / gv("OBP")) - (gv("AB") + gv("BB") + gv("HBP")))
+        obp_den = f("AB") + f("BB") + f("HBP") + sf
+        obp = (f("H") + f("BB") + f("HBP")) / obp_den if obp_den else 0
+        row["OPS"] = obp + tb / f("AB")
+    if kind == "pit":
+        outs = 0
+        for g in grp:
+            whole, _, frac = str(g.get("IP") or "0").partition(".")
+            outs += int(whole or 0) * 3 + {"": 0, "0": 0, "1": 1, "3": 1, "2": 2, "7": 2}.get(frac[:1], 0)
+        if outs:
+            er = sum(float(g.get("ER") or 0) for g in grp)
+            bbh = sum(float(g.get("BB") or 0) + float(g.get("H") or 0) for g in grp)
+            row["ERA"] = 27 * er / outs
+            row["WHIP"] = 3 * bbh / outs
+
+
 def main():
     # --- Load franchise eras registry ---
     team_eras = load_csv(os.path.join(DATA_DIR, "franchises.csv"))
@@ -1642,6 +1675,7 @@ def main():
             row["Player"] = pdata["name"]
             row["LastName"] = pdata["last_name"]
             row["Teams"] = batting_teams_str
+            precise_rates(row, pdata["batting"], "bat")
             career_batting_pool.append(row)
         if pdata["pitching_career"]:
             row = dict(pdata["pitching_career"])
@@ -1649,25 +1683,26 @@ def main():
             row["Player"] = pdata["name"]
             row["LastName"] = pdata["last_name"]
             row["Teams"] = pitching_teams_str
+            precise_rates(row, pdata["pitching"], "pit")
             career_pitching_pool.append(row)
 
     career_batting_categories = [
-        {"label": "AVG", "rows": fmt_rows(top_n(career_batting_pool, "AVG", min_field="AB", min_value=career_min_ab), "AVG", "{:.3f}")},
+        {"label": "AVG", "rows": fmt_rows(top_n(career_batting_pool, "AVG", min_field="AB", min_value=career_min_ab), "AVG", "{:.4f}")},
         {"label": "HR", "rows": fmt_rows(top_n(career_batting_pool, "HR"), "HR", "{:.0f}")},
         {"label": "RBI", "rows": fmt_rows(top_n(career_batting_pool, "RBI"), "RBI", "{:.0f}")},
         {"label": "Runs", "rows": fmt_rows(top_n(career_batting_pool, "R"), "R", "{:.0f}")},
         {"label": "Hits", "rows": fmt_rows(top_n(career_batting_pool, "H"), "H", "{:.0f}")},
         {"label": "SB", "rows": fmt_rows(top_n(career_batting_pool, "SB"), "SB", "{:.0f}")},
-        {"label": "OPS", "rows": fmt_rows(top_n(career_batting_pool, "OPS", min_field="AB", min_value=career_min_ab), "OPS", "{:.3f}")},
+        {"label": "OPS", "rows": fmt_rows(top_n(career_batting_pool, "OPS", min_field="AB", min_value=career_min_ab), "OPS", "{:.4f}")},
         {"label": "WAR", "rows": fmt_rows(top_n(career_batting_pool, "WAR"), "WAR", "{:.1f}")},
     ]
     career_pitching_categories = [
         {"label": "Wins", "rows": fmt_rows(top_n(career_pitching_pool, "W"), "W", "{:.0f}")},
         {"label": "WAR", "rows": fmt_rows(top_n(career_pitching_pool, "WAR"), "WAR", "{:.1f}")},
-        {"label": "ERA", "rows": fmt_rows(top_n(career_pitching_pool, "ERA", reverse=False, min_field="IP", min_value=career_min_ip), "ERA", "{:.2f}")},
+        {"label": "ERA", "rows": fmt_rows(top_n(career_pitching_pool, "ERA", reverse=False, min_field="IP", min_value=career_min_ip), "ERA", "{:.3f}")},
         {"label": "Strikeouts", "rows": fmt_rows(top_n(career_pitching_pool, "SO"), "SO", "{:.0f}")},
         {"label": "Saves", "rows": fmt_rows(top_n(career_pitching_pool, "SV"), "SV", "{:.0f}")},
-        {"label": "WHIP", "rows": fmt_rows(top_n(career_pitching_pool, "WHIP", reverse=False, min_field="IP", min_value=career_min_ip), "WHIP", "{:.2f}")},
+        {"label": "WHIP", "rows": fmt_rows(top_n(career_pitching_pool, "WHIP", reverse=False, min_field="IP", min_value=career_min_ip), "WHIP", "{:.3f}")},
     ]
 
     write("leaders/career.html", "career_leaders.html",
@@ -1701,6 +1736,7 @@ def main():
                 row["Current"] = (sn == current_season)
                 row["_minAB"], row["_minIP"] = season_qual[sn]
                 row["_qualAB"] = float(row.get("AB") or 0) >= row["_minAB"]
+                precise_rates(row, grp, kind)
                 row["_qualIP"] = float(row.get("IP") or 0) >= row["_minIP"]
                 pool.append(row)
 
@@ -1715,22 +1751,22 @@ def main():
         return out
 
     ss_batting_categories = [
-        {"label": "AVG", "rows": ss_top(ss_batting_pool, "AVG", "{:.3f}", qual="_qualAB")},
+        {"label": "AVG", "rows": ss_top(ss_batting_pool, "AVG", "{:.4f}", qual="_qualAB")},
         {"label": "HR", "rows": ss_top(ss_batting_pool, "HR", "{:.0f}")},
         {"label": "RBI", "rows": ss_top(ss_batting_pool, "RBI", "{:.0f}")},
         {"label": "Runs", "rows": ss_top(ss_batting_pool, "R", "{:.0f}")},
         {"label": "Hits", "rows": ss_top(ss_batting_pool, "H", "{:.0f}")},
         {"label": "SB", "rows": ss_top(ss_batting_pool, "SB", "{:.0f}")},
-        {"label": "OPS", "rows": ss_top(ss_batting_pool, "OPS", "{:.3f}", qual="_qualAB")},
+        {"label": "OPS", "rows": ss_top(ss_batting_pool, "OPS", "{:.4f}", qual="_qualAB")},
         {"label": "WAR", "rows": ss_top(ss_batting_pool, "WAR", "{:.1f}")},
     ]
     ss_pitching_categories = [
         {"label": "Wins", "rows": ss_top(ss_pitching_pool, "W", "{:.0f}")},
         {"label": "WAR", "rows": ss_top(ss_pitching_pool, "WAR", "{:.1f}")},
-        {"label": "ERA", "rows": ss_top(ss_pitching_pool, "ERA", "{:.2f}", reverse=False, qual="_qualIP")},
+        {"label": "ERA", "rows": ss_top(ss_pitching_pool, "ERA", "{:.3f}", reverse=False, qual="_qualIP")},
         {"label": "Strikeouts", "rows": ss_top(ss_pitching_pool, "SO", "{:.0f}")},
         {"label": "Saves", "rows": ss_top(ss_pitching_pool, "SV", "{:.0f}")},
-        {"label": "WHIP", "rows": ss_top(ss_pitching_pool, "WHIP", "{:.2f}", reverse=False, qual="_qualIP")},
+        {"label": "WHIP", "rows": ss_top(ss_pitching_pool, "WHIP", "{:.3f}", reverse=False, qual="_qualIP")},
     ]
     write("leaders/single-season.html", "single_season_leaders.html",
           batting_categories=ss_batting_categories,
