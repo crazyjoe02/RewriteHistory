@@ -1574,14 +1574,14 @@ def main():
         if min_field:
             pool = [r for r in pool if float(r.get(min_field) or 0) >= min_value]
         pool = [r for r in pool if r.get(key_field) not in (None, "")]
-        pool_sorted = sorted(pool, key=lambda r: float(r[key_field]), reverse=reverse)
+        pool_sorted = sorted(pool, key=lambda r: _ip_outs(r[key_field]) if key_field == "IP" else float(r[key_field]), reverse=reverse)
         return pool_sorted[:n]
 
     def fmt_rows(rows, key_field, fmt):
         out = []
         for r in rows:
             r2 = dict(r)
-            r2["display"] = fmt.format(float(r[key_field]))
+            r2["display"] = _ip_str(_ip_outs(r[key_field])) if key_field == "IP" else fmt.format(float(r[key_field]))
             out.append(r2)
         return out
 
@@ -1636,7 +1636,7 @@ def main():
             {"label": "Strikeouts", "rows": fmt_rows(top_n(pitching_rows, "SO"), "SO", "{:.0f}")},
             {"label": "Saves", "rows": fmt_rows(top_n(pitching_rows, "SV"), "SV", "{:.0f}")},
             {"label": "WHIP", "rows": fmt_rows(top_n(pitching_rows, "WHIP", reverse=False, min_field="IP", min_value=min_ip), "WHIP", "{:.2f}")},
-            {"label": "Innings", "rows": fmt_rows(top_n(pitching_rows, "IP"), "IP", "{:.1f}")},
+            {"label": "Innings Pitched", "rows": fmt_rows(top_n(pitching_rows, "IP"), "IP", "{:.1f}")},
             {"label": "Complete Games", "rows": fmt_rows(top_n(pitching_rows, "CG"), "CG", "{:.0f}")},
             {"label": "Shutouts", "rows": fmt_rows(top_n(pitching_rows, "SHO"), "SHO", "{:.0f}")},
         ]
@@ -1703,6 +1703,8 @@ def main():
         {"label": "Strikeouts", "rows": fmt_rows(top_n(career_pitching_pool, "SO"), "SO", "{:.0f}")},
         {"label": "Saves", "rows": fmt_rows(top_n(career_pitching_pool, "SV"), "SV", "{:.0f}")},
         {"label": "WHIP", "rows": fmt_rows(top_n(career_pitching_pool, "WHIP", reverse=False, min_field="IP", min_value=career_min_ip), "WHIP", "{:.3f}")},
+        {"label": "Innings Pitched", "rows": fmt_rows(top_n(career_pitching_pool, "IP"), "IP", "{:.1f}")},
+        {"label": "Complete Games", "rows": fmt_rows(top_n(career_pitching_pool, "CG"), "CG", "{:.0f}")},
     ]
 
     write("leaders/career.html", "career_leaders.html",
@@ -1742,11 +1744,11 @@ def main():
 
     def ss_top(pool, key, fmt, reverse=True, qual=None, n=10):
         cand = [r for r in pool if r.get(key) not in (None, "") and (qual is None or r[qual])]
-        cand.sort(key=lambda r: float(r[key]), reverse=reverse)
+        cand.sort(key=lambda r: _ip_outs(r[key]) if key == "IP" else float(r[key]), reverse=reverse)
         out = []
         for r in cand[:n]:
             r2 = dict(r)
-            r2["display"] = fmt.format(float(r[key])) + ("*" if r["Current"] else "")
+            r2["display"] = (_ip_str(_ip_outs(r[key])) if key == "IP" else fmt.format(float(r[key]))) + ("*" if r["Current"] else "")
             out.append(r2)
         return out
 
@@ -1767,6 +1769,8 @@ def main():
         {"label": "Strikeouts", "rows": ss_top(ss_pitching_pool, "SO", "{:.0f}")},
         {"label": "Saves", "rows": ss_top(ss_pitching_pool, "SV", "{:.0f}")},
         {"label": "WHIP", "rows": ss_top(ss_pitching_pool, "WHIP", "{:.3f}", reverse=False, qual="_qualIP")},
+        {"label": "Innings Pitched", "rows": ss_top(ss_pitching_pool, "IP", "{:.1f}")},
+        {"label": "Complete Games", "rows": ss_top(ss_pitching_pool, "CG", "{:.0f}")},
     ]
     write("leaders/single-season.html", "single_season_leaders.html",
           batting_categories=ss_batting_categories,
