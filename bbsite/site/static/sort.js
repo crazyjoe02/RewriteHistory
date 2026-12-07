@@ -58,5 +58,5 @@
         });
     }
 
-    document.querySelectorAll("table.stats").forEach(initTable);
+    document.querySelectorAll("table.stats:not(.no-sort)").forEach(initTable);
 })();
