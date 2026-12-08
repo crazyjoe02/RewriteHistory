@@ -10,23 +10,23 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Briody, Fatty",CLV,1887,,Home,17,42,7,2,1,0,3,4,3,4,0,0,1,0,0
 "Briody, Fatty",CLV,1887,,VS. LHP,7,14,4,1,1,0,0,0,1,2,0,0,0,0,0
 "Briody, Fatty",CLV,1887,,VS. RHP,15,39,7,2,0,0,0,0,5,2,0,0,0,0,0
-"Bushong, Doc",CLV,1887,,Away,8,27,8,0,0,1,6,2,1,2,0,0,0,2,0
+"Bushong, Doc",CLV,1887,,Away,9,31,8,0,0,1,6,2,3,2,0,0,0,2,1
 "Bushong, Doc",CLV,1887,,Home,8,32,9,0,0,1,5,7,0,3,0,0,0,1,0
 "Bushong, Doc",CLV,1887,,VS. LHP,4,5,1,0,0,0,0,0,1,0,0,0,0,0,0
-"Bushong, Doc",CLV,1887,,VS. RHP,16,54,16,0,0,2,0,0,0,5,0,0,0,0,0
-"Carroll, Cliff",CLV,1887,,Away,22,76,21,1,1,0,10,14,4,4,0,0,0,0,0
+"Bushong, Doc",CLV,1887,,VS. RHP,17,58,16,0,0,2,0,0,2,5,0,0,0,0,0
+"Carroll, Cliff",CLV,1887,,Away,23,80,23,2,1,0,11,15,5,4,0,0,0,0,0
 "Carroll, Cliff",CLV,1887,,Home,30,113,43,8,1,0,29,21,10,4,2,0,0,1,0
 "Carroll, Cliff",CLV,1887,,VS. LHP,22,51,22,4,1,0,0,0,4,4,0,0,0,0,0
-"Carroll, Cliff",CLV,1887,,VS. RHP,47,138,42,5,1,0,0,0,10,4,0,0,0,0,0
-"Casey, Dan",CLV,1887,,Away,10,25,4,0,0,0,3,3,2,0,1,3,0,0,0
+"Carroll, Cliff",CLV,1887,,VS. RHP,48,142,44,6,1,0,0,0,11,4,0,0,0,0,0
+"Casey, Dan",CLV,1887,,Away,11,27,4,0,0,0,3,3,2,0,1,4,0,0,0
 "Casey, Dan",CLV,1887,,Home,9,22,2,0,0,0,2,3,1,1,1,1,0,0,0
 "Casey, Dan",CLV,1887,,VS. LHP,6,9,2,0,0,0,0,0,0,0,0,0,0,0,0
-"Casey, Dan",CLV,1887,,VS. RHP,17,38,4,0,0,0,0,0,3,1,0,0,0,0,0
+"Casey, Dan",CLV,1887,,VS. RHP,18,40,4,0,0,0,0,0,3,1,0,0,0,0,0
 "Gilmore, Frank",CLV,1887,,Away,13,8,0,0,0,0,0,0,3,0,0,2,0,0,0
 "Gilmore, Frank",CLV,1887,,Home,15,5,0,0,0,0,0,1,0,2,0,0,0,0,0
 "Gilmore, Frank",CLV,1887,,VS. LHP,3,3,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Gilmore, Frank",CLV,1887,,VS. RHP,10,10,0,0,0,0,0,0,2,2,0,0,0,0,0
-"Gruber, Henry",CLV,1887,,Away,13,2,1,0,0,0,0,1,0,0,0,0,0,0,0
+"Gruber, Henry",CLV,1887,,Away,14,2,1,0,0,0,0,1,0,0,0,0,0,0,0
 "Gruber, Henry",CLV,1887,,Home,16,4,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Gruber, Henry",CLV,1887,,VS. LHP,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Gruber, Henry",CLV,1887,,VS. RHP,4,4,1,0,0,0,0,0,1,0,0,0,0,0,0
@@ -34,10 +34,10 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "McGarr, Chippy",CLV,1887,,Home,21,40,14,2,0,0,8,5,0,1,0,0,0,0,0
 "McGarr, Chippy",CLV,1887,,VS. LHP,8,9,4,1,0,0,0,0,0,2,0,0,0,0,0
 "McGarr, Chippy",CLV,1887,,VS. RHP,24,78,22,2,1,0,0,0,1,2,0,0,0,0,0
-"McKean, Ed",CLV,1887,,Away,26,121,36,2,2,0,15,27,5,13,0,0,0,0,2
+"McKean, Ed",CLV,1887,,Away,27,126,38,2,2,0,15,27,5,13,0,0,0,0,2
 "McKean, Ed",CLV,1887,,Home,32,145,46,2,4,4,27,32,5,20,0,0,0,2,0
-"McKean, Ed",CLV,1887,,VS. LHP,30,67,26,2,1,1,0,0,2,5,0,0,0,0,0
-"McKean, Ed",CLV,1887,,VS. RHP,55,199,56,2,5,3,0,0,8,28,0,0,0,0,0
+"McKean, Ed",CLV,1887,,VS. LHP,31,68,26,2,1,1,0,0,2,5,0,0,0,0,0
+"McKean, Ed",CLV,1887,,VS. RHP,56,203,58,2,5,3,0,0,8,28,0,0,0,0,0
 "Morris, Ed",CLV,1887,,Away,7,15,2,0,0,0,2,3,2,1,0,0,0,0,0
 "Morris, Ed",CLV,1887,,Home,12,25,4,1,0,0,1,2,1,1,0,5,0,0,0
 "Morris, Ed",CLV,1887,,VS. LHP,7,19,2,0,0,0,0,0,1,0,0,0,0,0,0
@@ -46,75 +46,75 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Reccius, Phil",CLV,1887,,Home,9,22,3,0,0,0,7,7,0,5,4,2,0,0,0
 "Reccius, Phil",CLV,1887,,VS. LHP,4,3,1,0,0,0,0,0,0,1,0,0,0,0,0
 "Reccius, Phil",CLV,1887,,VS. RHP,9,30,6,0,0,0,0,0,1,6,0,0,0,0,0
-"Richardson, Hardy",CLV,1887,,Away,26,125,44,4,5,5,27,31,10,5,1,0,0,0,0
+"Richardson, Hardy",CLV,1887,,Away,27,130,44,4,5,5,27,31,10,5,1,0,0,0,0
 "Richardson, Hardy",CLV,1887,,Home,32,151,46,6,3,3,28,36,10,9,3,0,1,0,0
-"Richardson, Hardy",CLV,1887,,VS. LHP,30,65,22,4,0,1,0,0,3,4,0,0,0,0,0
-"Richardson, Hardy",CLV,1887,,VS. RHP,56,211,68,6,8,7,0,0,17,10,0,0,0,0,0
-"Rowe, Jack",CLV,1887,,Away,26,118,31,6,1,1,18,21,4,17,0,0,2,0,0
+"Richardson, Hardy",CLV,1887,,VS. LHP,31,66,22,4,0,1,0,0,3,4,0,0,0,0,0
+"Richardson, Hardy",CLV,1887,,VS. RHP,57,215,68,6,8,7,0,0,17,10,0,0,0,0,0
+"Rowe, Jack",CLV,1887,,Away,27,123,34,6,1,1,19,22,4,17,0,0,2,0,0
 "Rowe, Jack",CLV,1887,,Home,29,130,45,9,2,4,22,34,4,19,0,0,0,0,0
-"Rowe, Jack",CLV,1887,,VS. LHP,24,50,14,2,0,0,0,0,3,9,0,0,0,0,0
-"Rowe, Jack",CLV,1887,,VS. RHP,53,198,62,13,3,5,0,0,5,27,0,0,0,0,0
+"Rowe, Jack",CLV,1887,,VS. LHP,25,51,14,2,0,0,0,0,3,9,0,0,0,0,0
+"Rowe, Jack",CLV,1887,,VS. RHP,54,202,65,13,3,5,0,0,5,27,0,0,0,0,0
 "Seward, Ed",CLV,1887,,Away,9,20,3,0,0,2,3,5,0,2,0,7,0,0,0
 "Seward, Ed",CLV,1887,,Home,11,23,4,1,0,0,1,2,1,2,0,5,0,0,0
 "Seward, Ed",CLV,1887,,VS. LHP,4,7,1,0,0,0,0,0,0,2,0,0,0,0,0
 "Seward, Ed",CLV,1887,,VS. RHP,18,36,6,1,0,2,0,0,1,2,0,0,0,0,0
-"Sullivan, Marty",CLV,1887,,Away,26,110,30,3,4,2,17,22,14,10,2,0,0,0,0
+"Sullivan, Marty",CLV,1887,,Away,27,114,32,3,4,2,17,22,14,10,2,0,0,0,0
 "Sullivan, Marty",CLV,1887,,Home,32,135,44,4,4,2,27,26,17,19,1,0,1,2,1
 "Sullivan, Marty",CLV,1887,,VS. LHP,25,53,18,3,2,1,0,0,5,9,0,0,0,0,0
-"Sullivan, Marty",CLV,1887,,VS. RHP,55,192,56,4,6,3,0,0,26,20,0,0,0,0,0
-"Tebeau, George",CLV,1887,,Away,11,49,15,1,0,1,6,11,1,2,1,0,0,5,1
+"Sullivan, Marty",CLV,1887,,VS. RHP,56,196,58,4,6,3,0,0,26,20,0,0,0,0,0
+"Tebeau, George",CLV,1887,,Away,12,54,16,1,0,1,6,12,2,2,1,0,0,6,1
 "Tebeau, George",CLV,1887,,Home,13,55,20,2,0,0,9,16,2,6,2,0,0,11,0
 "Tebeau, Patsy",CLV,1887,,Home,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Tebeau, George",CLV,1887,,VS. LHP,9,19,8,1,0,0,0,0,2,3,0,0,0,0,0
-"Tebeau, George",CLV,1887,,VS. RHP,23,85,27,2,0,1,0,0,1,5,0,0,0,0,0
+"Tebeau, George",CLV,1887,,VS. LHP,10,20,8,1,0,0,0,0,2,3,0,0,0,0,0
+"Tebeau, George",CLV,1887,,VS. RHP,24,89,28,2,0,1,0,0,2,5,0,0,0,0,0
 "Toy, Jim",CLV,1887,,Away,11,24,5,2,0,0,4,3,2,1,0,0,0,0,0
 "Toy, Jim",CLV,1887,,Home,13,28,6,3,0,0,3,6,1,0,1,0,0,1,0
 "Toy, Jim",CLV,1887,,VS. LHP,7,17,3,2,0,0,0,0,1,0,0,0,0,0,0
 "Toy, Jim",CLV,1887,,VS. RHP,13,35,8,3,0,0,0,0,2,1,0,0,0,0,0
-"Twitchell, Larry",CLV,1887,,Away,12,8,3,1,1,0,3,2,0,0,0,0,0,0,0
+"Twitchell, Larry",CLV,1887,,Away,13,8,3,1,1,0,3,2,0,0,0,0,0,0,0
 "Twitchell, Larry",CLV,1887,,Home,19,15,5,0,0,0,2,0,0,0,0,0,0,0,0
 "Twitchell, Larry",CLV,1887,,VS. LHP,3,4,2,0,0,0,0,0,0,0,0,0,0,0,0
 "Twitchell, Larry",CLV,1887,,VS. RHP,16,19,6,1,1,0,0,0,0,0,0,0,0,0,0
-"Whitney, Art",CLV,1887,,Away,24,67,13,2,0,0,9,12,5,11,3,0,0,0,0
+"Whitney, Art",CLV,1887,,Away,25,68,13,2,0,0,9,12,5,11,3,0,0,0,0
 "Whitney, Art",CLV,1887,,Home,26,65,16,0,0,0,3,5,2,13,0,0,0,0,0
-"Whitney, Art",CLV,1887,,VS. LHP,19,44,13,0,0,0,0,0,3,4,0,0,0,0,0
+"Whitney, Art",CLV,1887,,VS. LHP,20,45,13,0,0,0,0,0,3,4,0,0,0,0,0
 "Whitney, Art",CLV,1887,,VS. RHP,41,88,16,2,0,0,0,0,4,20,0,0,0,0,0
-"Wood, George",CLV,1887,,Away,25,101,33,6,4,7,38,24,10,12,1,0,1,0,0
+"Wood, George",CLV,1887,,Away,26,106,35,6,4,7,39,24,10,12,1,0,1,0,0
 "Wood, George",CLV,1887,,Home,32,137,38,6,6,3,33,29,14,12,2,0,1,1,0
-"Wood, George",CLV,1887,,VS. LHP,26,58,13,2,2,2,0,0,7,3,0,0,0,0,0
-"Wood, George",CLV,1887,,VS. RHP,54,180,58,10,8,8,0,0,17,21,0,0,0,0,0
+"Wood, George",CLV,1887,,VS. LHP,27,59,13,2,2,2,0,0,7,3,0,0,0,0,0
+"Wood, George",CLV,1887,,VS. RHP,55,184,60,10,8,8,0,0,17,21,0,0,0,0,0
 "Carpenter, Hick",BLN,1887,,Away,32,132,34,3,3,0,22,20,1,7,2,0,1,19,12
-"Carpenter, Hick",BLN,1887,,Home,26,105,33,4,1,1,18,17,2,4,2,0,0,12,4
+"Carpenter, Hick",BLN,1887,,Home,27,108,33,4,1,1,18,17,2,4,2,0,0,12,4
 "Carpenter, Hick",BLN,1887,,VS. LHP,22,62,13,0,1,0,0,0,1,3,0,0,0,0,0
-"Carpenter, Hick",BLN,1887,,VS. RHP,50,175,54,7,3,1,0,0,2,8,0,0,0,0,0
+"Carpenter, Hick",BLN,1887,,VS. RHP,51,178,54,7,3,1,0,0,2,8,0,0,0,0,0
 "Dobelhoff, Gabriel",BLN,1887,Y,Away,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Dobelhoff, Gabriel",BLN,1887,Y,Home,5,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Dobelhoff, Gabriel",BLN,1887,Y,Home,6,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Dobelhoff, Gabriel",BLN,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Gerhardt, Joe",BLN,1887,,Away,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Gerhardt, Joe",BLN,1887,,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Griffin, Mike",BLN,1887,,Away,32,125,42,11,2,2,22,33,4,22,1,0,2,26,12
-"Griffin, Mike",BLN,1887,,Home,26,102,29,8,4,1,18,19,5,15,1,0,1,18,6
+"Griffin, Mike",BLN,1887,,Home,27,105,30,9,4,1,19,20,5,15,1,0,1,18,6
 "Griffin, Mike",BLN,1887,,VS. LHP,23,60,17,3,3,0,0,0,2,6,0,0,0,0,0
-"Griffin, Mike",BLN,1887,,VS. RHP,51,167,54,16,3,3,0,0,7,31,0,0,0,0,0
+"Griffin, Mike",BLN,1887,,VS. RHP,52,170,55,17,3,3,0,0,7,31,0,0,0,0,0
 "Hanlon, Ned",BLN,1887,,Away,15,14,6,0,0,0,2,5,0,1,0,0,0,2,0
 "Hanlon, Ned",BLN,1887,,Home,13,11,2,1,0,0,0,2,0,1,0,0,1,0,1
 "Hanlon, Ned",BLN,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hanlon, Ned",BLN,1887,,VS. RHP,26,24,8,1,0,0,0,0,0,2,0,0,0,0,0
 "Henderson, Hardie",BLN,1887,,Away,26,2,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Henderson, Hardie",BLN,1887,,Home,15,6,1,0,0,0,1,2,1,0,0,0,0,0,0
+"Henderson, Hardie",BLN,1887,,Home,16,7,1,0,0,0,1,2,1,0,0,0,0,0,0
 "Henderson, Hardie",BLN,1887,,VS. LHP,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Henderson, Hardie",BLN,1887,,VS. RHP,5,5,1,0,0,0,0,0,1,0,0,0,0,0,0
+"Henderson, Hardie",BLN,1887,,VS. RHP,6,6,1,0,0,0,0,0,1,0,0,0,0,0,0
 "Hollinger, Antony",BLN,1887,Y,Away,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hollinger, Antony",BLN,1887,Y,Home,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hollinger, Antony",BLN,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Johnston, Dick",BLN,1887,,Away,32,140,38,2,5,1,29,18,1,2,4,0,0,18,7
-"Johnston, Dick",BLN,1887,,Home,26,114,40,3,4,0,19,16,5,2,0,0,1,21,8
+"Johnston, Dick",BLN,1887,,Home,27,117,40,3,4,0,19,16,6,2,0,0,1,21,8
 "Johnston, Dick",BLN,1887,,VS. LHP,23,67,20,1,3,0,0,0,3,1,0,0,0,0,0
-"Johnston, Dick",BLN,1887,,VS. RHP,50,187,58,4,6,1,0,0,3,3,0,0,0,0,0
+"Johnston, Dick",BLN,1887,,VS. RHP,51,190,58,4,6,1,0,0,4,3,0,0,0,0,0
 "Mack, Reddy",BLN,1887,,Away,31,134,39,7,1,0,18,29,3,19,0,0,1,4,1
-"Mack, Reddy",BLN,1887,,Home,26,112,35,6,2,0,14,17,3,15,0,0,0,3,4
+"Mack, Reddy",BLN,1887,,Home,27,115,36,6,2,0,14,18,3,16,0,0,0,3,4
 "Mack, Reddy",BLN,1887,,VS. LHP,22,61,19,4,1,0,0,0,1,6,0,0,0,0,0
-"Mack, Reddy",BLN,1887,,VS. RHP,51,185,55,9,2,0,0,0,5,28,0,0,0,0,0
+"Mack, Reddy",BLN,1887,,VS. RHP,52,188,56,9,2,0,0,0,5,29,0,0,0,0,0
 "Madden, Kid",BLN,1887,,Away,17,31,7,0,0,0,1,4,4,3,0,0,0,0,0
 "Madden, Kid",BLN,1887,,Home,12,20,5,1,0,0,1,3,4,2,0,0,0,0,0
 "Madden, Kid",BLN,1887,,VS. LHP,7,11,2,1,0,0,0,0,3,0,0,0,0,0,0
@@ -124,17 +124,17 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Morrison, Mike",BLN,1887,,VS. LHP,4,5,2,0,0,0,0,0,0,0,0,0,0,0,0
 "Morrison, Mike",BLN,1887,,VS. RHP,11,13,3,0,0,0,0,0,1,1,0,0,0,0,0
 "Mullane, Tony",BLN,1887,,Away,15,38,6,0,0,0,2,7,0,3,0,0,2,0,0
-"Mullane, Tony",BLN,1887,,Home,14,26,8,0,0,0,3,5,1,2,0,0,0,1,0
+"Mullane, Tony",BLN,1887,,Home,15,28,8,0,0,0,3,5,1,2,0,0,0,1,0
 "Mullane, Tony",BLN,1887,,VS. LHP,11,17,2,0,0,0,0,0,1,3,0,0,0,0,0
-"Mullane, Tony",BLN,1887,,VS. RHP,20,47,12,0,0,0,0,0,0,2,0,0,0,0,0
+"Mullane, Tony",BLN,1887,,VS. RHP,21,49,12,0,0,0,0,0,0,2,0,0,0,0,0
 "Myers, George",BLN,1887,,Away,15,51,7,0,0,0,1,8,0,3,0,1,2,7,4
 "Myers, George",BLN,1887,,Home,14,46,12,0,1,0,3,6,1,6,0,0,0,2,5
 "Myers, George",BLN,1887,,VS. LHP,17,48,9,0,1,0,0,0,1,5,0,0,0,0,0
 "Myers, George",BLN,1887,,VS. RHP,20,49,10,0,0,0,0,0,0,4,0,0,0,0,0
 "Nicol, Hugh",BLN,1887,,Away,31,135,34,4,1,1,15,25,5,15,2,3,1,22,13
-"Nicol, Hugh",BLN,1887,,Home,26,110,24,3,0,0,4,21,1,11,0,4,2,15,11
+"Nicol, Hugh",BLN,1887,,Home,27,113,25,3,0,0,4,22,1,12,0,4,2,17,12
 "Nicol, Hugh",BLN,1887,,VS. LHP,22,61,12,1,0,0,0,0,2,6,0,0,0,0,0
-"Nicol, Hugh",BLN,1887,,VS. RHP,50,184,46,6,1,1,0,0,4,20,0,0,0,0,0
+"Nicol, Hugh",BLN,1887,,VS. RHP,51,187,47,6,1,1,0,0,4,21,0,0,0,0,0
 "Porter, Henry",BLN,1887,,Away,24,4,1,0,0,0,1,1,0,0,0,0,0,0,0
 "Porter, Henry",BLN,1887,,Home,23,4,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Porter, Henry",BLN,1887,,VS. LHP,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -143,9 +143,9 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Pyles, Adam",BLN,1887,Y,Home,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Pyles, Adam",BLN,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Robinson, Wilbert",BLN,1887,,Away,19,72,13,0,1,1,6,10,1,7,0,1,1,3,2
-"Robinson, Wilbert",BLN,1887,,Home,14,53,13,1,0,0,9,6,2,3,1,1,1,1,4
+"Robinson, Wilbert",BLN,1887,,Home,15,55,13,1,0,0,9,6,2,4,1,1,1,2,4
 "Robinson, Wilbert",BLN,1887,,VS. LHP,4,7,2,0,0,0,0,0,0,0,0,0,0,0,0
-"Robinson, Wilbert",BLN,1887,,VS. RHP,33,118,24,1,1,1,0,0,3,10,0,0,0,0,0
+"Robinson, Wilbert",BLN,1887,,VS. RHP,34,120,24,1,1,1,0,0,3,11,0,0,0,0,0
 "Shindle, Billy",BLN,1887,,Away,19,20,6,2,1,0,3,7,3,3,0,0,0,3,2
 "Shindle, Billy",BLN,1887,,Home,13,13,4,0,1,0,4,3,1,0,0,0,0,1,0
 "Shindle, Billy",BLN,1887,,VS. LHP,8,8,2,0,0,0,0,0,2,0,0,0,0,0,0
@@ -159,14 +159,14 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Terry, Adonis",BLN,1887,,Away,2,2,0,0,0,0,0,1,0,0,0,0,0,0,0
 "Terry, Adonis",BLN,1887,,VS. RHP,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Welch, Curt",BLN,1887,,Away,32,133,39,9,2,0,31,27,3,10,2,0,3,27,12
-"Welch, Curt",BLN,1887,,Home,26,110,33,7,0,1,17,18,6,6,0,0,0,17,12
+"Welch, Curt",BLN,1887,,Home,27,112,34,8,0,1,19,18,6,7,0,0,0,20,13
 "Welch, Curt",BLN,1887,,VS. LHP,23,64,17,3,0,0,0,0,1,2,0,0,0,0,0
-"Welch, Curt",BLN,1887,,VS. RHP,51,179,55,13,2,1,0,0,8,14,0,0,0,0,0
+"Welch, Curt",BLN,1887,,VS. RHP,52,181,56,14,2,1,0,0,8,15,0,0,0,0,0
 "Wise, Sam",BLN,1887,,Away,32,143,53,9,4,4,36,31,12,8,1,0,1,10,11
-"Wise, Sam",BLN,1887,,Home,26,121,39,4,4,5,28,27,7,4,0,0,0,10,8
+"Wise, Sam",BLN,1887,,Home,27,125,39,4,4,5,28,27,7,4,0,0,0,10,8
 "Wise, Sam",BLN,1887,,VS. LHP,22,62,18,4,1,2,0,0,5,4,0,0,0,0,0
-"Wise, Sam",BLN,1887,,VS. RHP,51,202,74,9,7,7,0,0,14,8,0,0,0,0,0
-"Aldrich, Daren",BSN,1887,Y,Away,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Wise, Sam",BLN,1887,,VS. RHP,52,206,74,9,7,7,0,0,14,8,0,0,0,0,0
+"Aldrich, Daren",BSN,1887,Y,Away,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Aldrich, Daren",BSN,1887,Y,Home,5,3,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Aldrich, Daren",BSN,1887,Y,VS. RHP,3,3,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Andrews, Ed",BSN,1887,,Away,23,66,22,5,1,1,16,11,3,4,1,0,1,6,7
@@ -175,10 +175,10 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Andrews, Ed",BSN,1887,,VS. RHP,44,133,42,5,3,1,0,0,8,9,0,0,0,0,0
 "Andwan, Kenneth",BSN,1887,Y,Home,5,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Andwan, Kenneth",BSN,1887,Y,VS. RHP,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
-"Baldwin, Kid",BSN,1887,,Away,22,74,14,2,1,0,7,5,0,0,0,0,0,1,3
+"Baldwin, Kid",BSN,1887,,Away,23,79,14,2,1,0,7,5,0,0,0,0,0,1,3
 "Baldwin, Kid",BSN,1887,,Home,26,60,16,3,1,0,10,6,2,0,1,0,0,2,5
-"Baldwin, Kid",BSN,1887,,VS. LHP,24,50,11,1,0,0,0,0,1,0,0,0,0,0,0
-"Baldwin, Kid",BSN,1887,,VS. RHP,37,84,19,4,2,0,0,0,1,0,0,0,0,0,0
+"Baldwin, Kid",BSN,1887,,VS. LHP,25,51,11,1,0,0,0,0,1,0,0,0,0,0,0
+"Baldwin, Kid",BSN,1887,,VS. RHP,38,88,19,4,2,0,0,0,1,0,0,0,0,0,0
 "Beecher, Ed",BSN,1887,,Away,22,41,12,2,2,0,6,5,1,1,0,2,0,3,2
 "Beecher, Ed",BSN,1887,,Home,27,47,16,4,1,0,12,8,3,3,2,1,0,3,0
 "Beecher, Ed",BSN,1887,,VS. LHP,18,32,12,3,1,0,0,0,2,3,0,0,0,0,0
@@ -187,25 +187,25 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Book, Lenny",BSN,1887,Y,Home,3,2,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Book, Lenny",BSN,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Book, Lenny",BSN,1887,Y,VS. RHP,4,4,1,0,0,0,0,0,2,0,0,0,0,0,0
-"Brouthers, Dan",BSN,1887,,Away,26,98,26,4,1,3,17,23,2,20,0,0,0,5,11
+"Brouthers, Dan",BSN,1887,,Away,27,102,28,4,1,4,19,26,2,21,0,0,0,6,11
 "Brouthers, Dan",BSN,1887,,Home,32,121,35,7,3,2,21,27,1,25,1,0,2,10,5
 "Brouthers, Dan",BSN,1887,,VS. LHP,31,69,19,1,1,4,0,0,2,14,0,0,0,0,0
-"Brouthers, Dan",BSN,1887,,VS. RHP,51,150,42,10,3,1,0,0,1,31,0,0,0,0,0
+"Brouthers, Dan",BSN,1887,,VS. RHP,52,154,44,10,3,2,0,0,1,32,0,0,0,0,0
 "Carroll, Scrappy",BSN,1887,,Away,20,46,10,2,0,1,6,5,1,4,1,10,1,2,5
 "Carroll, Scrappy",BSN,1887,,Home,20,42,10,2,0,0,8,10,1,5,0,9,0,7,4
 "Carroll, Scrappy",BSN,1887,,VS. LHP,14,29,7,1,0,0,0,0,1,5,0,0,0,0,0
 "Carroll, Scrappy",BSN,1887,,VS. RHP,28,59,13,3,0,1,0,0,1,4,0,0,0,0,0
-"Clem, Ken",BSN,1887,Y,Away,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Clem, Ken",BSN,1887,Y,Away,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Clem, Ken",BSN,1887,Y,Home,3,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Clem, Ken",BSN,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
-"Crowell, Billy",BSN,1887,,Away,14,20,6,0,0,0,3,3,1,4,1,0,0,0,0
+"Crowell, Billy",BSN,1887,,Away,15,23,6,0,0,0,3,4,1,4,1,0,0,0,0
 "Crowell, Billy",BSN,1887,,Home,7,14,1,0,0,0,0,0,2,1,0,1,0,0,0
 "Crowell, Billy",BSN,1887,,VS. LHP,7,9,2,0,0,0,0,0,0,4,0,0,0,0,0
-"Crowell, Billy",BSN,1887,,VS. RHP,14,25,5,0,0,0,0,0,3,1,0,0,0,0,0
-"Daily, Ed",BSN,1887,,Away,1,4,0,0,0,0,0,0,0,0,0,0,0,1,1
+"Crowell, Billy",BSN,1887,,VS. RHP,15,28,5,0,0,0,0,0,3,1,0,0,0,0,0
+"Daily, Ed",BSN,1887,,Away,2,8,2,0,0,0,1,0,0,1,0,0,0,3,1
 "Daily, Ed",BSN,1887,,Home,5,18,4,1,0,0,3,3,2,0,0,0,0,1,0
 "Daily, Ed",BSN,1887,,VS. LHP,4,7,1,0,0,0,0,0,0,0,0,0,0,0,0
-"Daily, Ed",BSN,1887,,VS. RHP,4,15,3,1,0,0,0,0,2,0,0,0,0,0,0
+"Daily, Ed",BSN,1887,,VS. RHP,5,19,5,1,0,0,0,0,2,1,0,0,0,0,0
 "Fagan, Bill",BSN,1887,,Home,7,4,3,0,1,0,0,1,0,0,0,0,0,0,0
 "Fagan, Bill",BSN,1887,,VS. LHP,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0
 "Fagan, Bill",BSN,1887,,VS. RHP,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
@@ -239,40 +239,40 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "McGinnis, Jumbo",BSN,1887,,Home,17,8,0,0,0,0,0,0,2,0,0,1,0,0,0
 "McGinnis, Jumbo",BSN,1887,,VS. LHP,4,4,1,0,0,0,0,0,0,0,0,0,0,0,0
 "McGinnis, Jumbo",BSN,1887,,VS. RHP,13,14,1,0,0,0,0,0,4,0,0,0,0,0,0
-"Meister, John",BSN,1887,,Away,19,28,8,0,1,0,2,7,0,5,0,1,1,0,1
+"Meister, John",BSN,1887,,Away,20,28,8,0,1,0,2,8,0,6,0,1,1,0,1
 "Meister, John",BSN,1887,,Home,26,49,9,2,1,0,2,4,2,5,0,2,0,0,0
-"Meister, John",BSN,1887,,VS. LHP,24,28,7,1,0,0,0,0,1,7,0,0,0,0,0
+"Meister, John",BSN,1887,,VS. LHP,25,28,7,1,0,0,0,0,1,8,0,0,0,0,0
 "Meister, John",BSN,1887,,VS. RHP,31,49,10,1,2,0,0,0,1,3,0,0,0,0,0
 "Munyan, John",BSN,1887,,Away,8,13,3,1,0,0,2,1,2,0,1,0,0,1,0
 "Munyan, John",BSN,1887,,Home,13,18,3,0,0,0,3,1,0,1,0,1,0,1,0
 "Munyan, John",BSN,1887,,VS. LHP,8,8,1,0,0,0,0,0,0,1,0,0,0,0,0
 "Munyan, John",BSN,1887,,VS. RHP,17,23,5,1,0,0,0,0,2,0,0,0,0,0,0
-"Nash, Billy",BSN,1887,,Away,26,94,32,8,2,2,19,18,5,16,1,0,0,14,7
+"Nash, Billy",BSN,1887,,Away,27,99,34,8,2,3,24,19,6,16,1,0,0,15,8
 "Nash, Billy",BSN,1887,,Home,32,124,40,10,2,0,22,22,7,14,0,0,0,11,7
 "Nash, Billy",BSN,1887,,VS. LHP,32,69,24,4,2,1,0,0,0,10,0,0,0,0,0
-"Nash, Billy",BSN,1887,,VS. RHP,52,149,48,14,2,1,0,0,12,20,0,0,0,0,0
-"O'Rourke, Jim",BSN,1887,,Away,23,40,9,1,0,0,4,5,0,5,0,0,0,7,1
+"Nash, Billy",BSN,1887,,VS. RHP,53,154,50,14,2,2,0,0,13,20,0,0,0,0,0
+"O'Rourke, Jim",BSN,1887,,Away,24,41,9,1,0,0,4,5,0,5,0,0,0,7,1
 "O'Rourke, Jim",BSN,1887,,Home,32,87,34,4,2,1,18,14,1,12,0,0,1,6,7
 "O'Rourke, Jim",BSN,1887,,VS. LHP,29,41,14,2,1,0,0,0,0,4,0,0,0,0,0
-"O'Rourke, Jim",BSN,1887,,VS. RHP,46,86,29,3,1,1,0,0,1,13,0,0,0,0,0
-"Poorman, Tom",BSN,1887,,Away,26,102,21,2,0,0,3,22,4,12,0,0,4,20,8
+"O'Rourke, Jim",BSN,1887,,VS. RHP,47,87,29,3,1,1,0,0,1,13,0,0,0,0,0
+"Poorman, Tom",BSN,1887,,Away,27,106,21,2,0,0,3,22,4,13,0,0,4,20,8
 "Poorman, Tom",BSN,1887,,Home,32,127,40,6,4,0,15,33,2,8,0,0,1,26,4
-"Poorman, Tom",BSN,1887,,VS. LHP,27,75,19,6,1,0,0,0,2,6,0,0,0,0,0
-"Poorman, Tom",BSN,1887,,VS. RHP,53,154,42,2,3,0,0,0,4,14,0,0,0,0,0
+"Poorman, Tom",BSN,1887,,VS. LHP,28,76,19,6,1,0,0,0,2,6,0,0,0,0,0
+"Poorman, Tom",BSN,1887,,VS. RHP,54,157,42,2,3,0,0,0,4,15,0,0,0,0,0
 "Rankin, Dylan",BSN,1887,Y,Home,3,3,0,0,0,0,0,1,2,0,0,0,0,0,0
 "Rankin, Dylan",BSN,1887,Y,VS. RHP,2,3,0,0,0,0,0,0,2,0,0,0,0,0,0
-"Roseman, Chief",BSN,1887,,Away,1,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Roseman, Chief",BSN,1887,,Away,2,8,0,0,0,0,0,1,1,1,0,0,0,0,0
 "Roseman, Chief",BSN,1887,,Home,2,6,2,1,1,0,0,0,0,0,0,0,0,0,0
-"Roseman, Chief",BSN,1887,,VS. LHP,2,6,2,1,1,0,0,0,0,0,0,0,0,0,0
-"Roseman, Chief",BSN,1887,,VS. RHP,2,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Roseman, Chief",BSN,1887,,VS. LHP,3,6,2,1,1,0,0,0,0,1,0,0,0,0,0
+"Roseman, Chief",BSN,1887,,VS. RHP,3,8,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Shaffer, John",BSN,1887,,Away,10,8,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Shaffer, John",BSN,1887,,Home,10,10,2,0,0,0,0,1,0,0,0,4,0,0,0
 "Shaffer, John",BSN,1887,,VS. LHP,5,5,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Shaffer, John",BSN,1887,,VS. RHP,9,13,1,0,0,0,0,0,1,0,0,0,0,0,0
-"Smith, Pop",BSN,1887,,Away,26,73,20,0,0,0,8,7,4,2,0,0,1,8,3
+"Smith, Pop",BSN,1887,,Away,27,75,20,0,0,0,8,7,6,2,0,0,1,8,3
 "Smith, Pop",BSN,1887,,Home,32,81,26,3,2,0,14,14,8,6,0,1,5,4,5
 "Smith, Pop",BSN,1887,,VS. LHP,26,49,13,0,1,0,0,0,5,3,0,0,0,0,0
-"Smith, Pop",BSN,1887,,VS. RHP,46,105,33,3,1,0,0,0,7,5,0,0,0,0,0
+"Smith, Pop",BSN,1887,,VS. RHP,47,107,33,3,1,0,0,0,9,5,0,0,0,0,0
 "Spangler, Matt",BSN,1887,Y,Away,7,6,1,0,0,0,1,0,3,0,0,0,0,0,0
 "Spangler, Matt",BSN,1887,Y,Home,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Spangler, Matt",BSN,1887,Y,VS. LHP,2,2,0,0,0,0,0,0,2,0,0,0,0,0,0
@@ -281,23 +281,23 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Stemmeyer, Bill",BSN,1887,,Home,10,11,4,0,0,0,3,3,4,1,0,0,0,0,0
 "Stemmeyer, Bill",BSN,1887,,VS. LHP,3,4,2,0,0,0,0,0,2,0,0,0,0,0,0
 "Stemmeyer, Bill",BSN,1887,,VS. RHP,12,18,3,0,0,0,0,0,7,2,0,0,0,0,0
-"Wheelock, Bobby",BSN,1887,,Away,18,29,7,1,0,0,2,4,1,2,0,0,0,0,1
+"Wheelock, Bobby",BSN,1887,,Away,19,34,9,1,0,0,3,5,1,2,0,0,0,0,1
 "Wheelock, Bobby",BSN,1887,,Home,26,57,18,2,0,1,9,10,7,6,1,0,0,5,2
-"Wheelock, Bobby",BSN,1887,,VS. LHP,22,31,7,1,0,0,0,0,1,3,0,0,0,0,0
-"Wheelock, Bobby",BSN,1887,,VS. RHP,33,55,18,2,0,1,0,0,7,5,0,0,0,0,0
-"White, Bill",BSN,1887,,Away,1,0,0,0,0,0,0,1,0,1,0,0,0,1,0
+"Wheelock, Bobby",BSN,1887,,VS. LHP,23,32,7,1,0,0,0,0,1,3,0,0,0,0,0
+"Wheelock, Bobby",BSN,1887,,VS. RHP,34,59,20,2,0,1,0,0,7,5,0,0,0,0,0
+"White, Bill",BSN,1887,,Away,2,0,0,0,0,0,0,2,0,2,0,0,0,1,0
 "White, Bill",BSN,1887,,Home,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
-"White, Bill",BSN,1887,,VS. LHP,2,1,1,0,0,0,0,0,0,1,0,0,0,0,0
-"Bassett, Charley",BRO,1887,,Away,23,68,14,3,0,0,8,8,2,3,1,0,1,2,1
+"White, Bill",BSN,1887,,VS. LHP,3,1,1,0,0,0,0,0,0,2,0,0,0,0,0
+"Bassett, Charley",BRO,1887,,Away,24,71,15,3,0,0,8,8,2,3,1,0,1,2,1
 "Bassett, Charley",BRO,1887,,Home,10,30,6,3,0,0,4,2,1,1,0,0,0,0,0
-"Bassett, Charley",BRO,1887,,VS. LHP,19,51,10,4,0,0,0,0,3,3,0,0,0,0,0
+"Bassett, Charley",BRO,1887,,VS. LHP,20,54,11,4,0,0,0,0,3,3,0,0,0,0,0
 "Bassett, Charley",BRO,1887,,VS. RHP,25,47,10,2,0,0,0,0,0,1,0,0,0,0,0
 "Biddle, Shayne",BRO,1887,Y,Away,5,2,0,0,0,0,0,1,0,1,0,0,0,0,0
 "Biddle, Shayne",BRO,1887,Y,Home,2,1,1,0,1,0,1,0,0,0,0,0,0,0,0
 "Biddle, Shayne",BRO,1887,Y,VS. RHP,3,3,1,0,1,0,0,0,0,1,0,0,0,0,0
-"Collins, Hub",BRO,1887,,Away,33,156,55,7,4,0,13,35,3,3,0,0,0,25,11
+"Collins, Hub",BRO,1887,,Away,34,160,55,7,4,0,13,35,4,3,0,0,0,25,11
 "Collins, Hub",BRO,1887,,Home,25,110,31,8,1,0,8,23,6,7,0,0,1,8,7
-"Collins, Hub",BRO,1887,,VS. LHP,22,66,20,6,0,0,0,0,3,4,0,0,0,0,0
+"Collins, Hub",BRO,1887,,VS. LHP,23,70,20,6,0,0,0,0,4,4,0,0,0,0,0
 "Collins, Hub",BRO,1887,,VS. RHP,53,200,66,9,5,0,0,0,6,6,0,0,0,0,0
 "Cone, Chris",BRO,1887,Y,Away,10,8,4,0,0,0,1,0,1,0,0,0,0,0,0
 "Cone, Chris",BRO,1887,Y,Home,7,6,3,0,0,1,3,1,0,0,0,0,0,0,0
@@ -306,15 +306,15 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Cook, Paul",BRO,1887,,Home,13,40,9,0,0,0,4,3,1,0,0,8,0,1,1
 "Cook, Paul",BRO,1887,,VS. LHP,8,19,2,1,0,0,0,0,1,1,0,0,0,0,0
 "Cook, Paul",BRO,1887,,VS. RHP,25,77,21,0,0,0,0,0,1,1,0,0,0,0,0
-"Daly, Tom",BRO,1887,,Away,23,53,17,4,0,0,10,13,0,8,1,9,0,8,8
+"Daly, Tom",BRO,1887,,Away,24,55,17,4,0,0,10,13,0,8,1,10,0,8,8
 "Daly, Tom",BRO,1887,,Home,11,19,5,2,0,0,2,1,1,4,0,2,0,3,1
-"Daly, Tom",BRO,1887,,VS. LHP,13,28,6,3,0,0,0,0,0,6,0,0,0,0,0
+"Daly, Tom",BRO,1887,,VS. LHP,14,30,6,3,0,0,0,0,0,6,0,0,0,0,0
 "Daly, Tom",BRO,1887,,VS. RHP,20,44,16,3,0,0,0,0,1,6,0,0,0,0,0
 "George, Bill",BRO,1887,,Away,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "George, Bill",BRO,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Gleason, Bill",BRO,1887,,Away,23,61,24,3,2,0,13,9,2,9,1,0,0,1,1
+"Gleason, Bill",BRO,1887,,Away,24,62,24,3,2,0,13,9,2,9,1,0,0,1,1
 "Gleason, Bill",BRO,1887,,Home,20,64,17,1,1,1,9,12,1,4,1,0,0,2,0
-"Gleason, Bill",BRO,1887,,VS. LHP,5,5,1,0,0,0,0,0,0,0,0,0,0,0,0
+"Gleason, Bill",BRO,1887,,VS. LHP,6,6,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Gleason, Bill",BRO,1887,,VS. RHP,38,120,40,4,3,1,0,0,3,13,0,0,0,0,0
 "John, Lucas",BRO,1887,Y,Away,7,1,1,1,0,0,1,1,0,0,0,0,0,0,0
 "John, Lucas",BRO,1887,Y,Home,15,5,0,0,0,0,0,0,1,0,0,0,0,0,0
@@ -331,35 +331,35 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Kunkel, Harrison",BRO,1887,Y,Home,6,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Kunkel, Harrison",BRO,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Kunkel, Harrison",BRO,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
-"Maul, Al",BRO,1887,,Away,13,4,3,1,0,0,4,1,0,1,0,0,0,0,0
+"Maul, Al",BRO,1887,,Away,14,5,3,1,0,0,4,1,0,1,0,0,0,0,0
 "Maul, Al",BRO,1887,,Home,10,2,1,0,0,0,0,0,1,1,0,0,0,0,0
 "Maul, Al",BRO,1887,,VS. LHP,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
-"Maul, Al",BRO,1887,,VS. RHP,7,5,3,0,0,0,0,0,1,2,0,0,0,0,0
+"Maul, Al",BRO,1887,,VS. RHP,8,6,3,0,0,0,0,0,1,2,0,0,0,0,0
 "Mays, Al",BRO,1887,,Away,17,19,3,1,0,0,2,2,1,1,0,2,0,0,0
 "Mays, Al",BRO,1887,,Home,9,13,3,1,0,0,0,0,0,0,0,4,0,0,1
 "Mays, Al",BRO,1887,,VS. LHP,4,6,1,1,0,0,0,0,1,1,0,0,0,0,0
 "Mays, Al",BRO,1887,,VS. RHP,14,26,5,1,0,0,0,0,0,0,0,0,0,0,0
-"McTamany, Jim",BRO,1887,,Away,33,133,28,4,2,0,21,22,9,23,1,6,1,13,7
+"McTamany, Jim",BRO,1887,,Away,34,136,29,4,2,0,21,23,9,24,1,6,1,14,8
 "McTamany, Jim",BRO,1887,,Home,25,98,27,5,0,0,11,16,4,12,2,5,0,10,5
-"McTamany, Jim",BRO,1887,,VS. LHP,23,58,14,4,1,0,0,0,2,9,0,0,0,0,0
+"McTamany, Jim",BRO,1887,,VS. LHP,24,61,15,4,1,0,0,0,2,10,0,0,0,0,0
 "McTamany, Jim",BRO,1887,,VS. RHP,53,173,41,5,1,0,0,0,11,26,0,0,0,0,0
-"O'Brien, Darby",BRO,1887,,Away,32,148,50,9,1,0,24,27,5,9,0,0,0,17,12
+"O'Brien, Darby",BRO,1887,,Away,33,152,51,9,2,0,24,27,5,9,0,0,0,17,13
 "O'Brien, Darby",BRO,1887,,Home,25,113,35,8,0,2,23,20,5,4,0,0,0,11,7
-"O'Brien, Darby",BRO,1887,,VS. LHP,24,67,25,6,0,1,0,0,1,1,0,0,0,0,0
+"O'Brien, Darby",BRO,1887,,VS. LHP,25,71,26,6,1,1,0,0,1,1,0,0,0,0,0
 "O'Brien, Darby",BRO,1887,,VS. RHP,52,194,60,11,1,1,0,0,9,12,0,0,0,0,0
-"Pinkney, George",BRO,1887,,Away,33,128,37,7,1,1,19,21,7,15,0,0,1,14,10
+"Pinkney, George",BRO,1887,,Away,34,130,37,7,1,1,19,22,7,17,0,0,1,15,10
 "Pinkney, George",BRO,1887,,Home,25,90,31,11,0,1,14,14,2,12,1,0,1,9,8
-"Pinkney, George",BRO,1887,,VS. LHP,23,53,15,3,1,0,0,0,3,9,0,0,0,0,0
+"Pinkney, George",BRO,1887,,VS. LHP,24,55,15,3,1,0,0,0,3,11,0,0,0,0,0
 "Pinkney, George",BRO,1887,,VS. RHP,52,165,53,15,0,2,0,0,6,18,0,0,0,0,0
-"Radford, Paul",BRO,1887,,Away,33,70,23,0,1,0,16,13,0,20,1,0,1,13,6
+"Radford, Paul",BRO,1887,,Away,34,72,24,0,1,0,17,14,0,21,1,0,1,14,7
 "Radford, Paul",BRO,1887,,Home,24,40,10,0,1,0,12,5,2,10,1,0,0,5,2
-"Radford, Paul",BRO,1887,,VS. LHP,21,47,11,0,1,0,0,0,1,15,0,0,0,0,0
+"Radford, Paul",BRO,1887,,VS. LHP,22,49,12,0,1,0,0,0,1,16,0,0,0,0,0
 "Radford, Paul",BRO,1887,,VS. RHP,48,63,22,0,1,0,0,0,1,15,0,0,0,0,0
-"Say, Jimmy",BRO,1887,,Away,19,17,10,3,0,0,1,2,0,0,0,0,0,1,0
+"Say, Jimmy",BRO,1887,,Away,20,18,11,4,0,0,1,2,0,0,0,0,0,1,0
 "Say, Jimmy",BRO,1887,,Home,13,12,4,0,0,0,0,1,1,1,0,0,0,0,0
-"Say, Jimmy",BRO,1887,,VS. LHP,6,5,3,1,0,0,0,0,0,1,0,0,0,0,0
+"Say, Jimmy",BRO,1887,,VS. LHP,7,6,4,2,0,0,0,0,0,1,0,0,0,0,0
 "Say, Jimmy",BRO,1887,,VS. RHP,24,24,11,2,0,0,0,0,1,0,0,0,0,0,0
-"Shoch, George",BRO,1887,,Away,7,4,2,0,0,0,1,3,1,1,0,0,0,3,0
+"Shoch, George",BRO,1887,,Away,8,4,2,0,0,0,1,3,1,1,0,0,0,3,0
 "Shoch, George",BRO,1887,,Home,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Shoch, George",BRO,1887,,VS. LHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Shoch, George",BRO,1887,,VS. RHP,5,4,2,0,0,0,0,0,0,1,0,0,0,0,0
@@ -367,36 +367,36 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Smith, Phenomenal",BRO,1887,,Home,9,18,4,0,1,0,1,2,0,3,0,3,1,0,1
 "Smith, Phenomenal",BRO,1887,,VS. LHP,8,11,2,0,0,0,0,0,0,3,0,0,0,0,0
 "Smith, Phenomenal",BRO,1887,,VS. RHP,18,36,4,0,1,0,0,0,1,1,0,0,0,0,0
-"Stoltenberg, Jonathan",BRO,1887,Y,Away,8,6,2,1,0,0,0,3,0,3,0,0,1,0,0
+"Stoltenberg, Jonathan",BRO,1887,Y,Away,9,7,2,1,0,0,0,3,0,3,0,0,1,0,0
 "Stoltenberg, Jonathan",BRO,1887,Y,Home,12,32,7,2,0,0,5,4,1,1,0,0,0,0,0
-"Stoltenberg, Jonathan",BRO,1887,Y,VS. RHP,18,38,9,3,0,0,0,0,1,4,0,0,0,0,0
+"Stoltenberg, Jonathan",BRO,1887,Y,VS. RHP,19,39,9,3,0,0,0,0,1,4,0,0,0,0,0
 "Swartwood, Ed",BRO,1887,,Away,25,66,19,5,1,0,15,17,1,12,0,0,0,10,3
 "Swartwood, Ed",BRO,1887,,Home,20,63,16,6,1,0,11,13,2,8,1,0,1,8,1
 "Swartwood, Ed",BRO,1887,,VS. LHP,6,9,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Swartwood, Ed",BRO,1887,,VS. RHP,39,120,35,11,2,0,0,0,2,20,0,0,0,0,0
-"Tucker, Tommy",BRO,1887,,Away,33,142,42,5,5,1,24,28,2,5,0,0,6,28,11
+"Tucker, Tommy",BRO,1887,,Away,34,146,42,5,5,1,24,28,2,5,0,0,6,28,11
 "Tucker, Tommy",BRO,1887,,Home,25,105,36,1,3,2,21,25,4,5,0,0,3,19,12
-"Tucker, Tommy",BRO,1887,,VS. LHP,25,70,22,1,4,0,0,0,2,0,0,0,0,0,0
+"Tucker, Tommy",BRO,1887,,VS. LHP,26,74,22,1,4,0,0,0,2,0,0,0,0,0,0
 "Tucker, Tommy",BRO,1887,,VS. RHP,52,177,56,5,4,3,0,0,4,10,0,0,0,0,0
-"Weyhing, Gus",BRO,1887,,Away,14,36,5,1,0,0,3,2,1,0,0,4,0,0,0
+"Weyhing, Gus",BRO,1887,,Away,15,37,5,1,0,0,3,2,1,0,0,6,0,0,0
 "Weyhing, Gus",BRO,1887,,Home,9,21,5,0,0,0,2,2,1,1,0,1,1,0,0
-"Weyhing, Gus",BRO,1887,,VS. LHP,7,18,2,0,0,0,0,0,2,0,0,0,0,0,0
+"Weyhing, Gus",BRO,1887,,VS. LHP,8,19,2,0,0,0,0,0,2,0,0,0,0,0,0
 "Weyhing, Gus",BRO,1887,,VS. RHP,18,39,8,1,0,0,0,0,0,1,0,0,0,0,0
 "Yeoman, Mickey",BRO,1887,Y,Away,3,2,0,0,0,0,1,0,2,0,1,0,0,0,0
 "Yeoman, Mickey",BRO,1887,Y,Home,9,2,0,0,0,0,0,0,2,0,0,0,0,0,0
 "Yeoman, Mickey",BRO,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Yeoman, Mickey",BRO,1887,Y,VS. RHP,3,3,0,0,0,0,0,0,3,0,0,0,0,0,0
 "Anson, Cap",CHC,1887,,Away,32,137,44,12,3,0,19,29,10,19,2,0,0,8,9
-"Anson, Cap",CHC,1887,,Home,26,112,37,10,0,0,22,14,3,7,0,0,0,5,7
-"Anson, Cap",CHC,1887,,VS. LHP,29,64,22,4,0,0,0,0,3,7,0,0,0,0,0
+"Anson, Cap",CHC,1887,,Home,27,115,37,10,0,0,22,16,3,8,0,0,0,6,7
+"Anson, Cap",CHC,1887,,VS. LHP,30,67,22,4,0,0,0,0,3,8,0,0,0,0,0
 "Anson, Cap",CHC,1887,,VS. RHP,54,185,59,18,3,0,0,0,10,19,0,0,0,0,0
 "Bone, Johnny",CHC,1887,Y,Away,5,19,2,0,1,0,0,3,2,1,0,0,0,0,0
 "Bone, Johnny",CHC,1887,Y,VS. LHP,5,9,2,0,1,0,0,0,1,1,0,0,0,0,0
 "Bone, Johnny",CHC,1887,Y,VS. RHP,5,10,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Burns, Tom",CHC,1887,,Away,29,102,23,3,3,2,26,10,4,5,1,0,0,8,5
-"Burns, Tom",CHC,1887,,Home,26,89,27,7,2,1,17,22,5,12,1,0,1,9,8
-"Burns, Tom",CHC,1887,,VS. LHP,25,47,15,3,3,0,0,0,2,6,0,0,0,0,0
-"Burns, Tom",CHC,1887,,VS. RHP,47,144,35,7,2,3,0,0,7,11,0,0,0,0,0
+"Burns, Tom",CHC,1887,,Home,27,93,28,7,2,1,17,22,5,12,1,0,1,9,8
+"Burns, Tom",CHC,1887,,VS. LHP,26,50,16,3,3,0,0,0,2,6,0,0,0,0,0
+"Burns, Tom",CHC,1887,,VS. RHP,48,145,35,7,2,3,0,0,7,11,0,0,0,0,0
 "Carro, Ralph",CHC,1887,Y,Away,1,3,1,0,0,0,1,0,0,1,0,0,0,0,0
 "Carro, Ralph",CHC,1887,Y,VS. RHP,1,3,1,0,0,0,0,0,0,1,0,0,0,0,0
 "Clarkson, John",CHC,1887,,Away,17,57,13,3,0,3,13,11,6,3,0,0,2,0,0
@@ -408,7 +408,7 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Crowley, Aaron",CHC,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Crowley, Aaron",CHC,1887,Y,VS. RHP,3,4,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Dalrymple, Abner",CHC,1887,,Away,18,23,4,1,1,0,1,3,0,2,0,3,0,2,1
-"Dalrymple, Abner",CHC,1887,,Home,9,5,1,0,0,0,1,2,1,2,1,0,0,1,0
+"Dalrymple, Abner",CHC,1887,,Home,10,5,1,0,0,0,1,2,1,2,1,0,0,1,0
 "Dalrymple, Abner",CHC,1887,,VS. LHP,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Dalrymple, Abner",CHC,1887,,VS. RHP,13,25,5,1,1,0,0,0,1,4,0,0,0,0,0
 "Darling, Dell",CHC,1887,,Away,19,47,13,1,0,3,6,8,10,7,0,0,0,0,3
@@ -416,8 +416,8 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Darling, Dell",CHC,1887,,VS. LHP,10,19,7,0,1,0,0,0,4,2,0,0,0,0,0
 "Darling, Dell",CHC,1887,,VS. RHP,28,56,20,3,1,3,0,0,9,7,0,0,0,0,0
 "Donahue, Jim",CHC,1887,,Away,17,21,7,0,0,0,3,5,1,6,0,0,2,1,0
-"Donahue, Jim",CHC,1887,,Home,17,28,11,0,0,0,7,3,1,0,0,0,0,0,0
-"Donahue, Jim",CHC,1887,,VS. LHP,16,33,12,0,0,0,0,0,1,4,0,0,0,0,0
+"Donahue, Jim",CHC,1887,,Home,18,32,14,0,0,0,8,3,1,0,0,0,0,0,0
+"Donahue, Jim",CHC,1887,,VS. LHP,17,37,15,0,0,0,0,0,1,4,0,0,0,0,0
 "Donahue, Jim",CHC,1887,,VS. RHP,17,16,6,0,0,0,0,0,1,2,0,0,0,0,0
 "Geyger, Vaughan",CHC,1887,Y,Away,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Geyger, Vaughan",CHC,1887,Y,Home,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -426,26 +426,27 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Goodrum, Dick",CHC,1887,Y,Home,11,1,0,0,0,0,0,1,0,0,0,0,0,0,0
 "Goodrum, Dick",CHC,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hardtack, Blue Lew",CHC,1887,Y,Away,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Hardtack, Blue Lew",CHC,1887,Y,Home,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Hardtack, Blue Lew",CHC,1887,Y,Home,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Hardtack, Blue Lew",CHC,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Harper, Jed",CHC,1887,Y,Away,5,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Harper, Jed",CHC,1887,Y,Home,8,4,1,0,0,0,1,0,2,0,0,1,0,0,0
 "Harper, Jed",CHC,1887,Y,VS. LHP,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Harper, Jed",CHC,1887,Y,VS. RHP,3,4,1,0,0,0,0,0,2,0,0,0,0,0,0
 "Hornung, Joe",CHC,1887,,Away,20,57,17,3,1,2,13,12,2,6,2,1,1,4,6
-"Hornung, Joe",CHC,1887,,Home,25,85,21,0,1,0,9,15,4,3,1,0,1,6,4
-"Hornung, Joe",CHC,1887,,VS. LHP,24,64,16,0,0,0,0,0,3,4,0,0,0,0,0
-"Hornung, Joe",CHC,1887,,VS. RHP,31,78,22,3,2,2,0,0,3,5,0,0,0,0,0
+"Hornung, Joe",CHC,1887,,Home,26,90,22,0,1,0,9,16,4,3,1,0,1,7,4
+"Hornung, Joe",CHC,1887,,VS. LHP,25,68,17,0,0,0,0,0,3,4,0,0,0,0,0
+"Hornung, Joe",CHC,1887,,VS. RHP,32,79,22,3,2,2,0,0,3,5,0,0,0,0,0
 "Jones, Charley",CHC,1887,,Away,24,36,7,0,1,0,6,7,1,10,1,0,0,1,0
-"Jones, Charley",CHC,1887,,Home,20,45,13,2,1,2,13,14,2,7,0,0,0,2,1
-"Jones, Charley",CHC,1887,,VS. LHP,24,46,13,2,2,1,0,0,1,11,0,0,0,0,0
-"Jones, Charley",CHC,1887,,VS. RHP,25,35,7,0,0,1,0,0,2,6,0,0,0,0,0
+"Jones, Charley",CHC,1887,,Home,21,49,13,2,1,2,13,14,2,7,0,0,0,2,1
+"Jones, Charley",CHC,1887,,VS. LHP,25,49,13,2,2,1,0,0,1,11,0,0,0,0,0
+"Jones, Charley",CHC,1887,,VS. RHP,26,36,7,0,0,1,0,0,2,6,0,0,0,0,0
 "Kelly, King",CHC,1887,,Away,32,134,41,11,1,3,24,28,10,19,2,0,2,23,14
-"Kelly, King",CHC,1887,,Home,26,105,34,5,4,1,18,20,9,11,1,0,0,11,7
-"Kelly, King",CHC,1887,,VS. LHP,27,60,26,5,2,1,0,0,4,9,0,0,0,0,0
+"Kelly, King",CHC,1887,,Home,27,109,35,5,4,2,20,21,10,11,1,0,0,12,7
+"Kelly, King",CHC,1887,,VS. LHP,28,64,27,5,2,2,0,0,5,9,0,0,0,0,0
 "Kelly, King",CHC,1887,,VS. RHP,55,179,49,11,3,3,0,0,15,21,0,0,0,0,0
 "Lynch, Jack",CHC,1887,,Away,7,15,1,0,0,0,1,1,0,4,0,0,0,0,0
-"Lynch, Jack",CHC,1887,,Home,11,14,3,0,0,0,0,1,0,2,0,2,0,0,0
-"Lynch, Jack",CHC,1887,,VS. LHP,4,6,1,0,0,0,0,0,0,1,0,0,0,0,0
+"Lynch, Jack",CHC,1887,,Home,12,17,4,0,0,0,0,1,0,2,0,2,0,0,0
+"Lynch, Jack",CHC,1887,,VS. LHP,5,9,2,0,0,0,0,0,0,1,0,0,0,0,0
 "Lynch, Jack",CHC,1887,,VS. RHP,13,23,3,0,0,0,0,0,0,5,0,0,0,0,0
 "Marechal, Wade",CHC,1887,Y,Home,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Marechal, Wade",CHC,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -465,11 +466,11 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Rainey, John",CHC,1887,,VS. LHP,4,9,2,0,0,0,0,0,1,1,0,0,0,0,0
 "Rainey, John",CHC,1887,,VS. RHP,7,21,8,1,0,1,0,0,0,0,0,0,0,0,0
 "Ryan, Jimmy",CHC,1887,,Away,32,124,37,6,3,2,26,29,3,16,2,0,0,21,7
-"Ryan, Jimmy",CHC,1887,,Home,26,98,26,4,1,4,21,19,3,11,1,0,1,9,10
-"Ryan, Jimmy",CHC,1887,,VS. LHP,27,66,20,2,1,3,0,0,3,4,0,0,0,0,0
+"Ryan, Jimmy",CHC,1887,,Home,27,102,28,5,1,5,23,21,4,11,1,0,1,9,10
+"Ryan, Jimmy",CHC,1887,,VS. LHP,28,70,22,3,1,4,0,0,4,4,0,0,0,0,0
 "Ryan, Jimmy",CHC,1887,,VS. RHP,50,156,43,8,3,3,0,0,3,23,0,0,0,0,0
 "Snyder, Pop",CHC,1887,,Away,16,16,2,0,1,0,2,1,1,0,0,0,0,1,1
-"Snyder, Pop",CHC,1887,,Home,12,16,4,0,0,1,3,3,2,2,0,0,0,0,0
+"Snyder, Pop",CHC,1887,,Home,13,16,4,0,0,1,3,3,2,2,0,0,0,0,0
 "Snyder, Pop",CHC,1887,,VS. LHP,11,19,5,0,1,1,0,0,3,1,0,0,0,0,0
 "Snyder, Pop",CHC,1887,,VS. RHP,13,13,1,0,0,0,0,0,0,1,0,0,0,0,0
 "Storm, Buddy",CHC,1887,Y,Away,12,3,2,0,1,0,1,2,1,0,0,0,0,0,0
@@ -480,7 +481,7 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Sunday, Billy",CHC,1887,,VS. LHP,3,2,1,0,0,0,0,0,0,1,0,0,0,0,0
 "Sunday, Billy",CHC,1887,,VS. RHP,28,105,36,3,4,2,0,0,9,13,0,0,0,0,0
 "Trott, Sam",CHC,1887,,Away,21,48,12,0,0,0,5,7,2,3,0,0,2,0,0
-"Trott, Sam",CHC,1887,,Home,22,70,18,5,1,0,9,8,1,4,1,0,0,1,0
+"Trott, Sam",CHC,1887,,Home,23,70,18,5,1,0,9,8,1,4,1,0,0,1,0
 "Trott, Sam",CHC,1887,,VS. LHP,8,7,3,0,0,0,0,0,0,2,0,0,0,0,0
 "Trott, Sam",CHC,1887,,VS. RHP,35,111,27,5,1,0,0,0,3,5,0,0,0,0,0
 "Haltren, George Van",CHC,1887,,Away,12,17,1,0,0,0,0,1,1,0,0,3,1,0,0
@@ -488,8 +489,8 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Haltren, George Van",CHC,1887,,VS. LHP,4,6,1,0,0,1,0,0,0,1,0,0,0,0,0
 "Haltren, George Van",CHC,1887,,VS. RHP,10,18,2,0,0,0,0,0,1,0,0,0,0,0,0
 "Williamson, Ned",CHC,1887,,Away,32,126,40,3,5,3,28,31,13,23,0,0,2,11,9
-"Williamson, Ned",CHC,1887,,Home,26,97,24,4,1,1,11,20,6,12,0,0,1,13,2
-"Williamson, Ned",CHC,1887,,VS. LHP,27,53,15,2,1,3,0,0,1,12,0,0,0,0,0
+"Williamson, Ned",CHC,1887,,Home,27,100,25,4,1,1,12,21,6,13,0,0,1,14,3
+"Williamson, Ned",CHC,1887,,VS. LHP,28,56,16,2,1,3,0,0,1,13,0,0,0,0,0
 "Williamson, Ned",CHC,1887,,VS. RHP,55,170,49,5,5,1,0,0,18,23,0,0,0,0,0
 "Bastian, Charlie",CIN,1887,,Away,2,4,0,0,0,0,0,0,2,0,0,0,0,0,0
 "Bastian, Charlie",CIN,1887,,Home,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -498,15 +499,15 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Boyle, Henry",CIN,1887,,Home,15,25,5,1,0,1,7,3,1,0,0,7,0,0,0
 "Boyle, Henry",CIN,1887,,VS. LHP,13,19,4,2,0,1,0,0,1,0,0,0,0,0,0
 "Boyle, Henry",CIN,1887,,VS. RHP,18,30,5,0,1,0,0,0,1,1,0,0,0,0,0
-"Browning, Pete",CIN,1887,,Away,25,110,48,9,3,1,28,33,3,17,0,0,2,39,11
+"Browning, Pete",CIN,1887,,Away,26,113,50,9,3,2,30,34,3,18,0,0,2,39,12
 "Browning, Pete",CIN,1887,,Home,32,131,53,6,2,0,20,35,2,16,0,0,2,25,14
 "Browning, Pete",CIN,1887,,VS. LHP,26,59,28,2,2,0,0,0,1,11,0,0,0,0,0
-"Browning, Pete",CIN,1887,,VS. RHP,52,182,73,13,3,1,0,0,4,22,0,0,0,0,0
-"Burch, Ernie",CIN,1887,,Away,13,35,9,0,1,1,6,12,2,6,0,0,1,2,4
+"Browning, Pete",CIN,1887,,VS. RHP,53,185,75,13,3,2,0,0,4,23,0,0,0,0,0
+"Burch, Ernie",CIN,1887,,Away,14,36,9,0,1,1,6,12,2,6,0,0,1,2,4
 "Burch, Ernie",CIN,1887,,Home,14,24,11,0,0,0,6,10,1,6,0,0,0,4,1
 "Burch, Ernie",CIN,1887,,VS. LHP,8,13,2,0,0,0,0,0,2,5,0,0,0,0,0
-"Burch, Ernie",CIN,1887,,VS. RHP,26,46,18,0,1,1,0,0,1,7,0,0,0,0,0
-"Chamberlain, Elton",CIN,1887,,Away,21,12,1,0,0,0,0,2,0,1,0,2,0,0,0
+"Burch, Ernie",CIN,1887,,VS. RHP,27,47,18,0,1,1,0,0,1,7,0,0,0,0,0
+"Chamberlain, Elton",CIN,1887,,Away,22,12,1,0,0,0,0,2,0,1,0,2,0,0,0
 "Chamberlain, Elton",CIN,1887,,Home,22,7,1,1,0,0,0,2,0,2,0,3,0,0,0
 "Chamberlain, Elton",CIN,1887,,VS. LHP,5,4,0,0,0,0,0,0,0,1,0,0,0,0,0
 "Chamberlain, Elton",CIN,1887,,VS. RHP,14,15,2,1,0,0,0,0,0,2,0,0,0,0,0
@@ -516,30 +517,30 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Ewing, Buck",CIN,1887,,Home,25,83,18,5,2,2,11,14,11,8,0,0,1,4,3
 "Ewing, Buck",CIN,1887,,VS. LHP,20,38,10,2,0,1,0,0,2,5,0,0,0,0,0
 "Ewing, Buck",CIN,1887,,VS. RHP,42,127,37,9,5,4,0,0,13,12,0,0,0,0,0
-"Ganzel, Charlie",CIN,1887,,Away,6,22,10,2,0,0,2,2,0,2,1,0,0,0,0
+"Ganzel, Charlie",CIN,1887,,Away,7,25,12,3,0,0,2,2,0,2,1,0,0,0,0
 "Ganzel, Charlie",CIN,1887,,Home,11,36,8,3,0,0,7,10,0,4,1,0,1,0,0
 "Ganzel, Charlie",CIN,1887,,VS. LHP,8,20,5,1,0,0,0,0,0,0,0,0,0,0,0
-"Ganzel, Charlie",CIN,1887,,VS. RHP,14,38,13,4,0,0,0,0,0,6,0,0,0,0,0
+"Ganzel, Charlie",CIN,1887,,VS. RHP,15,41,15,5,0,0,0,0,0,6,0,0,0,0,0
 "Harkins, John",CIN,1887,,Away,5,1,0,0,0,0,0,1,0,1,0,0,0,0,0
 "Harkins, John",CIN,1887,,Home,8,2,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Harkins, John",CIN,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Harkins, John",CIN,1887,,VS. RHP,2,2,0,0,0,0,0,0,1,1,0,0,0,0,0
-"Hecker, Guy",CIN,1887,,Away,10,47,19,4,1,0,15,11,0,1,1,0,0,9,8
+"Hecker, Guy",CIN,1887,,Away,11,50,21,4,1,0,15,12,0,2,1,0,0,12,8
 "Hecker, Guy",CIN,1887,,Home,13,53,18,1,4,2,14,10,0,5,0,0,2,7,11
 "Hecker, Guy",CIN,1887,,VS. LHP,7,21,4,0,1,0,0,0,0,0,0,0,0,0,0
-"Hecker, Guy",CIN,1887,,VS. RHP,22,79,33,5,4,2,0,0,0,6,0,0,0,0,0
-"Kuehne, Bill",CIN,1887,,Away,19,89,22,4,3,0,10,13,11,1,0,0,0,2,0
+"Hecker, Guy",CIN,1887,,VS. RHP,23,82,35,5,4,2,0,0,0,7,0,0,0,0,0
+"Kuehne, Bill",CIN,1887,,Away,20,93,22,4,3,0,10,13,11,1,0,0,0,2,0
 "Kuehne, Bill",CIN,1887,,Home,30,120,38,4,2,0,27,21,17,4,1,0,1,8,5
-"Kuehne, Bill",CIN,1887,,VS. LHP,20,49,15,0,1,0,0,0,8,0,0,0,0,0,0
-"Kuehne, Bill",CIN,1887,,VS. RHP,45,160,45,8,4,0,0,0,20,5,0,0,0,0,0
-"Latham, Arlie",CIN,1887,,Away,26,131,43,8,5,1,24,40,4,8,0,0,0,29,5
+"Kuehne, Bill",CIN,1887,,VS. LHP,21,50,15,0,1,0,0,0,8,0,0,0,0,0,0
+"Kuehne, Bill",CIN,1887,,VS. RHP,46,163,45,8,4,0,0,0,20,5,0,0,0,0,0
+"Latham, Arlie",CIN,1887,,Away,27,135,43,8,5,1,24,40,4,8,0,0,0,29,5
 "Latham, Arlie",CIN,1887,,Home,32,146,42,7,0,3,19,31,2,11,0,0,1,25,14
 "Latham, Arlie",CIN,1887,,VS. LHP,25,68,16,5,1,0,0,0,4,5,0,0,0,0,0
-"Latham, Arlie",CIN,1887,,VS. RHP,54,209,69,10,4,4,0,0,2,14,0,0,0,0,0
-"Mann, Fred",CIN,1887,,Away,25,112,39,7,1,0,27,14,2,4,2,0,2,16,7
+"Latham, Arlie",CIN,1887,,VS. RHP,55,213,69,10,4,4,0,0,2,14,0,0,0,0,0
+"Mann, Fred",CIN,1887,,Away,26,116,40,7,1,0,27,14,3,4,2,0,2,16,8
 "Mann, Fred",CIN,1887,,Home,32,129,37,4,3,0,25,19,4,9,0,0,2,11,13
-"Mann, Fred",CIN,1887,,VS. LHP,25,58,15,4,2,0,0,0,3,3,0,0,0,0,0
-"Mann, Fred",CIN,1887,,VS. RHP,52,183,61,7,2,0,0,0,3,10,0,0,0,0,0
+"Mann, Fred",CIN,1887,,VS. LHP,26,59,16,4,2,0,0,0,3,3,0,0,0,0,0
+"Mann, Fred",CIN,1887,,VS. RHP,53,186,61,7,2,0,0,0,4,10,0,0,0,0,0
 "McCarthy, Tommy",CIN,1887,,Away,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "McCarthy, Tommy",CIN,1887,,Home,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1
 "McCarthy, Tommy",CIN,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -548,10 +549,10 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "McGeachy, Jack",CIN,1887,,Home,9,8,2,0,0,0,0,2,0,0,0,0,0,0,1
 "McGeachy, Jack",CIN,1887,,VS. LHP,5,6,3,0,0,1,0,0,0,0,0,0,0,0,0
 "McGeachy, Jack",CIN,1887,,VS. RHP,13,14,2,0,0,0,0,0,0,0,0,0,0,0,0
-"McPhee, Bid",CIN,1887,,Away,26,111,34,3,8,2,21,29,2,15,1,0,1,27,14
+"McPhee, Bid",CIN,1887,,Away,27,115,34,3,8,2,21,29,2,15,1,0,1,27,15
 "McPhee, Bid",CIN,1887,,Home,32,125,40,4,6,0,23,32,2,13,0,0,0,34,11
-"McPhee, Bid",CIN,1887,,VS. LHP,25,62,25,2,3,0,0,0,0,7,0,0,0,0,0
-"McPhee, Bid",CIN,1887,,VS. RHP,53,174,49,5,11,2,0,0,4,21,0,0,0,0,0
+"McPhee, Bid",CIN,1887,,VS. LHP,26,63,25,2,3,0,0,0,0,7,0,0,0,0,0
+"McPhee, Bid",CIN,1887,,VS. RHP,54,177,49,5,11,2,0,0,4,21,0,0,0,0,0
 "Phillips, Bill",CIN,1887,,Away,5,8,2,1,0,0,1,2,0,1,0,0,0,0,1
 "Phillips, Bill",CIN,1887,,Home,5,4,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Phillips, Bill",CIN,1887,,VS. LHP,5,5,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -560,14 +561,14 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Poppa, Chris",CIN,1887,Y,Home,3,9,3,0,1,0,1,2,1,0,0,0,0,0,0
 "Poppa, Chris",CIN,1887,Y,VS. LHP,6,13,4,2,0,0,0,0,0,0,0,0,0,0,0
 "Poppa, Chris",CIN,1887,Y,VS. RHP,9,24,11,2,1,0,0,0,3,2,0,0,0,0,0
-"Radbourn, Charley",CIN,1887,,Away,12,29,3,0,0,0,2,4,4,3,0,5,0,0,0
+"Radbourn, Charley",CIN,1887,,Away,13,30,3,0,0,0,2,4,4,3,0,6,0,0,0
 "Radbourn, Charley",CIN,1887,,Home,17,33,5,2,0,0,4,3,5,1,0,9,1,0,0
 "Radbourn, Charley",CIN,1887,,VS. LHP,7,13,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Radbourn, Charley",CIN,1887,,VS. RHP,23,49,8,2,0,0,0,0,9,4,0,0,0,0,0
-"Reilly, John",CIN,1887,,Away,25,115,40,9,2,3,32,26,8,9,2,0,2,19,11
+"Radbourn, Charley",CIN,1887,,VS. RHP,24,50,8,2,0,0,0,0,9,4,0,0,0,0,0
+"Reilly, John",CIN,1887,,Away,26,119,40,9,2,3,32,26,8,9,2,0,2,19,11
 "Reilly, John",CIN,1887,,Home,32,139,50,9,4,3,35,29,5,6,0,0,2,20,9
 "Reilly, John",CIN,1887,,VS. LHP,28,68,24,9,0,0,0,0,4,5,0,0,0,0,0
-"Reilly, John",CIN,1887,,VS. RHP,52,186,66,9,6,6,0,0,9,10,0,0,0,0,0
+"Reilly, John",CIN,1887,,VS. RHP,53,190,66,9,6,6,0,0,9,10,0,0,0,0,0
 "Seger, Bryan",CIN,1887,Y,Away,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 "Seger, Bryan",CIN,1887,Y,Home,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Seger, Bryan",CIN,1887,Y,VS. RHP,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -575,36 +576,36 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Sommer, Joe",CIN,1887,,Home,19,63,14,4,0,0,6,15,2,10,0,2,0,3,2
 "Sommer, Joe",CIN,1887,,VS. LHP,16,34,8,1,0,0,0,0,0,4,0,0,0,0,0
 "Sommer, Joe",CIN,1887,,VS. RHP,22,78,20,4,0,0,0,0,2,11,0,0,0,0,0
-"Wiedman, Stump",CIN,1887,,Away,12,6,3,0,0,0,3,4,0,3,1,0,0,0,0
+"Wiedman, Stump",CIN,1887,,Away,13,6,3,0,0,0,3,4,0,3,1,0,0,0,0
 "Wiedman, Stump",CIN,1887,,Home,18,12,5,1,0,0,4,2,0,1,0,0,0,0,0
 "Wiedman, Stump",CIN,1887,,VS. LHP,3,3,1,1,0,0,0,0,0,0,0,0,0,0,0
 "Wiedman, Stump",CIN,1887,,VS. RHP,13,15,7,0,0,0,0,0,0,4,0,0,0,0,0
-"Allen, Myron",LOU,1887,,Away,24,65,17,4,2,1,10,18,1,8,0,4,2,5,2
+"Allen, Myron",LOU,1887,,Away,25,65,17,4,2,1,10,18,1,8,0,4,2,5,2
 "Allen, Myron",LOU,1887,,Home,27,85,25,3,2,1,13,14,3,1,0,0,1,4,4
 "Allen, Myron",LOU,1887,,VS. LHP,17,44,12,3,0,1,0,0,2,5,0,0,0,0,0
 "Allen, Myron",LOU,1887,,VS. RHP,39,106,30,4,4,1,0,0,2,4,0,0,0,0,0
-"Andrews, Ed",LOU,1887,,Away,1,3,1,0,0,0,0,0,0,1,0,0,0,0,0
+"Andrews, Ed",LOU,1887,,Away,2,8,3,2,0,0,0,2,0,1,0,0,0,0,0
 "Andrews, Ed",LOU,1887,,Home,4,16,7,1,1,0,0,5,1,2,0,0,0,1,1
 "Andrews, Ed",LOU,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Andrews, Ed",LOU,1887,,VS. RHP,5,18,8,1,1,0,0,0,1,3,0,0,0,0,0
-"Brown, Willard",LOU,1887,,Away,20,53,11,0,1,1,10,5,3,4,3,5,2,4,5
+"Andrews, Ed",LOU,1887,,VS. RHP,6,23,10,3,1,0,0,0,1,3,0,0,0,0,0
+"Brown, Willard",LOU,1887,,Away,21,56,13,0,1,1,11,6,3,4,3,5,2,4,5
 "Brown, Tom",LOU,1887,,Away,19,53,12,1,0,0,9,6,4,2,0,2,0,3,0
 "Brown, Tom",LOU,1887,,Home,12,33,10,1,0,0,6,8,3,1,1,0,0,4,1
 "Brown, Willard",LOU,1887,,Home,9,25,9,0,0,0,4,7,2,1,0,1,0,1,0
 "Brown, Willard",LOU,1887,,VS. LHP,8,21,4,0,0,0,0,0,1,2,0,0,0,0,0
-"Brown, Willard",LOU,1887,,VS. RHP,23,57,16,0,1,1,0,0,4,3,0,0,0,0,0
+"Brown, Willard",LOU,1887,,VS. RHP,24,60,18,0,1,1,0,0,4,3,0,0,0,0,0
 "Brown, Tom",LOU,1887,,VS. RHP,27,86,22,2,0,0,0,0,7,3,0,0,0,0,0
-"Clem, Randy",LOU,1887,Y,Away,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Clem, Randy",LOU,1887,Y,Away,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Clem, Randy",LOU,1887,Y,Home,5,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Clem, Randy",LOU,1887,Y,VS. LHP,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Conway, Dick",LOU,1887,,Away,9,9,7,1,0,0,3,3,0,0,0,0,0,0,0
 "Conway, Dick",LOU,1887,,Home,16,13,4,0,0,0,2,1,0,0,0,0,0,0,0
 "Conway, Dick",LOU,1887,,VS. LHP,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Conway, Dick",LOU,1887,,VS. RHP,11,20,10,1,0,0,0,0,0,0,0,0,0,0,0
-"Cushman, Ed",LOU,1887,,Away,10,9,2,0,1,1,4,3,0,0,0,0,0,0,0
+"Cushman, Ed",LOU,1887,,Away,11,10,2,0,1,1,4,3,0,0,0,0,0,0,0
 "Cushman, Ed",LOU,1887,,Home,13,8,3,0,0,0,2,1,0,1,0,0,0,0,0
 "Cushman, Ed",LOU,1887,,VS. LHP,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
-"Cushman, Ed",LOU,1887,,VS. RHP,9,16,4,0,1,1,0,0,0,1,0,0,0,0,0
+"Cushman, Ed",LOU,1887,,VS. RHP,10,17,4,0,1,1,0,0,0,1,0,0,0,0,0
 "Daily, Ed",LOU,1887,,Away,24,99,31,9,0,2,16,18,5,5,0,3,1,10,4
 "Daily, Con",LOU,1887,,Away,5,8,0,0,0,0,0,1,1,1,0,1,1,1,0
 "Daily, Con",LOU,1887,,Home,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -612,44 +613,44 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Daily, Ed",LOU,1887,,VS. LHP,14,37,8,1,0,1,0,0,1,2,0,0,0,0,0
 "Daily, Ed",LOU,1887,,VS. RHP,41,144,45,10,2,4,0,0,10,6,0,0,0,0,0
 "Daily, Con",LOU,1887,,VS. RHP,6,11,0,0,0,0,0,0,1,1,0,0,0,0,0
-"Dealy, Pat",LOU,1887,,Away,7,6,3,0,0,0,0,1,0,0,0,0,0,0,1
+"Dealy, Pat",LOU,1887,,Away,8,6,3,0,0,0,0,1,0,0,0,0,0,0,1
 "Dealy, Pat",LOU,1887,,Home,16,41,6,0,0,0,3,9,1,0,0,0,2,6,1
 "Dealy, Pat",LOU,1887,,VS. LHP,5,14,1,0,0,0,0,0,1,0,0,0,0,0,0
 "Dealy, Pat",LOU,1887,,VS. RHP,14,33,8,0,0,0,0,0,0,0,0,0,0,0,0
-"Denny, Jerry",LOU,1887,,Away,26,99,35,14,0,0,21,15,2,5,0,0,1,7,7
+"Denny, Jerry",LOU,1887,,Away,27,103,35,14,0,0,21,15,2,5,0,0,1,7,7
 "Denny, Jerry",LOU,1887,,Home,30,114,43,7,4,1,15,15,4,2,2,0,1,6,8
 "Denny, Jerry",LOU,1887,,VS. LHP,21,63,22,6,2,0,0,0,1,3,0,0,0,0,0
-"Denny, Jerry",LOU,1887,,VS. RHP,47,150,56,15,2,1,0,0,5,4,0,0,0,0,0
+"Denny, Jerry",LOU,1887,,VS. RHP,48,154,56,15,2,1,0,0,5,4,0,0,0,0,0
 "Enzer, Bernie",LOU,1887,Y,Away,6,1,0,0,0,0,0,0,1,0,0,1,0,0,0
 "Enzer, Bernie",LOU,1887,Y,Home,5,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Enzer, Bernie",LOU,1887,Y,VS. RHP,2,2,0,0,0,0,0,0,2,0,0,0,0,0,0
-"Glasscock, Jack",LOU,1887,,Away,26,96,23,2,2,0,7,21,1,10,0,0,2,17,5
+"Glasscock, Jack",LOU,1887,,Away,27,99,25,3,2,0,9,21,1,11,0,0,2,17,6
 "Glasscock, Jack",LOU,1887,,Home,32,123,35,4,1,1,22,22,1,15,0,0,3,11,10
 "Glasscock, Jack",LOU,1887,,VS. LHP,20,58,20,1,1,0,0,0,0,7,0,0,0,0,0
-"Glasscock, Jack",LOU,1887,,VS. RHP,50,161,38,5,2,1,0,0,2,18,0,0,0,0,0
+"Glasscock, Jack",LOU,1887,,VS. RHP,51,164,40,6,2,1,0,0,2,19,0,0,0,0,0
 "Hankinson, Frank",LOU,1887,,Away,8,7,1,1,0,0,2,1,0,0,0,0,0,1,0
 "Hankinson, Frank",LOU,1887,,Home,16,15,3,1,0,0,0,5,0,3,0,0,0,0,0
 "Hankinson, Frank",LOU,1887,,VS. LHP,12,12,2,0,0,0,0,0,0,0,0,0,0,0,0
 "Hankinson, Frank",LOU,1887,,VS. RHP,12,10,2,2,0,0,0,0,0,3,0,0,0,0,0
-"Healy, John",LOU,1887,,Away,10,14,6,2,0,0,1,5,3,1,0,1,0,0,0
+"Healy, John",LOU,1887,,Away,11,16,7,2,0,0,1,5,4,1,0,2,0,0,0
 "Healy, John",LOU,1887,,Home,11,16,3,0,0,0,1,0,6,0,0,3,0,0,0
 "Healy, John",LOU,1887,,VS. LHP,1,2,0,0,0,0,0,0,1,0,0,0,0,0,0
-"Healy, John",LOU,1887,,VS. RHP,13,28,9,2,0,0,0,0,8,1,0,0,0,0,0
-"Hellyer, Alan",LOU,1887,Y,Away,13,15,8,1,0,1,7,4,2,1,0,0,0,0,0
+"Healy, John",LOU,1887,,VS. RHP,14,30,10,2,0,0,0,0,9,1,0,0,0,0,0
+"Hellyer, Alan",LOU,1887,Y,Away,14,16,8,1,0,1,7,4,3,1,0,0,0,0,0
 "Hellyer, Alan",LOU,1887,Y,Home,24,35,9,0,0,0,1,6,7,5,0,0,0,0,0
 "Hellyer, Alan",LOU,1887,Y,VS. LHP,10,14,6,0,0,0,0,0,3,2,0,0,0,0,0
-"Hellyer, Alan",LOU,1887,Y,VS. RHP,24,36,11,1,0,1,0,0,6,4,0,0,0,0,0
-"Hines, Paul",LOU,1887,,Away,1,4,1,0,0,0,0,0,0,0,0,0,0,0,1
+"Hellyer, Alan",LOU,1887,Y,VS. RHP,25,37,11,1,0,1,0,0,7,4,0,0,0,0,0
+"Hines, Paul",LOU,1887,,Away,2,8,2,0,0,0,0,1,0,0,0,0,0,0,1
 "Hines, Paul",LOU,1887,,Home,4,17,3,0,0,0,1,1,1,0,0,0,0,0,2
 "Hines, Paul",LOU,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Hines, Paul",LOU,1887,,VS. RHP,5,20,4,0,0,0,0,0,1,0,0,0,0,0,0
+"Hines, Paul",LOU,1887,,VS. RHP,6,24,5,0,0,0,0,0,1,0,0,0,0,0,0
 "Hoffmiester, Jeffrey",LOU,1887,Y,Away,4,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Hoffmiester, Jeffrey",LOU,1887,Y,Home,3,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 "Hoffmiester, Jeffrey",LOU,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
-"Killingsworth, Timothy",LOU,1887,Y,Away,7,28,10,1,0,0,5,6,1,2,0,0,0,0,0
+"Killingsworth, Timothy",LOU,1887,Y,Away,8,32,10,1,0,0,5,7,1,2,0,0,0,0,0
 "Killingsworth, Timothy",LOU,1887,Y,Home,20,53,16,4,2,0,8,10,2,3,0,3,1,0,0
 "Killingsworth, Timothy",LOU,1887,Y,VS. LHP,4,10,2,0,1,0,0,0,0,0,0,0,0,0,0
-"Killingsworth, Timothy",LOU,1887,Y,VS. RHP,24,71,24,5,1,0,0,0,3,5,0,0,0,0,0
+"Killingsworth, Timothy",LOU,1887,Y,VS. RHP,25,75,24,5,1,0,0,0,3,5,0,0,0,0,0
 "Kilroy, Matt",LOU,1887,,Away,16,31,7,1,0,0,5,3,0,4,0,0,0,0,0
 "Kilroy, Matt",LOU,1887,,Home,18,24,8,0,1,0,5,5,0,3,0,3,0,1,0
 "Kilroy, Matt",LOU,1887,,VS. LHP,12,18,3,0,0,0,0,0,0,5,0,0,0,0,0
@@ -658,14 +659,14 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Lops, William",LOU,1887,Y,Home,8,5,2,0,1,0,3,1,1,0,0,0,0,0,0
 "Lops, William",LOU,1887,Y,VS. LHP,5,8,1,1,0,0,0,0,0,1,0,0,0,0,0
 "Lops, William",LOU,1887,Y,VS. RHP,17,30,8,1,4,0,0,0,1,0,0,0,0,0,0
-"O'Brien, Billy",LOU,1887,,Away,26,100,25,5,2,2,12,17,1,13,0,0,0,4,1
+"O'Brien, Billy",LOU,1887,,Away,27,103,27,5,3,3,15,19,1,13,1,0,0,4,1
 "O'Brien, Billy",LOU,1887,,Home,32,121,31,2,3,5,22,17,5,3,3,0,0,1,4
 "O'Brien, Billy",LOU,1887,,VS. LHP,17,52,14,1,2,2,0,0,2,2,0,0,0,0,0
-"O'Brien, Billy",LOU,1887,,VS. RHP,49,169,42,6,3,5,0,0,4,14,0,0,0,0,0
-"Ogilby, Luke",LOU,1887,Y,Away,14,26,10,2,1,0,4,5,3,1,0,0,0,1,0
+"O'Brien, Billy",LOU,1887,,VS. RHP,50,172,44,6,4,6,0,0,4,14,0,0,0,0,0
+"Ogilby, Luke",LOU,1887,Y,Away,15,30,10,2,1,0,4,5,3,1,0,0,0,2,0
 "Ogilby, Luke",LOU,1887,Y,Home,9,10,3,1,0,0,2,2,0,0,0,0,1,0,1
-"Ogilby, Luke",LOU,1887,Y,VS. RHP,16,36,13,3,1,0,0,0,3,1,0,0,0,0,0
-"Pfeffer, Fred",LOU,1887,,Away,26,86,29,2,3,4,19,19,2,12,0,0,1,11,8
+"Ogilby, Luke",LOU,1887,Y,VS. RHP,17,40,13,3,1,0,0,0,3,1,0,0,0,0,0
+"Pfeffer, Fred",LOU,1887,,Away,27,86,29,2,3,4,19,19,2,12,0,0,1,11,8
 "Pfeffer, Fred",LOU,1887,,Home,32,106,33,8,1,3,19,17,4,9,1,0,2,6,7
 "Pfeffer, Fred",LOU,1887,,VS. LHP,19,51,13,3,0,1,0,0,1,8,0,0,0,0,0
 "Pfeffer, Fred",LOU,1887,,VS. RHP,48,141,49,7,4,6,0,0,5,13,0,0,0,0,0
@@ -680,14 +681,14 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Rumbleton, Newt",LOU,1887,Y,Home,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Rumbleton, Newt",LOU,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Rumbleton, Newt",LOU,1887,Y,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Sherman, Michael",LOU,1887,Y,Away,21,46,13,0,0,0,7,9,1,4,0,1,1,0,0
+"Sherman, Michael",LOU,1887,Y,Away,22,47,14,0,0,0,7,9,1,4,0,1,1,0,0
 "Sherman, Michael",LOU,1887,Y,Home,17,31,7,2,1,0,2,3,4,0,0,0,0,0,0
 "Sherman, Michael",LOU,1887,Y,VS. LHP,5,10,3,1,1,0,0,0,1,1,0,0,0,0,0
-"Sherman, Michael",LOU,1887,Y,VS. RHP,31,67,17,1,0,0,0,0,4,3,0,0,0,0,0
-"Strawhecker, Dave",LOU,1887,Y,Away,2,8,0,0,0,0,0,1,2,0,0,0,0,0,0
+"Sherman, Michael",LOU,1887,Y,VS. RHP,32,68,18,1,0,0,0,0,4,3,0,0,0,0,0
+"Strawhecker, Dave",LOU,1887,Y,Away,3,9,0,0,0,0,0,1,2,0,0,0,0,0,0
 "Strawhecker, Dave",LOU,1887,Y,Home,10,24,6,1,0,0,4,2,4,0,2,0,0,0,0
 "Strawhecker, Dave",LOU,1887,Y,VS. LHP,5,12,4,1,0,0,0,0,0,0,0,0,0,0,0
-"Strawhecker, Dave",LOU,1887,Y,VS. RHP,7,20,2,0,0,0,0,0,6,0,0,0,0,0,0
+"Strawhecker, Dave",LOU,1887,Y,VS. RHP,8,21,2,0,0,0,0,0,6,0,0,0,0,0,0
 "Wassermann, Brice",LOU,1887,Y,Away,9,23,5,0,1,0,1,1,1,0,0,0,0,0,2
 "Wassermann, Brice",LOU,1887,Y,Home,6,14,6,1,0,0,3,1,0,0,0,0,0,0,1
 "Wassermann, Brice",LOU,1887,Y,VS. LHP,6,21,7,0,1,0,0,0,0,0,0,0,0,0,0
@@ -696,18 +697,18 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Welch, Mickey",LOU,1887,,Home,20,16,5,0,0,0,1,3,0,0,0,3,0,0,0
 "Welch, Mickey",LOU,1887,,VS. LHP,7,8,2,0,0,0,0,0,0,0,0,0,0,0,0
 "Welch, Mickey",LOU,1887,,VS. RHP,19,26,10,2,0,0,0,0,0,0,0,0,0,0,0
-"Werrick, Joe",LOU,1887,,Away,24,26,12,2,0,0,3,9,0,1,0,0,0,1,2
+"Werrick, Joe",LOU,1887,,Away,25,27,12,2,0,0,3,9,0,1,0,0,0,1,2
 "Werrick, Joe",LOU,1887,,Home,27,39,8,1,0,0,4,9,4,3,2,0,0,6,1
 "Werrick, Joe",LOU,1887,,VS. LHP,15,26,6,1,0,0,0,0,2,2,0,0,0,0,0
-"Werrick, Joe",LOU,1887,,VS. RHP,33,39,14,2,0,0,0,0,2,2,0,0,0,0,0
+"Werrick, Joe",LOU,1887,,VS. RHP,34,40,14,2,0,0,0,0,2,2,0,0,0,0,0
 "White, Bill",LOU,1887,,Away,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "White, Bill",LOU,1887,,Home,9,16,2,0,0,0,2,0,0,0,0,0,0,0,0
 "White, Bill",LOU,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "White, Bill",LOU,1887,,VS. RHP,8,17,2,0,0,0,0,0,0,0,0,0,0,0,0
-"Zeppelin, Steve",LOU,1887,Y,Away,16,7,2,0,0,0,2,0,1,0,0,0,0,0,0
+"Zeppelin, Steve",LOU,1887,Y,Away,17,8,2,0,0,0,2,0,1,0,0,0,0,0,0
 "Zeppelin, Steve",LOU,1887,Y,Home,13,6,3,0,0,0,1,0,0,0,0,0,0,0,0
 "Zeppelin, Steve",LOU,1887,Y,VS. LHP,3,3,2,0,0,0,0,0,0,0,0,0,0,0,0
-"Zeppelin, Steve",LOU,1887,Y,VS. RHP,10,10,3,0,0,0,0,0,1,0,0,0,0,0,0
+"Zeppelin, Steve",LOU,1887,Y,VS. RHP,11,11,3,0,0,0,0,0,1,0,0,0,0,0,0
 "Zimmer, Chief",LOU,1887,,Away,15,9,2,1,0,0,2,1,0,0,1,0,0,0,0
 "Zimmer, Chief",LOU,1887,,Home,6,8,2,0,0,0,0,1,1,2,0,3,0,0,0
 "Zimmer, Chief",LOU,1887,,VS. LHP,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -719,17 +720,17 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Baldwin, Mark",NYG,1887,,VS. LHP,5,10,3,0,0,1,0,0,2,0,0,0,0,0,0
 "Baldwin, Mark",NYG,1887,,VS. RHP,24,47,10,1,1,1,0,0,10,3,0,0,0,0,0
 "Burns, Oyster",NYG,1887,,Away,29,137,46,7,3,3,33,41,6,18,0,0,1,17,9
-"Burns, Oyster",NYG,1887,,Home,29,126,46,9,3,1,17,35,3,13,0,0,0,17,5
-"Burns, Oyster",NYG,1887,,VS. LHP,29,78,30,3,2,0,0,0,4,6,0,0,0,0,0
-"Burns, Oyster",NYG,1887,,VS. RHP,52,185,62,13,4,4,0,0,5,25,0,0,0,0,0
+"Burns, Oyster",NYG,1887,,Home,30,130,46,9,3,1,17,35,5,13,0,0,0,17,5
+"Burns, Oyster",NYG,1887,,VS. LHP,30,81,30,3,2,0,0,0,5,6,0,0,0,0,0
+"Burns, Oyster",NYG,1887,,VS. RHP,53,186,62,13,4,4,0,0,6,25,0,0,0,0,0
 "Chandler, John",NYG,1887,Y,Away,12,59,25,3,0,0,14,15,0,0,0,0,0,3,2
-"Chandler, John",NYG,1887,Y,Home,19,74,23,3,0,1,7,10,2,5,0,0,2,3,1
-"Chandler, John",NYG,1887,Y,VS. LHP,21,59,19,2,0,0,0,0,1,2,0,0,0,0,0
-"Chandler, John",NYG,1887,Y,VS. RHP,28,74,29,4,0,1,0,0,1,3,0,0,0,0,0
+"Chandler, John",NYG,1887,Y,Home,20,78,24,3,0,1,8,12,2,5,0,0,2,3,1
+"Chandler, John",NYG,1887,Y,VS. LHP,22,62,19,2,0,0,0,0,1,2,0,0,0,0,0
+"Chandler, John",NYG,1887,Y,VS. RHP,29,75,30,4,0,1,0,0,1,3,0,0,0,0,0
 "Deasley, Pat",NYG,1887,,Away,15,11,7,1,0,0,1,5,0,4,0,0,0,0,0
-"Deasley, Pat",NYG,1887,,Home,18,32,7,2,0,0,2,1,2,1,0,0,0,0,0
+"Deasley, Pat",NYG,1887,,Home,19,33,7,2,0,0,2,1,2,1,0,0,0,0,0
 "Deasley, Pat",NYG,1887,,VS. LHP,7,15,3,1,0,0,0,0,0,2,0,0,0,0,0
-"Deasley, Pat",NYG,1887,,VS. RHP,30,28,11,2,0,0,0,0,2,3,0,0,0,0,0
+"Deasley, Pat",NYG,1887,,VS. RHP,31,29,11,2,0,0,0,0,2,3,0,0,0,0,0
 "Dorgan, Mike",NYG,1887,,Away,16,71,19,4,0,0,10,12,2,3,0,0,0,4,2
 "Dorgan, Mike",NYG,1887,,Home,10,39,11,3,0,0,13,8,1,5,0,0,1,8,3
 "Dorgan, Mike",NYG,1887,,VS. LHP,14,33,15,3,0,0,0,0,0,0,0,0,0,0,0
@@ -738,27 +739,27 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Frase, Evan",NYG,1887,Y,Home,6,2,1,0,0,0,0,0,0,0,0,1,0,0,0
 "Frase, Evan",NYG,1887,Y,VS. RHP,4,4,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Gilks, Bob",NYG,1887,,Away,12,4,1,0,0,0,0,2,0,0,0,0,0,0,0
-"Gilks, Bob",NYG,1887,,Home,18,7,1,0,0,0,0,3,0,2,0,0,0,0,0
+"Gilks, Bob",NYG,1887,,Home,19,7,1,0,0,0,0,3,0,2,0,1,0,0,0
 "Gilks, Bob",NYG,1887,,VS. LHP,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Gilks, Bob",NYG,1887,,VS. RHP,11,9,1,0,0,0,0,0,0,2,0,0,0,0,0
 "Gillespie, Pete",NYG,1887,,Away,11,47,11,1,0,1,12,7,1,2,0,0,0,6,2
-"Gillespie, Pete",NYG,1887,,Home,11,44,13,2,1,0,9,4,3,3,0,0,0,5,5
-"Gillespie, Pete",NYG,1887,,VS. LHP,11,31,8,2,1,0,0,0,1,3,0,0,0,0,0
-"Gillespie, Pete",NYG,1887,,VS. RHP,20,60,16,1,0,1,0,0,3,2,0,0,0,0,0
+"Gillespie, Pete",NYG,1887,,Home,12,48,13,2,1,0,9,4,3,3,0,0,0,5,5
+"Gillespie, Pete",NYG,1887,,VS. LHP,12,34,8,2,1,0,0,0,1,3,0,0,0,0,0
+"Gillespie, Pete",NYG,1887,,VS. RHP,21,61,16,1,0,1,0,0,3,2,0,0,0,0,0
 "Greenwood, Bill",NYG,1887,,Away,29,124,44,4,2,1,23,25,6,19,0,0,2,32,14
-"Greenwood, Bill",NYG,1887,,Home,29,119,30,4,1,0,13,11,6,8,0,0,1,16,12
-"Greenwood, Bill",NYG,1887,,VS. LHP,27,65,25,4,1,0,0,0,3,10,0,0,0,0,0
-"Greenwood, Bill",NYG,1887,,VS. RHP,56,178,49,4,2,1,0,0,9,17,0,0,0,0,0
+"Greenwood, Bill",NYG,1887,,Home,30,121,31,4,1,0,13,12,6,10,0,0,1,17,13
+"Greenwood, Bill",NYG,1887,,VS. LHP,28,67,26,4,1,0,0,0,3,11,0,0,0,0,0
+"Greenwood, Bill",NYG,1887,,VS. RHP,57,178,49,4,2,1,0,0,9,18,0,0,0,0,0
 "Gunning, Tom",NYG,1887,,Away,4,8,1,0,0,1,1,3,0,0,0,0,0,1,0
 "Gunning, Tom",NYG,1887,,Home,5,17,1,0,0,0,1,2,1,1,0,0,1,2,1
 "Gunning, Tom",NYG,1887,,VS. RHP,9,25,2,0,0,1,0,0,1,1,0,0,0,0,0
 "Jun, Darin",NYG,1887,Y,Away,8,33,13,3,0,0,7,8,3,1,0,0,1,0,0
-"Jun, Darin",NYG,1887,Y,Home,6,24,10,5,0,1,8,5,4,2,0,0,0,0,0
-"Jun, Darin",NYG,1887,Y,VS. LHP,14,40,14,4,0,1,0,0,7,2,0,0,0,0,0
-"Jun, Darin",NYG,1887,Y,VS. RHP,10,17,9,4,0,0,0,0,0,1,0,0,0,0,0
+"Jun, Darin",NYG,1887,Y,Home,7,27,11,6,0,1,9,5,4,3,0,0,0,0,0
+"Jun, Darin",NYG,1887,Y,VS. LHP,15,43,15,5,0,1,0,0,7,2,0,0,0,0,0
+"Jun, Darin",NYG,1887,Y,VS. RHP,11,17,9,4,0,0,0,0,0,2,0,0,0,0,0
 "Keefe, Tim",NYG,1887,,Away,15,42,9,3,0,0,10,3,9,5,2,7,0,0,1
-"Keefe, Tim",NYG,1887,,Home,14,38,11,2,0,1,3,8,5,2,0,4,0,0,0
-"Keefe, Tim",NYG,1887,,VS. LHP,17,34,8,1,0,0,0,0,8,2,0,0,0,0,0
+"Keefe, Tim",NYG,1887,,Home,15,40,11,2,0,1,3,8,5,2,0,4,0,0,0
+"Keefe, Tim",NYG,1887,,VS. LHP,18,36,8,1,0,0,0,0,8,2,0,0,0,0,0
 "Keefe, Tim",NYG,1887,,VS. RHP,19,46,12,4,0,1,0,0,6,5,0,0,0,0,0
 "Latson, Anthony",NYG,1887,Y,Away,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Maris, Noah",NYG,1887,Y,Away,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -768,17 +769,17 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Mattimore, Mike",NYG,1887,,VS. LHP,3,3,2,0,0,0,0,0,1,0,0,0,0,0,0
 "Mattimore, Mike",NYG,1887,,VS. RHP,4,4,1,0,0,0,0,0,1,0,0,0,0,0,0
 "McKinnon, Alex",NYG,1887,,Away,11,39,20,4,0,0,15,10,1,5,0,0,0,1,0
-"McKinnon, Alex",NYG,1887,,Home,14,49,19,8,0,0,15,14,3,5,0,0,0,0,0
-"McKinnon, Alex",NYG,1887,,VS. LHP,19,60,30,9,0,0,0,0,2,8,0,0,0,0,0
-"McKinnon, Alex",NYG,1887,,VS. RHP,21,28,9,3,0,0,0,0,2,2,0,0,0,0,0
+"McKinnon, Alex",NYG,1887,,Home,15,52,20,8,0,0,15,15,3,6,0,0,0,0,0
+"McKinnon, Alex",NYG,1887,,VS. LHP,20,62,31,9,0,0,0,0,2,9,0,0,0,0,0
+"McKinnon, Alex",NYG,1887,,VS. RHP,22,29,9,3,0,0,0,0,2,2,0,0,0,0,0
 "Milligan, Jocko",NYG,1887,,Away,21,90,24,7,0,1,21,14,3,9,3,0,3,0,1
 "Milligan, Jocko",NYG,1887,,Home,20,77,29,7,0,2,13,11,0,4,0,0,1,0,0
 "Milligan, Jocko",NYG,1887,,VS. LHP,11,16,7,3,0,0,0,0,0,1,0,0,0,0,0
 "Milligan, Jocko",NYG,1887,,VS. RHP,39,151,46,11,0,3,0,0,3,12,0,0,0,0,0
 "O'Neill, Tip",NYG,1887,,Away,29,127,59,11,9,1,40,45,2,20,1,0,2,10,8
-"O'Neill, Tip",NYG,1887,,Home,29,116,48,9,2,2,29,28,4,16,1,0,2,10,9
-"O'Neill, Tip",NYG,1887,,VS. LHP,29,68,31,8,2,1,0,0,1,13,0,0,0,0,0
-"O'Neill, Tip",NYG,1887,,VS. RHP,53,175,76,12,9,2,0,0,5,23,0,0,0,0,0
+"O'Neill, Tip",NYG,1887,,Home,30,120,49,10,2,2,29,28,4,16,1,0,2,11,9
+"O'Neill, Tip",NYG,1887,,VS. LHP,30,71,32,9,2,1,0,0,1,13,0,0,0,0,0
+"O'Neill, Tip",NYG,1887,,VS. RHP,54,176,76,12,9,2,0,0,5,23,0,0,0,0,0
 "Tate, Pop",NYG,1887,,Away,21,85,20,3,0,0,11,11,1,6,2,0,1,0,0
 "Tate, Pop",NYG,1887,,Home,15,56,13,1,0,0,5,5,2,0,1,0,0,0,0
 "Tate, Pop",NYG,1887,,VS. LHP,9,13,6,1,0,0,0,0,0,0,0,0,0,0,0
@@ -792,17 +793,17 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Toole, Steve",NYG,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Toole, Steve",NYG,1887,,VS. RHP,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Ward, John",NYG,1887,,Away,29,143,54,4,2,0,15,43,1,14,0,2,1,29,14
-"Ward, John",NYG,1887,,Home,29,129,49,10,1,1,13,31,1,9,0,1,2,15,16
-"Ward, John",NYG,1887,,VS. LHP,26,80,22,6,0,0,0,0,0,5,0,0,0,0,0
-"Ward, John",NYG,1887,,VS. RHP,51,192,81,8,3,1,0,0,2,18,0,0,0,0,0
+"Ward, John",NYG,1887,,Home,30,133,50,10,1,1,14,31,1,9,0,1,3,16,17
+"Ward, John",NYG,1887,,VS. LHP,27,82,22,6,0,0,0,0,0,5,0,0,0,0,0
+"Ward, John",NYG,1887,,VS. RHP,52,194,82,8,3,1,0,0,2,18,0,0,0,0,0
 "Clark, Bob",PAT,1887,,Away,9,36,7,1,0,0,5,2,1,0,0,0,0,2,0
 "Clark, Bob",PAT,1887,,Home,13,53,12,0,0,0,4,6,2,0,2,1,0,0,2
 "Clark, Bob",PAT,1887,,VS. LHP,9,23,8,1,0,0,0,0,1,0,0,0,0,0,0
 "Clark, Bob",PAT,1887,,VS. RHP,21,66,11,0,0,0,0,0,2,0,0,0,0,0,0
 "Coleman, John",PAT,1887,,Away,28,98,30,6,2,0,21,10,9,7,2,0,0,5,1
-"Coleman, John",PAT,1887,,Home,28,103,33,4,3,1,20,15,10,11,0,0,0,6,3
-"Coleman, John",PAT,1887,,VS. LHP,28,62,21,5,3,0,0,0,5,7,0,0,0,0,0
-"Coleman, John",PAT,1887,,VS. RHP,50,139,42,5,2,1,0,0,14,11,0,0,0,0,0
+"Coleman, John",PAT,1887,,Home,29,107,34,4,3,1,20,15,10,11,0,0,0,6,3
+"Coleman, John",PAT,1887,,VS. LHP,29,63,21,5,3,0,0,0,5,7,0,0,0,0,0
+"Coleman, John",PAT,1887,,VS. RHP,51,142,43,5,2,1,0,0,14,11,0,0,0,0,0
 "Daily, Hugh",PAT,1887,,Away,19,7,3,0,0,0,0,2,0,0,0,0,0,0,0
 "Daily, Hugh",PAT,1887,,Home,21,10,0,0,0,0,0,0,1,0,0,2,0,0,0
 "Daily, Hugh",PAT,1887,,VS. LHP,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -812,15 +813,15 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Esterbrook, Dude",PAT,1887,,VS. LHP,4,8,1,0,0,0,0,0,1,1,0,0,0,0,0
 "Esterbrook, Dude",PAT,1887,,VS. RHP,11,25,3,2,0,0,0,0,1,2,0,0,0,0,0
 "Fennelly, Frank",PAT,1887,,Away,28,117,38,8,4,5,32,25,5,13,1,0,0,11,12
-"Fennelly, Frank",PAT,1887,,Home,30,122,36,5,3,3,30,24,5,20,2,0,1,20,8
-"Fennelly, Frank",PAT,1887,,VS. LHP,29,71,24,5,3,4,0,0,3,7,0,0,0,0,0
-"Fennelly, Frank",PAT,1887,,VS. RHP,54,168,50,8,4,4,0,0,7,26,0,0,0,0,0
+"Fennelly, Frank",PAT,1887,,Home,31,126,36,5,3,3,30,24,5,20,2,0,1,21,8
+"Fennelly, Frank",PAT,1887,,VS. LHP,30,72,24,5,3,4,0,0,3,7,0,0,0,0,0
+"Fennelly, Frank",PAT,1887,,VS. RHP,55,171,50,8,4,4,0,0,7,26,0,0,0,0,0
 "Hart, Bill",PAT,1887,,Away,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Hart, Bill",PAT,1887,,Home,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Hart, Bill",PAT,1887,,Home,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hogan, Eddie",PAT,1887,,Away,17,21,3,0,0,0,3,4,1,2,0,0,0,1,0
-"Hogan, Eddie",PAT,1887,,Home,16,19,6,1,0,0,1,8,1,4,0,0,0,1,0
-"Hogan, Eddie",PAT,1887,,VS. LHP,12,12,1,0,0,0,0,0,2,0,0,0,0,0,0
-"Hogan, Eddie",PAT,1887,,VS. RHP,21,28,8,1,0,0,0,0,0,6,0,0,0,0,0
+"Hogan, Eddie",PAT,1887,,Home,17,23,7,1,0,0,1,8,1,5,0,0,0,1,1
+"Hogan, Eddie",PAT,1887,,VS. LHP,13,13,1,0,0,0,0,0,2,0,0,0,0,0,0
+"Hogan, Eddie",PAT,1887,,VS. RHP,22,31,9,1,0,0,0,0,0,7,0,0,0,0,0
 "Kappel, Heinie",PAT,1887,,Away,11,29,9,1,2,0,6,5,0,0,0,1,0,0,0
 "Kappel, Heinie",PAT,1887,,Home,7,12,4,0,1,0,4,1,0,0,0,0,0,1,0
 "Kappel, Heinie",PAT,1887,,VS. LHP,5,7,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -833,47 +834,47 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Leitner, Doc",PAT,1887,,Home,15,4,1,0,0,0,0,1,2,0,0,0,0,0,0
 "Leitner, Doc",PAT,1887,,VS. RHP,7,7,2,0,0,0,0,0,3,0,0,0,0,0,0
 "Lyons, Denny",PAT,1887,,Away,28,113,45,12,2,1,33,23,2,13,0,0,3,16,8
-"Lyons, Denny",PAT,1887,,Home,30,126,56,12,4,2,35,38,1,18,0,0,1,19,8
-"Lyons, Denny",PAT,1887,,VS. LHP,28,68,26,7,0,0,0,0,0,11,0,0,0,0,0
-"Lyons, Denny",PAT,1887,,VS. RHP,54,171,75,17,6,3,0,0,3,20,0,0,0,0,0
+"Lyons, Denny",PAT,1887,,Home,31,131,57,12,4,2,35,38,1,18,0,0,1,19,9
+"Lyons, Denny",PAT,1887,,VS. LHP,29,70,27,7,0,0,0,0,0,11,0,0,0,0,0
+"Lyons, Denny",PAT,1887,,VS. RHP,55,174,75,17,6,3,0,0,3,20,0,0,0,0,0
 "McCormick, Jim",PAT,1887,,Away,14,25,4,0,0,0,2,1,0,0,1,7,0,0,0
 "McCormick, Jim",PAT,1887,,Home,15,28,8,1,0,0,8,7,0,0,2,4,0,1,0
 "McCormick, Jim",PAT,1887,,VS. LHP,17,27,4,0,0,0,0,0,0,0,0,0,0,0,0
 "McCormick, Jim",PAT,1887,,VS. RHP,15,26,8,1,0,0,0,0,0,0,0,0,0,0,0
 "Myers, Al",PAT,1887,,Away,22,74,18,3,1,0,9,18,2,9,0,20,0,4,3
-"Myers, Al",PAT,1887,,Home,24,82,24,3,1,0,15,17,2,9,0,18,2,3,3
-"Myers, Al",PAT,1887,,VS. LHP,20,48,10,2,1,0,0,0,1,4,0,0,0,0,0
-"Myers, Al",PAT,1887,,VS. RHP,41,108,32,4,1,0,0,0,3,14,0,0,0,0,0
+"Myers, Al",PAT,1887,,Home,25,86,25,3,1,1,18,18,2,9,0,19,2,3,3
+"Myers, Al",PAT,1887,,VS. LHP,21,49,10,2,1,0,0,0,1,4,0,0,0,0,0
+"Myers, Al",PAT,1887,,VS. RHP,42,111,33,4,1,1,0,0,3,14,0,0,0,0,0
 "O'Brien, Jack",PAT,1887,,Away,11,29,9,1,0,0,1,4,0,1,0,2,0,1,2
-"O'Brien, Jack",PAT,1887,,Home,10,17,2,0,0,0,1,2,0,3,0,0,0,0,1
-"O'Brien, Jack",PAT,1887,,VS. LHP,4,7,1,1,0,0,0,0,0,1,0,0,0,0,0
+"O'Brien, Jack",PAT,1887,,Home,11,18,2,0,0,0,1,2,0,3,0,0,0,0,1
+"O'Brien, Jack",PAT,1887,,VS. LHP,5,8,1,1,0,0,0,0,0,1,0,0,0,0,0
 "O'Brien, Jack",PAT,1887,,VS. RHP,18,39,10,0,0,0,0,0,0,3,0,0,0,0,0
 "Purcell, Blondie",PAT,1887,,Away,28,109,23,4,4,0,14,15,6,13,0,1,2,13,8
-"Purcell, Blondie",PAT,1887,,Home,30,119,33,3,5,0,20,21,4,9,3,0,2,13,7
-"Purcell, Blondie",PAT,1887,,VS. LHP,28,69,18,2,4,0,0,0,3,7,0,0,0,0,0
-"Purcell, Blondie",PAT,1887,,VS. RHP,52,159,38,5,5,0,0,0,7,15,0,0,0,0,0
+"Purcell, Blondie",PAT,1887,,Home,31,123,34,4,5,0,20,21,4,9,3,0,2,13,7
+"Purcell, Blondie",PAT,1887,,VS. LHP,29,70,18,2,4,0,0,0,3,7,0,0,0,0,0
+"Purcell, Blondie",PAT,1887,,VS. RHP,53,162,39,6,5,0,0,0,7,15,0,0,0,0,0
 "Reipschlager, Charlie",PAT,1887,,Away,16,49,7,0,1,0,4,2,3,3,1,3,0,1,0
-"Reipschlager, Charlie",PAT,1887,,Home,16,52,13,2,2,0,6,6,2,1,1,9,0,1,0
+"Reipschlager, Charlie",PAT,1887,,Home,17,54,14,2,2,0,6,7,2,2,1,9,0,1,0
 "Reipschlager, Charlie",PAT,1887,,VS. LHP,16,33,6,1,2,0,0,0,2,1,0,0,0,0,0
-"Reipschlager, Charlie",PAT,1887,,VS. RHP,28,68,14,1,1,0,0,0,3,3,0,0,0,0,0
+"Reipschlager, Charlie",PAT,1887,,VS. RHP,29,70,15,1,1,0,0,0,3,4,0,0,0,0,0
 "Serad, Billy",PAT,1887,,Away,21,5,0,0,0,0,0,0,1,0,0,1,0,0,0
-"Serad, Billy",PAT,1887,,Home,20,7,2,0,0,0,1,2,2,0,0,0,0,0,0
+"Serad, Billy",PAT,1887,,Home,21,7,2,0,0,0,1,2,2,0,0,0,0,0,0
 "Serad, Billy",PAT,1887,,VS. LHP,4,4,0,0,0,0,0,0,2,0,0,0,0,0,0
 "Serad, Billy",PAT,1887,,VS. RHP,8,8,2,0,0,0,0,0,1,0,0,0,0,0,0
 "Stovey, Harry",PAT,1887,,Away,28,108,27,9,0,0,23,18,3,17,1,0,1,16,7
-"Stovey, Harry",PAT,1887,,Home,30,114,38,3,4,2,32,24,3,18,1,0,4,17,8
-"Stovey, Harry",PAT,1887,,VS. LHP,26,64,13,4,1,1,0,0,2,11,0,0,0,0,0
-"Stovey, Harry",PAT,1887,,VS. RHP,51,158,52,8,3,1,0,0,4,24,0,0,0,0,0
+"Stovey, Harry",PAT,1887,,Home,31,117,38,3,4,2,32,24,3,19,1,0,4,17,8
+"Stovey, Harry",PAT,1887,,VS. LHP,27,65,13,4,1,1,0,0,2,11,0,0,0,0,0
+"Stovey, Harry",PAT,1887,,VS. RHP,52,160,52,8,3,1,0,0,4,25,0,0,0,0,0
 "Sylvester, Lou",PAT,1887,,Away,19,12,4,1,0,0,3,2,1,3,0,3,0,3,2
-"Sylvester, Lou",PAT,1887,,Home,18,21,5,0,0,0,2,4,3,4,0,0,0,1,2
-"Sylvester, Lou",PAT,1887,,VS. LHP,12,11,4,1,0,0,0,0,1,1,0,0,0,0,0
+"Sylvester, Lou",PAT,1887,,Home,19,22,6,0,0,0,2,4,3,4,0,0,0,1,2
+"Sylvester, Lou",PAT,1887,,VS. LHP,13,12,5,1,0,0,0,0,1,1,0,0,0,0,0
 "Sylvester, Lou",PAT,1887,,VS. RHP,20,22,5,0,0,0,0,0,3,6,0,0,0,0,0
 "Whitney, Jim",PAT,1887,,Away,14,41,10,1,0,0,3,7,6,3,0,0,0,0,0
-"Whitney, Jim",PAT,1887,,Home,15,35,12,1,2,0,5,6,2,2,1,2,0,0,0
+"Whitney, Jim",PAT,1887,,Home,16,38,13,1,2,0,5,7,2,2,1,2,0,0,0
 "Whitney, Jim",PAT,1887,,VS. LHP,5,10,1,0,0,0,0,0,3,0,0,0,0,0,0
-"Whitney, Jim",PAT,1887,,VS. RHP,24,66,21,2,2,0,0,0,5,5,0,0,0,0,0
+"Whitney, Jim",PAT,1887,,VS. RHP,25,69,22,2,2,0,0,0,5,5,0,0,0,0,0
 "Atkinson, Al",PHI,1887,,Away,11,15,5,0,0,3,9,4,0,0,0,0,0,0,0
-"Atkinson, Al",PHI,1887,,Home,13,12,1,0,0,0,2,2,0,0,2,2,0,0,0
+"Atkinson, Al",PHI,1887,,Home,14,12,1,0,0,0,2,2,0,0,2,2,0,0,0
 "Atkinson, Al",PHI,1887,,VS. LHP,6,6,2,0,0,1,0,0,0,0,0,0,0,0,0
 "Atkinson, Al",PHI,1887,,VS. RHP,16,21,4,0,0,2,0,0,0,0,0,0,0,0,0
 "Binau, Seth",PHI,1887,Y,Away,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -885,21 +886,21 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Buffinton, Charlie",PHI,1887,,VS. LHP,6,10,3,1,0,0,0,0,0,0,0,0,0,0,0
 "Buffinton, Charlie",PHI,1887,,VS. RHP,19,50,15,3,0,1,0,0,1,1,0,0,0,0,0
 "Cross, Lave",PHI,1887,,Away,15,44,7,1,0,0,3,4,5,4,0,0,0,1,5
-"Cross, Lave",PHI,1887,,Home,16,29,5,0,0,0,5,3,2,2,1,0,0,1,1
+"Cross, Lave",PHI,1887,,Home,17,30,6,0,0,0,5,3,2,2,1,0,0,1,1
 "Cross, Lave",PHI,1887,,VS. LHP,6,16,5,0,0,0,0,0,2,1,0,0,0,0,0
-"Cross, Lave",PHI,1887,,VS. RHP,27,57,7,1,0,0,0,0,5,5,0,0,0,0,0
+"Cross, Lave",PHI,1887,,VS. RHP,28,58,8,1,0,0,0,0,5,5,0,0,0,0,0
 "Dunlap, Fred",PHI,1887,,Away,19,67,17,3,1,0,11,10,4,9,1,0,1,3,3
-"Dunlap, Fred",PHI,1887,,Home,20,82,19,1,2,1,5,10,6,7,0,0,0,5,4
+"Dunlap, Fred",PHI,1887,,Home,21,85,20,1,2,1,6,10,6,8,0,0,0,6,4
 "Dunlap, Fred",PHI,1887,,VS. LHP,19,42,15,1,2,0,0,0,2,4,0,0,0,0,0
-"Dunlap, Fred",PHI,1887,,VS. RHP,35,107,21,3,1,1,0,0,8,12,0,0,0,0,0
+"Dunlap, Fred",PHI,1887,,VS. RHP,36,110,22,3,1,1,0,0,8,13,0,0,0,0,0
 "Farrar, Sid",PHI,1887,,Away,17,39,9,4,0,0,9,4,1,5,0,0,0,1,2
-"Farrar, Sid",PHI,1887,,Home,12,20,5,2,0,0,3,2,2,1,0,0,0,0,0
+"Farrar, Sid",PHI,1887,,Home,13,21,5,2,0,0,3,2,2,1,0,0,0,0,0
 "Farrar, Sid",PHI,1887,,VS. LHP,10,20,7,4,0,0,0,0,0,1,0,0,0,0,0
-"Farrar, Sid",PHI,1887,,VS. RHP,21,39,7,2,0,0,0,0,3,5,0,0,0,0,0
+"Farrar, Sid",PHI,1887,,VS. RHP,22,40,7,2,0,0,0,0,3,5,0,0,0,0,0
 "Fields, Jocko",PHI,1887,,Away,16,37,9,3,0,0,7,6,1,1,1,1,0,2,1
-"Fields, Jocko",PHI,1887,,Home,14,44,12,2,1,0,4,9,3,1,0,2,0,3,0
+"Fields, Jocko",PHI,1887,,Home,15,45,12,2,1,0,4,9,3,1,0,2,0,3,0
 "Fields, Jocko",PHI,1887,,VS. LHP,14,27,10,3,1,0,0,0,2,1,0,0,0,0,0
-"Fields, Jocko",PHI,1887,,VS. RHP,23,54,11,2,0,0,0,0,2,1,0,0,0,0,0
+"Fields, Jocko",PHI,1887,,VS. RHP,24,55,11,2,0,0,0,0,2,1,0,0,0,0,0
 "Flint, Silver",PHI,1887,,Away,9,9,4,1,0,1,6,2,3,0,0,0,0,0,0
 "Flint, Silver",PHI,1887,,Home,9,7,1,0,0,0,0,0,2,1,0,0,0,0,0
 "Flint, Silver",PHI,1887,,VS. LHP,2,1,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -909,13 +910,13 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Franks, Richard",PHI,1887,Y,VS. LHP,2,4,1,1,0,0,0,0,1,0,0,0,0,0,0
 "Franks, Richard",PHI,1887,Y,VS. RHP,9,28,6,0,2,0,0,0,1,0,0,0,0,0,0
 "Fulmer, Chris",PHI,1887,,Away,21,46,13,3,1,0,8,8,3,14,1,0,0,4,3
-"Fulmer, Chris",PHI,1887,,Home,16,47,15,3,2,0,7,9,3,10,0,0,0,7,2
+"Fulmer, Chris",PHI,1887,,Home,17,51,15,3,2,0,7,10,3,10,0,0,0,7,2
 "Fulmer, Chris",PHI,1887,,VS. LHP,11,16,8,1,1,0,0,0,1,4,0,0,0,0,0
-"Fulmer, Chris",PHI,1887,,VS. RHP,35,77,20,5,2,0,0,0,5,20,0,0,0,0,0
+"Fulmer, Chris",PHI,1887,,VS. RHP,36,81,20,5,2,0,0,0,5,20,0,0,0,0,0
 "Greer, Ed",PHI,1887,,Away,25,85,21,1,0,0,6,8,3,6,0,0,2,6,9
-"Greer, Ed",PHI,1887,,Home,25,92,21,2,0,0,13,12,3,6,0,0,0,4,3
+"Greer, Ed",PHI,1887,,Home,26,95,22,2,0,0,13,12,3,6,0,0,0,4,4
 "Greer, Ed",PHI,1887,,VS. LHP,24,53,13,2,0,0,0,0,1,7,0,0,0,0,0
-"Greer, Ed",PHI,1887,,VS. RHP,42,124,29,1,0,0,0,0,5,5,0,0,0,0,0
+"Greer, Ed",PHI,1887,,VS. RHP,43,127,30,1,0,0,0,0,5,5,0,0,0,0,0
 "Hampton, Alexander",PHI,1887,Y,Away,1,2,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Hampton, Alexander",PHI,1887,Y,Home,3,4,0,0,0,0,1,0,2,0,0,0,0,0,0
 "Hampton, Alexander",PHI,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
@@ -924,9 +925,9 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Heubeck, Jeremy",PHI,1887,Y,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Heubeck, Jeremy",PHI,1887,Y,VS. RHP,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Irwin, Arthur",PHI,1887,,Away,26,100,28,9,1,0,12,22,6,11,2,0,1,5,4
-"Irwin, Arthur",PHI,1887,,Home,27,99,29,5,3,0,15,14,5,15,0,1,0,3,4
+"Irwin, Arthur",PHI,1887,,Home,28,103,29,5,3,0,15,14,5,15,0,1,0,3,4
 "Irwin, Arthur",PHI,1887,,VS. LHP,22,48,9,3,0,0,0,0,1,3,0,0,0,0,0
-"Irwin, Arthur",PHI,1887,,VS. RHP,50,151,48,11,4,0,0,0,10,23,0,0,0,0,0
+"Irwin, Arthur",PHI,1887,,VS. RHP,51,155,48,11,4,0,0,0,10,23,0,0,0,0,0
 "Mack, Connie",PHI,1887,,Away,15,45,12,0,1,0,4,7,0,1,0,8,2,4,4
 "Mack, Connie",PHI,1887,,Home,19,56,12,1,0,0,7,9,5,4,0,6,0,6,3
 "Mack, Connie",PHI,1887,,VS. LHP,13,30,8,0,0,0,0,0,1,2,0,0,0,0,0
@@ -936,37 +937,37 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "McLaughlin, Barney",PHI,1887,,VS. LHP,6,16,3,0,1,0,0,0,1,0,0,0,0,0,0
 "McLaughlin, Barney",PHI,1887,,VS. RHP,17,54,9,0,0,0,0,0,9,5,0,0,0,0,0
 "Morrill, John",PHI,1887,,Away,25,93,29,8,0,5,24,15,10,6,0,0,0,2,2
-"Morrill, John",PHI,1887,,Home,27,113,37,6,1,3,27,13,19,10,0,0,0,3,4
+"Morrill, John",PHI,1887,,Home,28,117,38,7,1,3,27,14,20,11,0,0,0,3,4
 "Morrill, John",PHI,1887,,VS. LHP,22,50,18,6,0,2,0,0,4,3,0,0,0,0,0
-"Morrill, John",PHI,1887,,VS. RHP,49,156,48,8,1,6,0,0,25,13,0,0,0,0,0
+"Morrill, John",PHI,1887,,VS. RHP,50,160,49,9,1,6,0,0,26,14,0,0,0,0,0
 "Mulvey, Joe",PHI,1887,,Away,22,94,30,5,0,0,7,21,0,5,0,0,0,12,10
-"Mulvey, Joe",PHI,1887,,Home,27,114,34,3,0,1,10,27,6,12,0,0,0,12,3
-"Mulvey, Joe",PHI,1887,,VS. LHP,22,49,18,1,0,1,0,0,1,5,0,0,0,0,0
-"Mulvey, Joe",PHI,1887,,VS. RHP,44,159,46,7,0,0,0,0,5,12,0,0,0,0,0
+"Mulvey, Joe",PHI,1887,,Home,28,119,36,3,0,1,10,28,6,12,0,0,0,13,3
+"Mulvey, Joe",PHI,1887,,VS. LHP,23,50,18,1,0,1,0,0,1,5,0,0,0,0,0
+"Mulvey, Joe",PHI,1887,,VS. RHP,45,163,48,7,0,0,0,0,5,12,0,0,0,0,0
 "Nelson, Candy",PHI,1887,,Away,18,55,16,1,0,0,2,21,0,8,0,8,3,7,2
-"Nelson, Candy",PHI,1887,,Home,21,65,11,2,0,0,7,9,3,13,0,12,1,4,5
+"Nelson, Candy",PHI,1887,,Home,22,69,13,2,0,0,8,10,3,13,0,12,1,5,5
 "Nelson, Candy",PHI,1887,,VS. LHP,7,16,4,0,0,0,0,0,0,3,0,0,0,0,0
-"Nelson, Candy",PHI,1887,,VS. RHP,36,104,23,3,0,0,0,0,3,18,0,0,0,0,0
+"Nelson, Candy",PHI,1887,,VS. RHP,37,108,25,3,0,0,0,0,3,18,0,0,0,0,0
 "O'Day, Hank",PHI,1887,,Away,8,21,4,0,0,0,2,1,3,1,1,1,0,0,0
-"O'Day, Hank",PHI,1887,,Home,11,25,12,2,0,0,5,5,0,1,0,5,0,1,0
+"O'Day, Hank",PHI,1887,,Home,12,28,14,2,0,0,5,6,0,1,0,5,0,1,0
 "O'Day, Hank",PHI,1887,,VS. LHP,7,16,5,1,0,0,0,0,0,1,0,0,0,0,0
-"O'Day, Hank",PHI,1887,,VS. RHP,15,30,11,1,0,0,0,0,3,1,0,0,0,0,0
+"O'Day, Hank",PHI,1887,,VS. RHP,16,33,13,1,0,0,0,0,3,1,0,0,0,0,0
 "Peaker, Roosevelt",PHI,1887,Y,Away,10,32,6,1,0,0,2,5,1,2,0,0,1,0,1
 "Peaker, Roosevelt",PHI,1887,Y,Home,7,13,1,0,0,0,1,0,1,1,0,1,0,0,0
 "Peaker, Roosevelt",PHI,1887,Y,VS. LHP,5,17,3,0,0,0,0,0,0,2,0,0,0,0,0
 "Peaker, Roosevelt",PHI,1887,Y,VS. RHP,10,28,4,1,0,0,0,0,2,1,0,0,0,0,0
 "Rosenthal, Seth",PHI,1887,Y,Away,8,2,0,0,0,0,0,0,0,0,0,1,0,0,0
-"Rosenthal, Seth",PHI,1887,Y,Home,11,6,1,0,0,0,0,1,1,0,0,0,0,0,0
+"Rosenthal, Seth",PHI,1887,Y,Home,12,7,2,0,0,0,1,1,1,0,0,0,0,0,0
 "Rosenthal, Seth",PHI,1887,Y,VS. LHP,3,3,1,0,0,0,0,0,1,0,0,0,0,0,0
-"Rosenthal, Seth",PHI,1887,Y,VS. RHP,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0
+"Rosenthal, Seth",PHI,1887,Y,VS. RHP,6,6,1,0,0,0,0,0,0,0,0,0,0,0,0
 "Shaw, Dupee",PHI,1887,,Away,11,17,6,1,0,0,3,1,5,0,0,4,0,0,0
 "Shaw, Dupee",PHI,1887,,Home,8,11,3,0,1,0,3,2,2,2,0,0,0,0,0
 "Shaw, Dupee",PHI,1887,,VS. LHP,5,6,3,1,0,0,0,0,2,0,0,0,0,0,0
 "Shaw, Dupee",PHI,1887,,VS. RHP,14,22,6,0,1,0,0,0,5,2,0,0,0,0,0
 "Thompson, Sam",PHI,1887,,Away,28,117,49,5,3,1,25,23,2,10,4,0,2,3,3
-"Thompson, Sam",PHI,1887,,Home,30,125,49,10,4,1,23,23,2,15,1,0,1,2,5
+"Thompson, Sam",PHI,1887,,Home,31,130,50,10,5,1,25,24,2,15,1,0,1,2,5
 "Thompson, Sam",PHI,1887,,VS. LHP,30,67,25,3,2,0,0,0,1,5,0,0,0,0,0
-"Thompson, Sam",PHI,1887,,VS. RHP,53,175,73,12,5,2,0,0,3,20,0,0,0,0,0
+"Thompson, Sam",PHI,1887,,VS. RHP,54,180,74,12,6,2,0,0,3,20,0,0,0,0,0
 "Titcomb, Cannonball",PHI,1887,,Away,12,16,2,0,0,0,2,0,1,0,0,0,1,0,0
 "Titcomb, Cannonball",PHI,1887,,Home,11,7,1,0,0,0,1,1,1,1,0,3,0,0,0
 "Titcomb, Cannonball",PHI,1887,,VS. LHP,10,11,0,0,0,0,0,0,1,0,0,0,0,0,0
@@ -975,26 +976,26 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Bierbauer, Lou",PIT,1887,,Home,17,54,11,1,0,1,11,7,1,3,0,0,2,0,1
 "Bierbauer, Lou",PIT,1887,,VS. LHP,12,12,3,1,0,0,0,0,0,0,0,0,0,0,0
 "Bierbauer, Lou",PIT,1887,,VS. RHP,27,71,24,3,0,1,0,0,3,5,0,0,0,0,0
-"Carroll, Fred",PIT,1887,,Away,32,123,44,9,4,3,27,40,1,14,1,0,2,0,0
+"Carroll, Fred",PIT,1887,,Away,33,127,44,9,4,3,27,40,1,15,1,0,2,0,0
 "Carroll, Fred",PIT,1887,,Home,24,71,24,5,2,1,16,13,2,7,0,0,0,0,0
 "Carroll, Fred",PIT,1887,,VS. LHP,30,70,23,5,3,1,0,0,3,8,0,0,0,0,0
-"Carroll, Fred",PIT,1887,,VS. RHP,49,124,45,9,3,3,0,0,0,13,0,0,0,0,0
+"Carroll, Fred",PIT,1887,,VS. RHP,50,128,45,9,3,3,0,0,0,14,0,0,0,0,0
 "Clements, Jack",PIT,1887,,Away,28,71,30,3,1,2,23,20,6,4,2,0,3,0,0
 "Clements, Jack",PIT,1887,,Home,21,59,17,5,1,0,17,8,3,2,1,0,0,0,0
 "Clements, Jack",PIT,1887,,VS. LHP,16,23,10,4,0,0,0,0,2,2,0,0,0,0,0
 "Clements, Jack",PIT,1887,,VS. RHP,37,107,37,4,2,2,0,0,7,4,0,0,0,0,0
-"Conway, Pete",PIT,1887,,Away,11,6,3,0,0,0,3,1,0,0,0,0,0,0,0
+"Conway, Pete",PIT,1887,,Away,12,6,3,0,0,0,3,1,0,0,0,0,0,0,0
 "Conway, Pete",PIT,1887,,Home,14,4,0,0,0,0,0,1,1,0,0,0,0,0,0
 "Conway, Pete",PIT,1887,,VS. LHP,4,5,2,0,0,0,0,0,0,0,0,0,0,0,0
 "Conway, Pete",PIT,1887,,VS. RHP,5,5,1,0,0,0,0,0,1,0,0,0,0,0,0
-"Corkhill, Pop",PIT,1887,,Away,33,141,53,10,2,9,44,46,2,7,3,0,2,4,0
+"Corkhill, Pop",PIT,1887,,Away,34,144,53,10,2,9,45,47,2,8,3,0,2,4,0
 "Corkhill, Pop",PIT,1887,,Home,23,88,32,2,1,1,12,27,5,6,1,0,1,3,0
 "Corkhill, Pop",PIT,1887,,VS. LHP,29,52,20,2,1,3,0,0,1,3,0,0,0,0,0
-"Corkhill, Pop",PIT,1887,,VS. RHP,51,177,65,10,2,7,0,0,6,10,0,0,0,0,0
-"Davis, Jumbo",PIT,1887,,Away,32,122,43,6,5,5,30,41,4,14,0,0,1,7,1
+"Corkhill, Pop",PIT,1887,,VS. RHP,52,180,65,10,2,7,0,0,6,11,0,0,0,0,0
+"Davis, Jumbo",PIT,1887,,Away,33,125,43,6,5,5,30,42,4,15,0,0,1,7,2
 "Davis, Jumbo",PIT,1887,,Home,24,92,33,7,5,3,30,33,4,7,0,0,1,8,2
 "Davis, Jumbo",PIT,1887,,VS. LHP,29,50,17,4,2,0,0,0,2,0,0,0,0,0,0
-"Davis, Jumbo",PIT,1887,,VS. RHP,49,164,59,9,8,8,0,0,6,21,0,0,0,0,0
+"Davis, Jumbo",PIT,1887,,VS. RHP,50,167,59,9,8,8,0,0,6,22,0,0,0,0,0
 "Desikan, Willard",PIT,1887,Y,Away,10,4,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Desikan, Willard",PIT,1887,Y,Home,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Desikan, Willard",PIT,1887,Y,VS. LHP,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1005,19 +1006,19 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Fogarty, Jim",PIT,1887,,Home,23,49,13,1,0,0,6,12,3,5,0,0,2,6,2
 "Fogarty, Jim",PIT,1887,,VS. LHP,28,53,16,2,0,1,0,0,3,13,0,0,0,0,0
 "Fogarty, Jim",PIT,1887,,VS. RHP,39,80,22,4,0,2,0,0,4,14,0,0,0,0,0
-"Foutz, Dave",PIT,1887,,Away,32,123,51,8,1,1,34,27,4,3,3,0,1,0,0
+"Foutz, Dave",PIT,1887,,Away,33,127,52,8,1,1,34,27,4,4,3,0,1,0,0
 "Foutz, Dave",PIT,1887,,Home,22,71,29,7,0,1,14,20,7,8,1,0,1,0,0
 "Foutz, Dave",PIT,1887,,VS. LHP,33,64,30,7,0,0,0,0,1,4,0,0,0,0,0
-"Foutz, Dave",PIT,1887,,VS. RHP,50,130,50,8,1,2,0,0,10,7,0,0,0,0,0
+"Foutz, Dave",PIT,1887,,VS. RHP,51,134,51,8,1,2,0,0,10,8,0,0,0,0,0
 "Galvin, Pud",PIT,1887,,Away,16,44,12,4,1,1,9,8,4,2,1,5,0,0,0
 "Galvin, Pud",PIT,1887,,Home,13,32,6,1,1,0,2,2,9,0,0,5,0,1,0
 "Galvin, Pud",PIT,1887,,VS. LHP,14,23,5,0,0,0,0,0,4,1,0,0,0,0,0
 "Galvin, Pud",PIT,1887,,VS. RHP,24,53,13,5,2,1,0,0,9,1,0,0,0,0,0
-"Harvey, Kyle",PIT,1887,Y,Away,23,33,14,0,0,3,6,12,2,3,0,0,0,0,0
+"Harvey, Kyle",PIT,1887,Y,Away,24,34,14,0,0,3,6,12,2,3,0,0,0,0,0
 "Harvey, Kyle",PIT,1887,Y,Home,13,20,7,0,0,2,7,8,0,6,1,0,0,0,0
 "Harvey, Kyle",PIT,1887,Y,VS. LHP,7,8,2,0,0,0,0,0,0,0,0,0,0,0,0
-"Harvey, Kyle",PIT,1887,Y,VS. RHP,29,45,19,0,0,5,0,0,2,9,0,0,0,0,0
-"King, Silver",PIT,1887,,Away,19,4,1,0,0,0,1,1,0,1,1,0,1,0,0
+"Harvey, Kyle",PIT,1887,Y,VS. RHP,30,46,19,0,0,5,0,0,2,9,0,0,0,0,0
+"King, Silver",PIT,1887,,Away,20,4,1,0,0,0,1,1,0,1,1,0,1,0,0
 "King, Silver",PIT,1887,,Home,10,2,1,0,0,0,0,1,0,0,0,1,0,0,0
 "King, Silver",PIT,1887,,VS. LHP,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0
 "King, Silver",PIT,1887,,VS. RHP,5,4,0,0,0,0,0,0,0,1,0,0,0,0,0
@@ -1035,20 +1036,20 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Neale, Joe",PIT,1887,,Away,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Neale, Joe",PIT,1887,,Home,9,5,1,0,0,0,0,0,2,0,0,0,0,0,0
 "Neale, Joe",PIT,1887,,VS. RHP,6,6,1,0,0,0,0,0,2,0,0,0,0,0,0
-"Orr, Dave",PIT,1887,,Away,31,101,38,5,3,2,28,20,5,6,0,0,1,0,0
+"Orr, Dave",PIT,1887,,Away,32,105,39,5,3,2,28,20,5,6,0,0,1,0,0
 "Orr, Dave",PIT,1887,,Home,21,61,25,7,1,1,17,13,3,7,0,0,2,0,0
 "Orr, Dave",PIT,1887,,VS. LHP,27,56,28,6,3,1,0,0,1,8,0,0,0,0,0
-"Orr, Dave",PIT,1887,,VS. RHP,44,106,35,6,1,2,0,0,7,5,0,0,0,0,0
+"Orr, Dave",PIT,1887,,VS. RHP,45,110,36,6,1,2,0,0,7,5,0,0,0,0,0
 "Pettay, Jamison",PIT,1887,Y,Away,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Pettay, Jamison",PIT,1887,Y,Home,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-"Richardson, Danny",PIT,1887,,Away,33,119,33,3,1,0,20,24,7,11,0,0,1,7,6
+"Richardson, Danny",PIT,1887,,Away,34,122,34,3,1,0,21,24,7,11,0,0,2,7,6
 "Richardson, Danny",PIT,1887,,Home,19,51,14,1,0,1,7,9,3,4,1,0,2,0,0
 "Richardson, Danny",PIT,1887,,VS. LHP,33,68,21,1,1,1,0,0,3,3,0,0,0,0,0
-"Richardson, Danny",PIT,1887,,VS. RHP,46,102,26,3,0,0,0,0,7,12,0,0,0,0,0
-"Schomberg, Otto",PIT,1887,,Away,32,122,45,9,4,1,20,28,2,25,1,0,2,0,0
+"Richardson, Danny",PIT,1887,,VS. RHP,47,105,27,3,0,0,0,0,7,12,0,0,0,0,0
+"Schomberg, Otto",PIT,1887,,Away,33,124,45,9,4,1,21,28,2,28,1,0,2,0,0
 "Schomberg, Otto",PIT,1887,,Home,23,73,22,5,1,0,10,20,7,12,0,0,0,0,1
 "Schomberg, Otto",PIT,1887,,VS. LHP,26,36,13,2,1,0,0,0,1,9,0,0,0,0,0
-"Schomberg, Otto",PIT,1887,,VS. RHP,49,159,54,12,4,1,0,0,8,28,0,0,0,0,0
+"Schomberg, Otto",PIT,1887,,VS. RHP,50,161,54,12,4,1,0,0,8,31,0,0,0,0,0
 "Seery, Emmett",PIT,1887,,Away,27,35,13,3,1,3,14,13,1,7,0,0,1,0,2
 "Seery, Emmett",PIT,1887,,Home,20,32,12,1,2,1,12,13,6,8,1,0,0,1,0
 "Seery, Emmett",PIT,1887,,VS. LHP,10,10,4,1,0,1,0,0,0,1,0,0,0,0,0
@@ -1058,14 +1059,14 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Sitz, Chase",PIT,1887,Y,Home,11,7,2,0,0,0,1,0,0,0,0,0,0,0,0
 "Sitz, Chase",PIT,1887,Y,VS. LHP,8,7,3,1,0,0,0,0,0,1,0,0,0,0,0
 "Sitz, Chase",PIT,1887,Y,VS. RHP,17,18,3,0,0,0,0,0,0,2,0,0,0,0,0
-"Smith, Elmer",PIT,1887,,Away,17,49,12,3,1,0,11,7,3,4,1,1,0,0,0
-"Smith, Germany",PIT,1887,,Away,31,109,40,9,5,1,27,21,3,4,1,0,1,4,1
+"Smith, Elmer",PIT,1887,,Away,18,51,12,3,1,0,11,7,3,4,1,2,0,0,0
+"Smith, Germany",PIT,1887,,Away,32,113,43,10,5,1,27,22,3,4,1,0,1,5,1
 "Smith, Germany",PIT,1887,,Home,22,92,40,4,5,3,30,21,1,3,0,0,0,2,3
 "Smith, Elmer",PIT,1887,,Home,12,33,5,1,1,0,4,4,3,5,0,2,0,0,0
 "Smith, Elmer",PIT,1887,,VS. LHP,15,28,5,2,0,0,0,0,4,2,0,0,0,0,0
 "Smith, Germany",PIT,1887,,VS. LHP,32,70,27,6,3,1,0,0,0,4,0,0,0,0,0
-"Smith, Germany",PIT,1887,,VS. RHP,47,131,53,7,7,3,0,0,4,3,0,0,0,0,0
-"Smith, Elmer",PIT,1887,,VS. RHP,22,54,12,2,2,0,0,0,2,7,0,0,0,0,0
+"Smith, Germany",PIT,1887,,VS. RHP,48,135,56,8,7,3,0,0,4,3,0,0,0,0,0
+"Smith, Elmer",PIT,1887,,VS. RHP,23,56,12,2,2,0,0,0,2,7,0,0,0,0,0
 "Terry, Adonis",PIT,1887,,Away,11,27,9,2,1,0,5,7,1,0,0,0,0,1,0
 "Terry, Adonis",PIT,1887,,Home,8,22,9,1,0,0,3,5,0,3,0,0,0,4,2
 "Terry, Adonis",PIT,1887,,VS. LHP,13,34,14,2,1,0,0,0,1,3,0,0,0,0,0
@@ -1085,23 +1086,23 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Bushong, Doc",STL,1887,,VS. LHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Bushong, Doc",STL,1887,,VS. RHP,5,8,0,0,0,0,0,0,0,1,0,0,0,0,0
 "Caruthers, Bob",STL,1887,,Away,23,82,30,2,0,1,22,24,2,22,0,0,1,13,5
-"Caruthers, Bob",STL,1887,,Home,19,70,28,3,2,1,20,20,2,17,0,0,0,11,8
+"Caruthers, Bob",STL,1887,,Home,20,74,30,3,2,1,23,21,2,17,0,0,0,12,8
 "Caruthers, Bob",STL,1887,,VS. LHP,17,44,12,1,2,0,0,0,1,9,0,0,0,0,0
-"Caruthers, Bob",STL,1887,,VS. RHP,39,108,46,4,0,2,0,0,3,30,0,0,0,0,0
+"Caruthers, Bob",STL,1887,,VS. RHP,40,112,48,4,0,2,0,0,3,30,0,0,0,0,0
 "Comiskey, Charlie",STL,1887,,Away,29,128,56,6,4,1,30,33,6,4,1,0,4,26,9
 "Comiskey, Charlie",STL,1887,,Home,28,113,26,2,1,1,14,23,7,8,0,0,3,17,7
 "Comiskey, Charlie",STL,1887,,VS. LHP,24,68,22,1,1,1,0,0,3,4,0,0,0,0,0
 "Comiskey, Charlie",STL,1887,,VS. RHP,52,173,60,7,4,1,0,0,10,8,0,0,0,0,0
 "Connor, Roger",STL,1887,,Away,29,108,33,5,5,6,35,36,11,31,1,0,5,15,7
-"Connor, Roger",STL,1887,,Home,29,107,34,6,6,5,27,38,5,25,1,0,1,8,4
+"Connor, Roger",STL,1887,,Home,30,110,36,6,7,6,29,40,5,26,1,0,1,8,4
 "Connor, Roger",STL,1887,,VS. LHP,27,50,10,2,0,1,0,0,5,19,0,0,0,0,0
-"Connor, Roger",STL,1887,,VS. RHP,54,165,57,9,11,10,0,0,11,37,0,0,0,0,0
+"Connor, Roger",STL,1887,,VS. RHP,55,168,59,9,12,11,0,0,11,38,0,0,0,0,0
 "Daniels, Law",STL,1887,,Away,19,18,7,1,0,0,1,3,0,0,0,1,0,0,0
-"Daniels, Law",STL,1887,,Home,17,16,4,0,0,0,3,4,0,3,0,0,0,0,0
+"Daniels, Law",STL,1887,,Home,18,16,4,0,0,0,3,4,0,3,0,0,0,0,0
 "Daniels, Law",STL,1887,,VS. LHP,11,15,4,0,0,0,0,0,0,0,0,0,0,0,0
 "Daniels, Law",STL,1887,,VS. RHP,19,19,7,1,0,0,0,0,0,3,0,0,0,0,0
 "Ferguson, Charlie",STL,1887,,Away,15,27,9,0,1,1,6,7,1,3,0,0,0,0,0
-"Ferguson, Charlie",STL,1887,,Home,15,20,8,0,1,0,3,3,1,3,0,0,0,0,0
+"Ferguson, Charlie",STL,1887,,Home,16,20,8,0,1,0,3,3,1,3,0,0,0,0,0
 "Ferguson, Charlie",STL,1887,,VS. LHP,9,15,6,0,1,0,0,0,1,2,0,0,0,0,0
 "Ferguson, Charlie",STL,1887,,VS. RHP,18,32,11,0,1,1,0,0,1,4,0,0,0,0,0
 "Getzien, Charlie",STL,1887,,Away,15,22,9,2,0,0,5,5,4,2,0,7,0,0,0
@@ -1109,18 +1110,18 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Getzien, Charlie",STL,1887,,VS. LHP,6,9,1,0,0,0,0,0,2,0,0,0,0,0,0
 "Getzien, Charlie",STL,1887,,VS. RHP,17,34,15,3,1,0,0,0,6,5,0,0,0,0,0
 "Gore, George",STL,1887,,Away,25,69,24,5,0,0,9,14,0,6,0,0,2,6,1
-"Gore, George",STL,1887,,Home,27,71,15,1,0,0,7,14,1,4,0,0,1,2,2
+"Gore, George",STL,1887,,Home,28,74,15,1,0,0,7,14,1,5,0,0,1,2,2
 "Gore, George",STL,1887,,VS. LHP,17,33,5,1,0,0,0,0,0,1,0,0,0,0,0
-"Gore, George",STL,1887,,VS. RHP,41,107,34,5,0,0,0,0,1,9,0,0,0,0,0
+"Gore, George",STL,1887,,VS. RHP,42,110,34,5,0,0,0,0,1,10,0,0,0,0,0
 "Guenzler, Clete",STL,1887,Y,Away,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Guenzler, Clete",STL,1887,Y,Home,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Guenzler, Clete",STL,1887,Y,VS. RHP,2,2,0,0,0,0,0,0,1,0,0,0,0,0,0
 "Heubeck, Travis",STL,1887,Y,Away,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Heubeck, Travis",STL,1887,Y,Home,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hotaling, Pete",STL,1887,,Away,25,74,20,1,2,1,8,17,2,10,1,0,0,7,5
-"Hotaling, Pete",STL,1887,,Home,27,67,27,2,2,1,22,13,1,8,0,0,1,6,4
+"Hotaling, Pete",STL,1887,,Home,28,71,29,3,3,1,23,14,1,8,0,0,1,6,4
 "Hotaling, Pete",STL,1887,,VS. LHP,9,14,2,0,1,0,0,0,1,3,0,0,0,0,0
-"Hotaling, Pete",STL,1887,,VS. RHP,45,127,45,3,3,2,0,0,2,15,0,0,0,0,0
+"Hotaling, Pete",STL,1887,,VS. RHP,46,131,47,4,4,2,0,0,2,15,0,0,0,0,0
 "Hudson, Nat",STL,1887,,Away,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Hudson, Nat",STL,1887,,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Kerins, John",STL,1887,,Away,29,124,41,3,3,2,33,24,6,11,0,0,0,12,6
@@ -1128,35 +1129,35 @@ Player,Team,SN,Prospect,Split,G,AB,H,Doubles,Triples,HR,RBI,R,SO,BB,SF,SH,HBP,SB
 "Kerins, John",STL,1887,,VS. LHP,26,57,20,1,3,1,0,0,2,6,0,0,0,0,0
 "Kerins, John",STL,1887,,VS. RHP,49,157,51,6,2,3,0,0,6,14,0,0,0,0,0
 "Peoples, Jimmy",STL,1887,,Away,19,31,11,3,0,0,8,5,4,1,0,0,1,1,5
-"Peoples, Jimmy",STL,1887,,Home,21,38,9,0,0,0,4,5,1,3,0,0,1,4,0
+"Peoples, Jimmy",STL,1887,,Home,22,42,9,0,0,0,4,5,1,3,0,0,1,4,0
 "Peoples, Jimmy",STL,1887,,VS. LHP,17,29,10,1,0,0,0,0,3,1,0,0,0,0,0
-"Peoples, Jimmy",STL,1887,,VS. RHP,20,40,10,2,0,0,0,0,2,3,0,0,0,0,0
+"Peoples, Jimmy",STL,1887,,VS. RHP,21,44,10,2,0,0,0,0,2,3,0,0,0,0,0
 "Radonski, Austin",STL,1887,Y,Home,4,4,2,0,0,0,0,0,0,0,0,0,0,1,1
 "Radonski, Austin",STL,1887,Y,VS. RHP,4,4,2,0,0,0,0,0,0,0,0,0,0,0,0
 "Ramsey, Toad",STL,1887,,Away,15,43,7,1,0,0,1,8,0,2,0,5,0,0,0
-"Ramsey, Toad",STL,1887,,Home,15,33,1,0,0,0,1,4,0,1,0,4,0,1,0
+"Ramsey, Toad",STL,1887,,Home,16,36,1,0,0,0,1,5,0,1,0,5,0,1,0
 "Ramsey, Toad",STL,1887,,VS. LHP,10,25,4,0,0,0,0,0,0,1,0,0,0,0,0
-"Ramsey, Toad",STL,1887,,VS. RHP,20,51,4,1,0,0,0,0,0,2,0,0,0,0,0
+"Ramsey, Toad",STL,1887,,VS. RHP,21,54,4,1,0,0,0,0,0,2,0,0,0,0,0
 "Robinson, Yank",STL,1887,,Away,24,103,32,8,1,0,15,27,9,13,0,0,5,10,10
-"Robinson, Yank",STL,1887,,Home,28,102,38,9,1,1,16,27,2,16,1,0,4,14,11
+"Robinson, Yank",STL,1887,,Home,29,105,38,9,1,1,16,28,2,16,1,0,5,15,11
 "Robinson, Yank",STL,1887,,VS. LHP,23,59,20,4,1,0,0,0,3,11,0,0,0,0,0
-"Robinson, Yank",STL,1887,,VS. RHP,49,146,50,13,1,1,0,0,8,18,0,0,0,0,0
+"Robinson, Yank",STL,1887,,VS. RHP,50,149,50,13,1,1,0,0,8,18,0,0,0,0,0
 "Shreve, Lev",STL,1887,,Away,6,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Shreve, Lev",STL,1887,,Home,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Shreve, Lev",STL,1887,,VS. RHP,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 "Sutton, Ezra",STL,1887,,Away,20,80,27,8,0,1,22,19,0,7,1,0,0,5,3
-"Sutton, Ezra",STL,1887,,Home,25,83,26,5,1,2,18,14,2,4,1,0,0,3,3
+"Sutton, Ezra",STL,1887,,Home,26,87,26,5,1,2,18,15,2,4,1,0,0,3,3
 "Sutton, Ezra",STL,1887,,VS. LHP,22,49,21,6,0,1,0,0,0,7,0,0,0,0,0
-"Sutton, Ezra",STL,1887,,VS. RHP,39,114,32,7,1,2,0,0,2,4,0,0,0,0,0
+"Sutton, Ezra",STL,1887,,VS. RHP,40,118,32,7,1,2,0,0,2,4,0,0,0,0,0
 "Tebeau, George",STL,1887,,Away,9,23,5,0,1,0,3,5,3,3,0,0,0,2,2
 "Tebeau, George",STL,1887,,Home,8,20,6,1,0,0,5,6,2,2,1,0,0,0,0
 "Tebeau, George",STL,1887,,VS. LHP,9,16,5,1,1,0,0,0,2,2,0,0,0,0,0
 "Tebeau, George",STL,1887,,VS. RHP,15,27,6,0,0,0,0,0,3,3,0,0,0,0,0
 "White, Deacon",STL,1887,,Away,27,117,38,4,3,1,27,20,3,12,0,0,1,2,0
-"White, Deacon",STL,1887,,Home,25,101,32,5,3,0,27,21,3,7,2,0,0,7,4
+"White, Deacon",STL,1887,,Home,26,104,35,6,3,0,28,21,3,8,2,0,0,7,5
 "White, Deacon",STL,1887,,VS. LHP,24,53,15,0,1,0,0,0,1,4,0,0,0,0,0
-"White, Deacon",STL,1887,,VS. RHP,49,165,55,9,5,1,0,0,5,15,0,0,0,0,0
+"White, Deacon",STL,1887,,VS. RHP,50,168,58,10,5,1,0,0,5,16,0,0,0,0,0
 "Wolf, Chicken",STL,1887,,Away,23,66,18,4,2,0,8,13,4,3,0,0,2,5,1
-"Wolf, Chicken",STL,1887,,Home,28,68,25,3,0,0,12,14,1,7,0,1,0,10,2
+"Wolf, Chicken",STL,1887,,Home,29,69,25,3,0,0,12,14,1,7,0,1,0,10,2
 "Wolf, Chicken",STL,1887,,VS. LHP,20,47,16,5,2,0,0,0,0,2,0,0,0,0,0
-"Wolf, Chicken",STL,1887,,VS. RHP,37,87,27,2,0,0,0,0,5,8,0,0,0,0,0
+"Wolf, Chicken",STL,1887,,VS. RHP,38,88,27,2,0,0,0,0,5,8,0,0,0,0,0

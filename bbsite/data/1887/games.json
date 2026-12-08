@@ -387165,5 +387165,6427 @@
     }
    }
   ]
+ },
+ {
+  "season": 1887,
+  "game_num": 59,
+  "gid": 48707304,
+  "date": "1887-06-03",
+  "home": "BLN",
+  "away": "CIN",
+  "location": "Oriole Park (IV)",
+  "subtitle": "Regular Season \u2014 June 3, 1887",
+  "player_of_game": {
+   "player": "Curt Welch",
+   "team": "BLN",
+   "note": "swipes 3 bases"
+  },
+  "linescore": {
+   "innings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    {
+     "team": "CIN",
+     "label": "Cincinnati Red Stockings",
+     "by_inning": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "R": 2,
+     "H": 7,
+     "E": 1
+    },
+    {
+     "team": "BLN",
+     "label": "Baltimore Orioles",
+     "by_inning": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      null
+     ],
+     "R": 3,
+     "H": 4,
+     "E": 1
+    }
+   ]
+  },
+  "batting": {
+   "CIN": {
+    "rows": [
+     {
+      "player": "Arlie Latham",
+      "pos": "3B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Guy Hecker",
+      "pos": "RF",
+      "ab": 3,
+      "r": 1,
+      "h": 2,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 3,
+      "cs": 0
+     },
+     {
+      "player": "Pete Browning",
+      "pos": "CF",
+      "ab": 3,
+      "r": 1,
+      "h": 2,
+      "rbi": 2,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 1,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "John Reilly",
+      "pos": "1B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Fred Mann",
+      "pos": "LF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Bid McPhee",
+      "pos": "2B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Bill Kuehne",
+      "pos": "SS",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Charlie Ganzel",
+      "pos": "C",
+      "ab": 3,
+      "r": 0,
+      "h": 2,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Charley Radbourn",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Elton Chamberlain",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ernie Burch",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Stump Wiedman",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 31,
+     "r": 2,
+     "h": 7,
+     "rbi": 2,
+     "bb": 2,
+     "so": 1,
+     "2b": 1,
+     "3b": 0,
+     "hr": 1,
+     "sb": 3,
+     "cs": 3
+    },
+    "footnotes": {
+     "2B": "C.Ganzel (6)",
+     "HR": "P.Browning (2)",
+     "RBI": "P.Browning 2 (50)",
+     "SH": "C.Radbourn",
+     "IBB": "P.Browning",
+     "SB": "G.Hecker 3 (19)",
+     "CS": "P.Browning (26), F.Mann (21), B.McPhee (26)",
+     "E": "A.Latham (26)"
+    }
+   },
+   "BLN": {
+    "rows": [
+     {
+      "player": "Hugh Nicol",
+      "pos": "LF",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 2,
+      "cs": 1
+     },
+     {
+      "player": "Reddy Mack",
+      "pos": "2B",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Sam Wise",
+      "pos": "SS",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Mike Griffin",
+      "pos": "RF",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Curt Welch",
+      "pos": "1B",
+      "ab": 2,
+      "r": 0,
+      "h": 1,
+      "rbi": 2,
+      "bb": 1,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 3,
+      "cs": 1
+     },
+     {
+      "player": "Dick Johnston",
+      "pos": "CF",
+      "ab": 3,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Hick Carpenter",
+      "pos": "3B",
+      "ab": 3,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Wilbert Robinson",
+      "pos": "C",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Tony Mullane",
+      "pos": "P",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Hardie Henderson",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Gabriel Dobelhoff",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 26,
+     "r": 3,
+     "h": 4,
+     "rbi": 3,
+     "bb": 4,
+     "so": 1,
+     "2b": 2,
+     "3b": 0,
+     "hr": 0,
+     "sb": 6,
+     "cs": 2
+    },
+    "footnotes": {
+     "2B": "M.Griffin (20), C.Welch (17)",
+     "RBI": "M.Griffin (41), C.Welch 2 (50)",
+     "SB": "H.Nicol 2 (39), C.Welch 3 (47), W.Robinson (5)",
+     "CS": "H.Nicol (25), C.Welch (25)",
+     "E": "S.Wise (46)",
+     "PB": "W.Robinson"
+    }
+   }
+  },
+  "pitching": {
+   "CIN": {
+    "rows": [
+     {
+      "player": "Charley Radbourn",
+      "decision": "L (12-9)",
+      "ip": "5.1",
+      "h": 3,
+      "r": 3,
+      "er": 3,
+      "bb": 4,
+      "so": 0,
+      "hr": 0,
+      "era": "5.01"
+     },
+     {
+      "player": "Elton Chamberlain",
+      "decision": "",
+      "ip": "1.2",
+      "h": 1,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 1,
+      "hr": 0,
+      "era": "4.74"
+     },
+     {
+      "player": "Stump Wiedman",
+      "decision": "",
+      "ip": "1.0",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "3.93"
+     }
+    ],
+    "totals": {
+     "h": 4,
+     "r": 3,
+     "er": 3,
+     "bb": 4,
+     "so": 1,
+     "hr": 0,
+     "ip": "8.0"
+    }
+   },
+   "BLN": {
+    "rows": [
+     {
+      "player": "Tony Mullane",
+      "decision": "",
+      "ip": "5.1",
+      "h": 5,
+      "r": 2,
+      "er": 2,
+      "bb": 1,
+      "so": 1,
+      "hr": 1,
+      "era": "4.48"
+     },
+     {
+      "player": "Hardie Henderson",
+      "decision": "W (1-1)",
+      "ip": "2.2",
+      "h": 1,
+      "r": 0,
+      "er": 0,
+      "bb": 1,
+      "so": 0,
+      "hr": 0,
+      "era": "8.04"
+     },
+     {
+      "player": "Gabriel Dobelhoff",
+      "decision": "SV (8)",
+      "ip": "1.0",
+      "h": 1,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "3.29"
+     }
+    ],
+    "totals": {
+     "h": 7,
+     "r": 2,
+     "er": 2,
+     "bb": 2,
+     "so": 1,
+     "hr": 1,
+     "ip": "9.0"
+    }
+   }
+  },
+  "playbyplay": [
+   {
+    "half": "Top",
+    "inning": 1,
+    "team": "CIN",
+    "plays": [
+     "T.Mullane enters the game to pitch.",
+     "A.Latham grounds out to 3B.",
+     "G.Hecker hits a shallow flyout to LF.",
+     "P.Browning hits a groundball single to CF.",
+     "P.Browning is nailed stealing 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 1,
+    "team": "BLN",
+    "plays": [
+     "C.Radbourn enters the game to pitch.",
+     "H.Nicol hits a groundball single to RF.",
+     "H.Nicol swipes 2B.",
+     "H.Nicol is picked off 2B by C.Radbourn.",
+     "R.Mack hits a Texas League single to LF.",
+     "S.Wise lines out to 1B. He takes it himself to first to double off R.Mack"
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 2,
+    "team": "CIN",
+    "plays": [
+     "J.Reilly grounds out to 1B.",
+     "F.Mann lines out to SS.",
+     "B.McPhee hits a shallow flyout to RCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 2,
+    "team": "BLN",
+    "plays": [
+     "M.Griffin grounds out to 2B.",
+     "C.Welch draws the walk.",
+     "C.Welch steals 2B.",
+     "C.Welch steals third base.",
+     "D.Johnston grounds out to 3B.",
+     "H.Carpenter pops out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 3,
+    "team": "CIN",
+    "plays": [
+     "B.Kuehne lines out to SS.",
+     "C.Ganzel hits a ground-rule double to RCF.",
+     "C.Radbourn lays down a sacrifice bunt to 3B. All runners advance.",
+     "A.Latham lines out to P."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 3,
+    "team": "BLN",
+    "plays": [
+     "W.Robinson walks.",
+     "W.Robinson swipes 2B.",
+     "T.Mullane grounds out to 3B.",
+     "H.Nicol grounds out to SS.",
+     "R.Mack grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 4,
+    "team": "CIN",
+    "plays": [
+     "G.Hecker hits a bloop single to LCF.",
+     "G.Hecker swipes 2B.",
+     "W.Robinson can't hold onto the pitch and is charged with a passed ball. All runners advance.",
+     "P.Browning grounds out to 3B.",
+     "J.Reilly lines out to 3B.",
+     "F.Mann strikes out swinging."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 3,
+      "e": 0
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 4,
+    "team": "BLN",
+    "plays": [
+     "S.Wise grounds out to 2B.",
+     "M.Griffin flies out to RCF.",
+     "A.Latham boots a routine grounder and C.Welch reaches on the error.",
+     "C.Welch steals 2B.",
+     "D.Johnston hits a shallow flyout to LCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 3,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 5,
+    "team": "CIN",
+    "plays": [
+     "S.Wise can't handle a groundball and B.McPhee reaches on the error.",
+     "B.McPhee is caught stealing 2B.",
+     "B.Kuehne pops out to 3B.",
+     "C.Ganzel grounds a single to RF.",
+     "C.Radbourn hits a shallow flyout to LF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 5,
+    "team": "BLN",
+    "plays": [
+     "H.Carpenter grounds out to 3B.",
+     "W.Robinson hits a shallow flyout to LF.",
+     "T.Mullane lines out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 0,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 6,
+    "team": "CIN",
+    "plays": [
+     "A.Latham grounds out to SS.",
+     "G.Hecker walks.",
+     "G.Hecker swipes 2B.",
+     "P.Browning smacks a 2-run homer to RCF that barely clears the wall.",
+     "H.Henderson enters the game to pitch.",
+     "J.Reilly grounds out to SS.",
+     "F.Mann grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 5,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 0,
+      "h": 2,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 6,
+    "team": "BLN",
+    "plays": [
+     "H.Nicol walks.",
+     "H.Nicol steals second base.",
+     "R.Mack walks.",
+     "S.Wise lines out to SS.",
+     "M.Griffin hits a line drive double to RF. H.Nicol scores.",
+     "E.Chamberlain enters the game to pitch.",
+     "C.Welch hits a laser beam into CF for a double. R.Mack scores. M.Griffin scores.",
+     "C.Welch is caught stealing 3B.",
+     "D.Johnston swings and misses for strike 3."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 5,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 3,
+      "h": 4,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 7,
+    "team": "CIN",
+    "plays": [
+     "B.McPhee grounds out to SS.",
+     "B.Kuehne hits a shallow flyout to CF.",
+     "C.Ganzel grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 5,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 3,
+      "h": 4,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 7,
+    "team": "BLN",
+    "plays": [
+     "H.Carpenter pops out to SS.",
+     "W.Robinson grounds out to 3B.",
+     "H.Henderson grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 5,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 3,
+      "h": 4,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 8,
+    "team": "CIN",
+    "plays": [
+     "E.Burch enters the game as a pinch-hitter for E.Chamberlain.",
+     "E.Burch pops out to 2B.",
+     "A.Latham lines out to 1B.",
+     "G.Hecker hits a groundball single to LCF.",
+     "G.Hecker steals second base.",
+     "P.Browning is intentionally walked.",
+     "J.Reilly hits a shallow flyout to RF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 6,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 3,
+      "h": 4,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 8,
+    "team": "BLN",
+    "plays": [
+     "S.Wiedman enters the game to pitch.",
+     "H.Nicol grounds out to SS.",
+     "R.Mack flies out to LF.",
+     "S.Wise grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 6,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 3,
+      "h": 4,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 9,
+    "team": "CIN",
+    "plays": [
+     "G.Dobelhoff enters the game to pitch.",
+     "F.Mann hits an infield single to 3B.",
+     "F.Mann is nailed stealing 2B.",
+     "B.McPhee grounds out to 2B.",
+     "B.Kuehne pops out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CIN",
+      "r": 2,
+      "h": 7,
+      "e": 1
+     },
+     "home": {
+      "team": "BLN",
+      "r": 3,
+      "h": 4,
+      "e": 1
+     }
+    }
+   }
+  ]
+ },
+ {
+  "season": 1887,
+  "game_num": 59,
+  "gid": 48707307,
+  "date": "1887-06-03",
+  "home": "CHC",
+  "away": "CLV",
+  "location": "West Side Grounds",
+  "subtitle": "Regular Season \u2014 June 3, 1887",
+  "player_of_game": {
+   "player": "Jack Lynch",
+   "team": "CHC",
+   "note": "goes 7.0 innings for the win"
+  },
+  "linescore": {
+   "innings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    {
+     "team": "CLV",
+     "label": "Cleveland Blues",
+     "by_inning": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": 3,
+     "H": 12,
+     "E": 4
+    },
+    {
+     "team": "CHC",
+     "label": "Chicago White Stockings",
+     "by_inning": [
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      null
+     ],
+     "R": 7,
+     "H": 10,
+     "E": 3
+    }
+   ]
+  },
+  "batting": {
+   "CLV": {
+    "rows": [
+     {
+      "player": "Jack Rowe",
+      "pos": "1B",
+      "ab": 5,
+      "r": 1,
+      "h": 3,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ed McKean",
+      "pos": "SS",
+      "ab": 5,
+      "r": 0,
+      "h": 2,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Hardy Richardson",
+      "pos": "2B",
+      "ab": 5,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "George Wood",
+      "pos": "3B",
+      "ab": 5,
+      "r": 0,
+      "h": 2,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "George Tebeau",
+      "pos": "RF",
+      "ab": 5,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Marty Sullivan",
+      "pos": "CF",
+      "ab": 4,
+      "r": 0,
+      "h": 2,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Cliff Carroll",
+      "pos": "LF",
+      "ab": 4,
+      "r": 1,
+      "h": 2,
+      "rbi": 1,
+      "bb": 0,
+      "so": 1,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Doc Bushong",
+      "pos": "C",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 2,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Dan Casey",
+      "pos": "P",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Henry Gruber",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Art Whitney",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Larry Twitchell",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 40,
+     "r": 3,
+     "h": 12,
+     "rbi": 3,
+     "bb": 0,
+     "so": 4,
+     "2b": 1,
+     "3b": 0,
+     "hr": 0,
+     "sb": 1,
+     "cs": 1
+    },
+    "footnotes": {
+     "2B": "C.Carroll (10)",
+     "RBI": "J.Rowe (41), G.Wood (72), C.Carroll (40)",
+     "2-Out RBI": "J.Rowe, C.Carroll",
+     "SH": "D.Casey",
+     "SB": "G.Tebeau (17)",
+     "CS": "D.Bushong (1)",
+     "E": "E.McKean 2 (41), M.Sullivan (27), D.Bushong (4)"
+    }
+   },
+   "CHC": {
+    "rows": [
+     {
+      "player": "Joe Hornung",
+      "pos": "LF",
+      "ab": 5,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Jimmy Ryan",
+      "pos": "CF",
+      "ab": 4,
+      "r": 2,
+      "h": 2,
+      "rbi": 2,
+      "bb": 0,
+      "so": 1,
+      "2b": 1,
+      "3b": 0,
+      "hr": 1,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Abner Dalrymple",
+      "pos": "CF",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Cap Anson",
+      "pos": "1B",
+      "ab": 3,
+      "r": 2,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "King Kelly",
+      "pos": "2B",
+      "ab": 4,
+      "r": 1,
+      "h": 1,
+      "rbi": 2,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 1,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Ned Williamson",
+      "pos": "SS",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 1
+     },
+     {
+      "player": "Sam Trott",
+      "pos": "SS",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jim Donahue",
+      "pos": "C",
+      "ab": 4,
+      "r": 0,
+      "h": 3,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Pop Snyder",
+      "pos": "C",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Tom Burns",
+      "pos": "3B",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Charley Jones",
+      "pos": "RF",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jack Lynch",
+      "pos": "P",
+      "ab": 3,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Blue Lew Hardtack",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 35,
+     "r": 7,
+     "h": 10,
+     "rbi": 6,
+     "bb": 2,
+     "so": 2,
+     "2b": 1,
+     "3b": 0,
+     "hr": 2,
+     "sb": 4,
+     "cs": 1
+    },
+    "footnotes": {
+     "2B": "J.Ryan (11)",
+     "HR": "J.Ryan (7), K.Kelly (5)",
+     "RBI": "J.Ryan 2 (49), K.Kelly 2 (44), N.Williamson (40), J.Donahue (11)",
+     "2-Out RBI": "N.Williamson, J.Donahue",
+     "SB": "J.Hornung (11), C.Anson (14), K.Kelly (35), N.Williamson (25)",
+     "CS": "N.Williamson (12)",
+     "E": "J.Ryan (18), K.Kelly (21), N.Williamson (39)"
+    }
+   }
+  },
+  "pitching": {
+   "CLV": {
+    "rows": [
+     {
+      "player": "Dan Casey",
+      "decision": "L (6-10)",
+      "ip": "6.2",
+      "h": 10,
+      "r": 7,
+      "er": 5,
+      "bb": 2,
+      "so": 2,
+      "hr": 2,
+      "era": "6.31"
+     },
+     {
+      "player": "Henry Gruber",
+      "decision": "",
+      "ip": "0.1",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "4.40"
+     },
+     {
+      "player": "Larry Twitchell",
+      "decision": "",
+      "ip": "1.0",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "4.96"
+     }
+    ],
+    "totals": {
+     "h": 10,
+     "r": 7,
+     "er": 5,
+     "bb": 2,
+     "so": 2,
+     "hr": 2,
+     "ip": "8.0"
+    }
+   },
+   "CHC": {
+    "rows": [
+     {
+      "player": "Jack Lynch",
+      "decision": "W (6-6)",
+      "ip": "7.0",
+      "h": 12,
+      "r": 3,
+      "er": 2,
+      "bb": 0,
+      "so": 4,
+      "hr": 0,
+      "era": "4.45"
+     },
+     {
+      "player": "Blue Lew Hardtack",
+      "decision": "",
+      "ip": "2.0",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "8.74"
+     }
+    ],
+    "totals": {
+     "h": 12,
+     "r": 3,
+     "er": 2,
+     "bb": 0,
+     "so": 4,
+     "hr": 0,
+     "ip": "9.0"
+    }
+   }
+  },
+  "playbyplay": [
+   {
+    "half": "Top",
+    "inning": 1,
+    "team": "CLV",
+    "plays": [
+     "J.Lynch enters the game to pitch.",
+     "K.Kelly boots a routine grounder and J.Rowe reaches on the error.",
+     "E.McKean grounds it thru the hole to RF for a single.",
+     "H.Richardson grounds out to SS.",
+     "G.Wood hits an infield single to 3B. J.Rowe scores.",
+     "G.Tebeau swings and misses for strike 3.",
+     "M.Sullivan grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 1,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "CHC",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 1,
+    "team": "CHC",
+    "plays": [
+     "D.Casey enters the game to pitch.",
+     "J.Hornung grounds it thru the hole to LF for a single.",
+     "J.Hornung steals second base.",
+     "J.Ryan hits a Texas Leaguer to LCF for a double. J.Hornung scores.",
+     "C.Anson grounds out to 1B.",
+     "E.McKean misplays a routine grounder and K.Kelly reaches on the error. J.Ryan scores.",
+     "K.Kelly steals second base.",
+     "E.McKean misplays a routine grounder and N.Williamson reaches on the error.",
+     "J.Donahue lines out to SS.",
+     "N.Williamson is nailed stealing 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 1,
+      "h": 2,
+      "e": 2
+     },
+     "home": {
+      "team": "CHC",
+      "r": 2,
+      "h": 2,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 2,
+    "team": "CLV",
+    "plays": [
+     "C.Carroll bloops a double to RCF.",
+     "D.Bushong hits a shallow flyout to LF.",
+     "D.Casey lays down a sacrifice bunt to 3B. All runners advance.",
+     "J.Rowe hits a line drive single to RCF. C.Carroll scores.",
+     "J.Ryan misplays a lazy flyball and E.McKean reaches on the error.",
+     "H.Richardson hits a shallow flyout to RCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 4,
+      "e": 2
+     },
+     "home": {
+      "team": "CHC",
+      "r": 2,
+      "h": 2,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 2,
+    "team": "CHC",
+    "plays": [
+     "T.Burns grounds out to the pitcher.",
+     "C.Jones grounds out to SS.",
+     "J.Lynch grounds it thru the hole to RF for a single.",
+     "J.Hornung hits a shallow flyout to LCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 4,
+      "e": 2
+     },
+     "home": {
+      "team": "CHC",
+      "r": 2,
+      "h": 3,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 3,
+    "team": "CLV",
+    "plays": [
+     "G.Wood hits a shallow flyout to CF.",
+     "G.Tebeau grounds out to SS.",
+     "M.Sullivan grounds it thru the hole to LCF for a single.",
+     "C.Carroll flies out to RCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 5,
+      "e": 2
+     },
+     "home": {
+      "team": "CHC",
+      "r": 2,
+      "h": 3,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 3,
+    "team": "CHC",
+    "plays": [
+     "J.Ryan strikes out swinging.",
+     "C.Anson draws the walk.",
+     "C.Anson steals 2B and D.Bushong's throw sails into CF. All runners take an extra base.",
+     "K.Kelly grounds out to 2B.",
+     "N.Williamson hits an infield single to SS. C.Anson scores.",
+     "N.Williamson steals 2B.",
+     "J.Donahue grounds it thru the hole to LCF for a single. N.Williamson scores.",
+     "T.Burns hits a flyball single to LF.",
+     "C.Jones flies out to LCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 5,
+      "e": 3
+     },
+     "home": {
+      "team": "CHC",
+      "r": 4,
+      "h": 6,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 4,
+    "team": "CLV",
+    "plays": [
+     "N.Williamson misplays a routine grounder and D.Bushong reaches on the error.",
+     "D.Bushong is picked off 1B by J.Lynch.",
+     "D.Casey flies out to RCF.",
+     "J.Rowe hits a bloop single to RF.",
+     "E.McKean hits a groundball single to LCF.",
+     "H.Richardson grounds out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 7,
+      "e": 3
+     },
+     "home": {
+      "team": "CHC",
+      "r": 4,
+      "h": 6,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 4,
+    "team": "CHC",
+    "plays": [
+     "J.Lynch pops out to 1B.",
+     "J.Hornung hits a shallow flyout to RF.",
+     "J.Ryan pops out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 7,
+      "e": 3
+     },
+     "home": {
+      "team": "CHC",
+      "r": 4,
+      "h": 6,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 5,
+    "team": "CLV",
+    "plays": [
+     "G.Wood grounds out to 2B.",
+     "G.Tebeau hits an infield single to SS.",
+     "G.Tebeau swipes 2B.",
+     "M.Sullivan grounds out to 2B.",
+     "C.Carroll strikes out on a ball out of the zone."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 8,
+      "e": 3
+     },
+     "home": {
+      "team": "CHC",
+      "r": 4,
+      "h": 6,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 5,
+    "team": "CHC",
+    "plays": [
+     "M.Sullivan can't handle a flyball and C.Anson reaches on the error.",
+     "K.Kelly crushes a 2-run homer to LF.",
+     "N.Williamson grounds out to SS.",
+     "J.Donahue hits an infield single to SS.",
+     "T.Burns grounds into a 6-4-3 double play."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 8,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 6,
+      "h": 8,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 6,
+    "team": "CLV",
+    "plays": [
+     "D.Bushong swings and misses for strike 3.",
+     "D.Casey grounds out to 2B.",
+     "J.Rowe hits a groundball single to RF.",
+     "E.McKean grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 9,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 6,
+      "h": 8,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 6,
+    "team": "CHC",
+    "plays": [
+     "C.Jones grounds out to the pitcher.",
+     "J.Lynch grounds out to 3B.",
+     "J.Hornung grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 2,
+      "h": 9,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 6,
+      "h": 8,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 7,
+    "team": "CLV",
+    "plays": [
+     "H.Richardson grounds out to the pitcher.",
+     "G.Wood lines one off the 3B's glove for an infield single.",
+     "G.Tebeau hits into a 6-4 fielder's choice.",
+     "M.Sullivan hits an infield single to 3B.",
+     "C.Carroll lines a single to LCF. G.Tebeau scores.",
+     "D.Bushong strikes out on a ball out of the zone."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 3,
+      "h": 12,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 6,
+      "h": 8,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 7,
+    "team": "CHC",
+    "plays": [
+     "J.Ryan hits a linedrive solo homer to RF.",
+     "C.Anson grounds out to SS.",
+     "K.Kelly is frozen on strike 3.",
+     "N.Williamson draws the walk.",
+     "J.Donahue hits a groundball single to RF.",
+     "H.Gruber enters the game to pitch.",
+     "T.Burns grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 3,
+      "h": 12,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 7,
+      "h": 10,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 8,
+    "team": "CLV",
+    "plays": [
+     "P.Snyder enters the game at C as a defensive replacement.",
+     "S.Trott enters the game at SS as a defensive replacement.",
+     "A.Dalrymple enters the game at CF as a defensive replacement.",
+     "B.Hardtack enters the game to pitch.",
+     "A.Whitney enters the game as a pinch-hitter for H.Gruber.",
+     "A.Whitney grounds out to 2B.",
+     "J.Rowe grounds out to 3B.",
+     "E.McKean pops out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 3,
+      "h": 12,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 7,
+      "h": 10,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 8,
+    "team": "CHC",
+    "plays": [
+     "L.Twitchell enters the game to pitch.",
+     "C.Jones hits a shallow flyout to LF.",
+     "B.Hardtack pops out to 1B.",
+     "J.Hornung pops out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 3,
+      "h": 12,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 7,
+      "h": 10,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 9,
+    "team": "CLV",
+    "plays": [
+     "H.Richardson grounds out to SS.",
+     "G.Wood grounds out to 2B.",
+     "G.Tebeau lines out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "CLV",
+      "r": 3,
+      "h": 12,
+      "e": 4
+     },
+     "home": {
+      "team": "CHC",
+      "r": 7,
+      "h": 10,
+      "e": 3
+     }
+    }
+   }
+  ]
+ },
+ {
+  "season": 1887,
+  "game_num": 59,
+  "gid": 48707305,
+  "date": "1887-06-03",
+  "home": "NYG",
+  "away": "PIT",
+  "location": "Polo Grounds (IV)",
+  "subtitle": "Regular Season \u2014 June 3, 1887",
+  "player_of_game": {
+   "player": "John Ward",
+   "team": "NYG",
+   "note": "drives in game-winning run"
+  },
+  "linescore": {
+   "innings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    {
+     "team": "PIT",
+     "label": "Pittsburgh Alleghenys",
+     "by_inning": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "R": 3,
+     "H": 6,
+     "E": 4
+    },
+    {
+     "team": "NYG",
+     "label": "New York Giants",
+     "by_inning": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      1
+     ],
+     "R": 4,
+     "H": 6,
+     "E": 0
+    }
+   ]
+  },
+  "batting": {
+   "PIT": {
+    "rows": [
+     {
+      "player": "Fred Carroll",
+      "pos": "C",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Otto Schomberg",
+      "pos": "1B",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 1,
+      "bb": 3,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Dave Foutz",
+      "pos": "RF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jumbo Davis",
+      "pos": "3B",
+      "ab": 3,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Dave Orr",
+      "pos": "LF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Pop Corkhill",
+      "pos": "CF",
+      "ab": 3,
+      "r": 1,
+      "h": 0,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Germany Smith",
+      "pos": "SS",
+      "ab": 4,
+      "r": 1,
+      "h": 3,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Danny Richardson",
+      "pos": "2B",
+      "ab": 3,
+      "r": 0,
+      "h": 1,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Elmer Smith",
+      "pos": "P",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Silver King",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Kyle Harvey",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Pete Conway",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 30,
+     "r": 3,
+     "h": 6,
+     "rbi": 3,
+     "bb": 7,
+     "so": 0,
+     "2b": 1,
+     "3b": 0,
+     "hr": 0,
+     "sb": 1,
+     "cs": 1
+    },
+    "footnotes": {
+     "2B": "G.Smith (14)",
+     "RBI": "O.Schomberg (31), P.Corkhill (57), D.Richardson (28)",
+     "HBP": "D.Richardson",
+     "SH": "E.Smith",
+     "SB": "G.Smith (7)",
+     "CS": "J.Davis (4)",
+     "E": "F.Carroll (12), D.Foutz (9), J.Davis (32), G.Smith (32)"
+    }
+   },
+   "NYG": {
+    "rows": [
+     {
+      "player": "John Ward",
+      "pos": "SS",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 1
+     },
+     {
+      "player": "Oyster Burns",
+      "pos": "3B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 2,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Tip O'Neill",
+      "pos": "LF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Alex McKinnon",
+      "pos": "1B",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Bill Greenwood",
+      "pos": "2B",
+      "ab": 2,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 2,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 1
+     },
+     {
+      "player": "Pete Gillespie",
+      "pos": "CF",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "John Chandler",
+      "pos": "RF",
+      "ab": 4,
+      "r": 2,
+      "h": 1,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Darin Jun",
+      "pos": "C",
+      "ab": 3,
+      "r": 0,
+      "h": 1,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Tim Keefe",
+      "pos": "P",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Pat Deasley",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Bob Gilks",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 31,
+     "r": 4,
+     "h": 6,
+     "rbi": 3,
+     "bb": 4,
+     "so": 2,
+     "2b": 2,
+     "3b": 0,
+     "hr": 0,
+     "sb": 3,
+     "cs": 2
+    },
+    "footnotes": {
+     "2B": "T.O'Neill (21), D.Jun (9)",
+     "RBI": "J.Ward (29), J.Chandler (22), D.Jun (16)",
+     "HBP": "J.Ward",
+     "SH": "B.Gilks",
+     "SB": "J.Ward (45), T.O'Neill (21), B.Greenwood (49)",
+     "CS": "J.Ward (31), B.Greenwood (27)"
+    }
+   }
+  },
+  "pitching": {
+   "PIT": {
+    "rows": [
+     {
+      "player": "Elmer Smith",
+      "decision": "",
+      "ip": "6.1",
+      "h": 4,
+      "r": 3,
+      "er": 2,
+      "bb": 2,
+      "so": 1,
+      "hr": 0,
+      "era": "3.99"
+     },
+     {
+      "player": "Silver King",
+      "decision": "",
+      "ip": "0.2",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 1,
+      "hr": 0,
+      "era": "2.81"
+     },
+     {
+      "player": "Pete Conway",
+      "decision": "L (2-3)",
+      "ip": "1.0",
+      "h": 2,
+      "r": 1,
+      "er": 1,
+      "bb": 2,
+      "so": 0,
+      "hr": 0,
+      "era": "5.08"
+     }
+    ],
+    "totals": {
+     "h": 6,
+     "r": 4,
+     "er": 3,
+     "bb": 4,
+     "so": 2,
+     "hr": 0,
+     "ip": "8.0"
+    }
+   },
+   "NYG": {
+    "rows": [
+     {
+      "player": "Tim Keefe",
+      "decision": "",
+      "ip": "7.0",
+      "h": 5,
+      "r": 2,
+      "er": 2,
+      "bb": 5,
+      "so": 0,
+      "hr": 0,
+      "era": "2.61"
+     },
+     {
+      "player": "Bob Gilks",
+      "decision": "W (3-2), BSV (1)",
+      "ip": "2.0",
+      "h": 1,
+      "r": 1,
+      "er": 1,
+      "bb": 2,
+      "so": 0,
+      "hr": 0,
+      "era": "4.17"
+     }
+    ],
+    "totals": {
+     "h": 6,
+     "r": 3,
+     "er": 3,
+     "bb": 7,
+     "so": 0,
+     "hr": 0,
+     "ip": "9.0"
+    }
+   }
+  },
+  "playbyplay": [
+   {
+    "half": "Top",
+    "inning": 1,
+    "team": "PIT",
+    "plays": [
+     "T.Keefe enters the game to pitch.",
+     "F.Carroll grounds out to SS.",
+     "O.Schomberg hits a shallow flyout to RF.",
+     "D.Foutz draws the walk.",
+     "J.Davis hits a shallow flyout to CF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 1,
+    "team": "NYG",
+    "plays": [
+     "E.Smith enters the game to pitch.",
+     "J.Ward is drilled in the leg by a pitch.",
+     "J.Ward is caught trying to steal 2B.",
+     "O.Burns strikes out on a ball out of the zone.",
+     "J.Davis fields the groundball but makes a bad throw to 1B. T.O'Neill reaches on the throwing error.",
+     "T.O'Neill steals 2B.",
+     "A.McKinnon is issued the free pass.",
+     "B.Greenwood grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 2,
+    "team": "PIT",
+    "plays": [
+     "D.Orr grounds out to 2B.",
+     "P.Corkhill grounds out to 1B.",
+     "G.Smith doubles down the leftfield line.",
+     "D.Richardson hits a shallow flyout to LF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 0,
+      "h": 1,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 2,
+    "team": "NYG",
+    "plays": [
+     "P.Gillespie grounds out to SS.",
+     "J.Chandler grounds out to 1B.",
+     "D.Jun grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 0,
+      "h": 1,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 3,
+    "team": "PIT",
+    "plays": [
+     "E.Smith grounds out to the pitcher.",
+     "F.Carroll flies out to LF.",
+     "O.Schomberg fouls out to the C on the 3B side."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 0,
+      "h": 1,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 3,
+    "team": "NYG",
+    "plays": [
+     "T.Keefe grounds out to 3B.",
+     "J.Ward grounds out to 3B.",
+     "O.Burns hits a shallow flyout to RCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 0,
+      "h": 1,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 4,
+    "team": "PIT",
+    "plays": [
+     "D.Foutz grounds it thru the hole to LCF for a single.",
+     "J.Davis hits into a 4-6 fielder's choice.",
+     "D.Orr lines a single to RCF.",
+     "P.Corkhill hits into a 4-6 fielder's choice. J.Davis scores.",
+     "G.Smith grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 1,
+      "h": 3,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 4,
+    "team": "NYG",
+    "plays": [
+     "T.O'Neill skies one to RF that falls in for a double.",
+     "A.McKinnon grounds out to 3B.",
+     "B.Greenwood lines a single to CF.",
+     "B.Greenwood is nailed stealing 2B.",
+     "P.Gillespie grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 1,
+      "h": 3,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 5,
+    "team": "PIT",
+    "plays": [
+     "D.Richardson grounds it thru the hole to LCF for a single.",
+     "E.Smith lines out to P.",
+     "F.Carroll flies out to LF.",
+     "O.Schomberg takes ball four.",
+     "D.Foutz flies out to deep LF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 1,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 5,
+    "team": "NYG",
+    "plays": [
+     "J.Chandler grounds out to SS.",
+     "D.Jun lines out to 1B.",
+     "T.Keefe grounds out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 1,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 6,
+    "team": "PIT",
+    "plays": [
+     "J.Davis draws the walk.",
+     "J.Davis is caught trying to steal 2B.",
+     "D.Orr grounds out to 3B.",
+     "P.Corkhill grounds out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 1,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 6,
+    "team": "NYG",
+    "plays": [
+     "J.Ward grounds out to 1B.",
+     "O.Burns grounds out to 3B.",
+     "T.O'Neill grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 1,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 7,
+    "team": "PIT",
+    "plays": [
+     "G.Smith grounds it thru the hole to RF for a single.",
+     "G.Smith steals second base.",
+     "D.Richardson takes a pitch off the knee.",
+     "E.Smith lays down a sacrifice bunt to 3B. All runners advance.",
+     "F.Carroll takes ball four.",
+     "O.Schomberg walks. G.Smith scores.",
+     "D.Foutz lines out to SS.",
+     "J.Davis grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 2,
+      "h": 5,
+      "e": 1
+     },
+     "home": {
+      "team": "NYG",
+      "r": 0,
+      "h": 2,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 7,
+    "team": "NYG",
+    "plays": [
+     "A.McKinnon hits an infield single to 3B.",
+     "B.Greenwood draws the walk.",
+     "D.Foutz can't handle a flyball and P.Gillespie reaches on the error.",
+     "J.Chandler hits into a 6-4 fielder's choice. A.McKinnon scores.",
+     "D.Jun hits one to RF that bounces over the wall for a ground-rule double. B.Greenwood scores.",
+     "P.Deasley enters the game as a pinch-hitter for T.Keefe.",
+     "S.King enters the game to pitch.",
+     "P.Deasley grounds out to 3B.",
+     "G.Smith can't handle a groundball and J.Ward reaches on the error. J.Chandler scores.",
+     "J.Ward swipes 2B.",
+     "O.Burns strikes out swinging."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 2,
+      "h": 5,
+      "e": 3
+     },
+     "home": {
+      "team": "NYG",
+      "r": 3,
+      "h": 4,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 8,
+    "team": "PIT",
+    "plays": [
+     "B.Gilks enters the game to pitch.",
+     "D.Orr grounds out to 3B.",
+     "P.Corkhill takes ball four.",
+     "G.Smith lines a single to LCF.",
+     "D.Richardson hits into a 5-4 fielder's choice. P.Corkhill scores.",
+     "K.Harvey enters the game as a pinch-hitter for S.King.",
+     "K.Harvey grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 3,
+      "h": 6,
+      "e": 3
+     },
+     "home": {
+      "team": "NYG",
+      "r": 3,
+      "h": 4,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 8,
+    "team": "NYG",
+    "plays": [
+     "P.Conway enters the game to pitch.",
+     "T.O'Neill grounds out to 3B.",
+     "A.McKinnon grounds out to 2B.",
+     "B.Greenwood draws the walk.",
+     "B.Greenwood steals 2B.",
+     "P.Gillespie grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 3,
+      "h": 6,
+      "e": 3
+     },
+     "home": {
+      "team": "NYG",
+      "r": 3,
+      "h": 4,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 9,
+    "team": "PIT",
+    "plays": [
+     "F.Carroll flies out to CF.",
+     "O.Schomberg walks.",
+     "D.Foutz grounds into a 5-4-3 double play."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 3,
+      "h": 6,
+      "e": 3
+     },
+     "home": {
+      "team": "NYG",
+      "r": 3,
+      "h": 4,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 9,
+    "team": "NYG",
+    "plays": [
+     "J.Chandler hits an infield single to 2B.",
+     "D.Jun takes ball four.",
+     "F.Carroll can't come up with the bunt and B.Gilks reaches on the error.",
+     "J.Ward hits a groundball single to RF. J.Chandler scores."
+    ],
+    "score_after": {
+     "away": {
+      "team": "PIT",
+      "r": 3,
+      "h": 6,
+      "e": 4
+     },
+     "home": {
+      "team": "NYG",
+      "r": 4,
+      "h": 6,
+      "e": 0
+     }
+    }
+   }
+  ]
+ },
+ {
+  "season": 1887,
+  "game_num": 59,
+  "gid": 48707306,
+  "date": "1887-06-03",
+  "home": "PAT",
+  "away": "LOU",
+  "location": "Jefferson Street Ground",
+  "subtitle": "Regular Season \u2014 June 3, 1887",
+  "player_of_game": {
+   "player": "Billy O'Brien",
+   "team": "LOU",
+   "note": "drives in 3 runs"
+  },
+  "linescore": {
+   "innings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    {
+     "team": "LOU",
+     "label": "Louisville Colonels",
+     "by_inning": [
+      0,
+      2,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     "R": 7,
+     "H": 11,
+     "E": 3
+    },
+    {
+     "team": "PAT",
+     "label": "Philadelphia Athletics",
+     "by_inning": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     "R": 3,
+     "H": 8,
+     "E": 4
+    }
+   ]
+  },
+  "batting": {
+   "LOU": {
+    "rows": [
+     {
+      "player": "Jack Glasscock",
+      "pos": "SS",
+      "ab": 3,
+      "r": 0,
+      "h": 2,
+      "rbi": 2,
+      "bb": 1,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Michael Sherman",
+      "pos": "SS",
+      "ab": 1,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Luke Ogilby",
+      "pos": "2B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Steve Zeppelin",
+      "pos": "2B",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ed Andrews",
+      "pos": "RF",
+      "ab": 5,
+      "r": 2,
+      "h": 2,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 2,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jerry Denny",
+      "pos": "3B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Joe Werrick",
+      "pos": "3B",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Billy O'Brien",
+      "pos": "1B",
+      "ab": 3,
+      "r": 2,
+      "h": 2,
+      "rbi": 3,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 1,
+      "hr": 1,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Alan Hellyer",
+      "pos": "1B",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Timothy Killingsworth",
+      "pos": "CF",
+      "ab": 4,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Fred Pfeffer",
+      "pos": "CF",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Paul Hines",
+      "pos": "LF",
+      "ab": 4,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Myron Allen",
+      "pos": "LF",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Willard Brown",
+      "pos": "C",
+      "ab": 3,
+      "r": 1,
+      "h": 2,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Dave Strawhecker",
+      "pos": "C",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Pat Dealy",
+      "pos": "C",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "John Healy",
+      "pos": "P",
+      "ab": 2,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ed Cushman",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Randy Clem",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 38,
+     "r": 7,
+     "h": 11,
+     "rbi": 6,
+     "bb": 1,
+     "so": 2,
+     "2b": 3,
+     "3b": 1,
+     "hr": 1,
+     "sb": 1,
+     "cs": 1
+    },
+    "footnotes": {
+     "2B": "J.Glasscock (7), E.Andrews 2 (3)",
+     "3B": "B.O'Brien (6)",
+     "HR": "B.O'Brien (8)",
+     "RBI": "J.Glasscock 2 (31), B.O'Brien 3 (37), W.Brown (15)",
+     "2-Out RBI": "J.Glasscock 2, W.Brown",
+     "SF": "B.O'Brien",
+     "SH": "J.Healy",
+     "SB": "L.Ogilby (2)",
+     "CS": "J.Glasscock (16)",
+     "E": "L.Ogilby (1), E.Andrews (3), J.Werrick (5)"
+    }
+   },
+   "PAT": {
+    "rows": [
+     {
+      "player": "Eddie Hogan",
+      "pos": "LF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Al Myers",
+      "pos": "2B",
+      "ab": 4,
+      "r": 1,
+      "h": 1,
+      "rbi": 3,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 1,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Denny Lyons",
+      "pos": "3B",
+      "ab": 5,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Frank Fennelly",
+      "pos": "SS",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Harry Stovey",
+      "pos": "RF",
+      "ab": 3,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Blondie Purcell",
+      "pos": "CF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "John Coleman",
+      "pos": "1B",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Charlie Reipschlager",
+      "pos": "C",
+      "ab": 2,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Lou Sylvester",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jim Whitney",
+      "pos": "P",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Bill Hart",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Billy Serad",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jack O'Brien",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 35,
+     "r": 3,
+     "h": 8,
+     "rbi": 3,
+     "bb": 3,
+     "so": 0,
+     "2b": 1,
+     "3b": 0,
+     "hr": 1,
+     "sb": 1,
+     "cs": 2
+    },
+    "footnotes": {
+     "2B": "B.Purcell (8)",
+     "HR": "A.Myers (1)",
+     "RBI": "A.Myers 3 (27)",
+     "2-Out RBI": "A.Myers 3",
+     "SH": "A.Myers",
+     "SB": "F.Fennelly (32)",
+     "CS": "E.Hogan (1), D.Lyons (17)",
+     "E": "E.Hogan (8), F.Fennelly 2 (70), B.Purcell (10)"
+    }
+   }
+  },
+  "pitching": {
+   "LOU": {
+    "rows": [
+     {
+      "player": "John Healy",
+      "decision": "W (8-6)",
+      "ip": "6.2",
+      "h": 6,
+      "r": 3,
+      "er": 3,
+      "bb": 3,
+      "so": 0,
+      "hr": 1,
+      "era": "4.88"
+     },
+     {
+      "player": "Ed Cushman",
+      "decision": "",
+      "ip": "1.2",
+      "h": 2,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "6.49"
+     },
+     {
+      "player": "Randy Clem",
+      "decision": "SV (5)",
+      "ip": "0.2",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "3.77"
+     }
+    ],
+    "totals": {
+     "h": 8,
+     "r": 3,
+     "er": 3,
+     "bb": 3,
+     "so": 0,
+     "hr": 1,
+     "ip": "9.0"
+    }
+   },
+   "PAT": {
+    "rows": [
+     {
+      "player": "Jim Whitney",
+      "decision": "L (7-16)",
+      "ip": "7.0",
+      "h": 10,
+      "r": 7,
+      "er": 4,
+      "bb": 1,
+      "so": 1,
+      "hr": 1,
+      "era": "3.91"
+     },
+     {
+      "player": "Bill Hart",
+      "decision": "",
+      "ip": "0.2",
+      "h": 1,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "20.48"
+     },
+     {
+      "player": "Billy Serad",
+      "decision": "",
+      "ip": "1.1",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 1,
+      "hr": 0,
+      "era": "7.16"
+     }
+    ],
+    "totals": {
+     "h": 11,
+     "r": 7,
+     "er": 4,
+     "bb": 1,
+     "so": 2,
+     "hr": 1,
+     "ip": "9.0"
+    }
+   }
+  },
+  "playbyplay": [
+   {
+    "half": "Top",
+    "inning": 1,
+    "team": "LOU",
+    "plays": [
+     "J.Whitney enters the game to pitch.",
+     "J.Glasscock grounds a single to LCF.",
+     "J.Glasscock is nailed stealing 2B.",
+     "L.Ogilby grounds out to 2B.",
+     "E.Andrews lines out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 1,
+    "team": "PAT",
+    "plays": [
+     "J.Healy enters the game to pitch.",
+     "E.Hogan grounds out to SS.",
+     "A.Myers grounds out to SS.",
+     "E.Andrews misplays a lazy flyball and D.Lyons reaches on the error.",
+     "D.Lyons is caught stealing 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 0,
+      "h": 1,
+      "e": 1
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 2,
+    "team": "LOU",
+    "plays": [
+     "J.Denny pops out to SS.",
+     "B.O'Brien grounds out to 1B.",
+     "B.Purcell botches a routine flyball and T.Killingsworth reaches on the error.",
+     "P.Hines hits an infield single to 3B.",
+     "W.Brown hits a groundball single to RF. T.Killingsworth scores.",
+     "J.Healy bloops a single to CF.",
+     "J.Glasscock takes ball four. P.Hines scores.",
+     "L.Ogilby grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 2,
+      "h": 4,
+      "e": 1
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 2,
+    "team": "PAT",
+    "plays": [
+     "L.Ogilby fields the groundball but makes a bad throw to 1B. F.Fennelly reaches on the throwing error.",
+     "F.Fennelly steals second base.",
+     "H.Stovey takes ball four.",
+     "B.Purcell pops out to 3B.",
+     "J.Coleman hits into a 3-6 fielder's choice.",
+     "C.Reipschlager grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 2,
+      "h": 4,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 3,
+    "team": "LOU",
+    "plays": [
+     "E.Andrews hits a Texas Leaguer to LCF for a double.",
+     "J.Denny flies out to LF. E.Andrews advances to 3B despite the throw.",
+     "B.O'Brien flies out to deep RCF. E.Andrews scores.",
+     "T.Killingsworth lines out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 3,
+      "h": 5,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 3,
+    "team": "PAT",
+    "plays": [
+     "J.Whitney grounds out to 1B.",
+     "E.Hogan takes ball four.",
+     "A.Myers lays down a sacrifice bunt to 3B. All runners advance.",
+     "D.Lyons lines out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 3,
+      "h": 5,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 4,
+    "team": "LOU",
+    "plays": [
+     "P.Hines grounds out to the pitcher.",
+     "W.Brown grounds it thru the hole to RCF for a single.",
+     "J.Healy hits a sacrifice bunt to 1B. All runners advance.",
+     "J.Glasscock hits a flyball double to LCF. W.Brown scores.",
+     "L.Ogilby pops out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 4,
+      "h": 7,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 0,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 4,
+    "team": "PAT",
+    "plays": [
+     "F.Fennelly grounds out to SS.",
+     "H.Stovey hits a shallow flyout to RCF.",
+     "B.Purcell hits a laser beam into RF for a double.",
+     "J.Coleman hits an infield single to SS.",
+     "C.Reipschlager takes ball four.",
+     "J.Whitney grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 4,
+      "h": 7,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 2,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 5,
+    "team": "LOU",
+    "plays": [
+     "E.Andrews hits one to LCF that bounces over the wall for a ground-rule double.",
+     "J.Denny flies out to RCF. E.Andrews is safe at 3B ahead of the throw.",
+     "B.O'Brien hits a flyball 2-run homer to CF.",
+     "T.Killingsworth flies out to RCF.",
+     "F.Fennelly misplays a routine grounder and P.Hines reaches on the error.",
+     "W.Brown hits into a 6-4 fielder's choice."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 6,
+      "h": 9,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 2,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 5,
+    "team": "PAT",
+    "plays": [
+     "E.Hogan hits an infield single to 2B.",
+     "E.Hogan is caught stealing 2B.",
+     "A.Myers grounds out to SS.",
+     "D.Lyons lines out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 6,
+      "h": 9,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 3,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 6,
+    "team": "LOU",
+    "plays": [
+     "J.Healy strikes out on a ball out of the zone.",
+     "J.Glasscock hits a shallow flyout to LCF.",
+     "F.Fennelly boots a routine grounder and L.Ogilby reaches on the error.",
+     "L.Ogilby steals second base.",
+     "E.Andrews pops out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 6,
+      "h": 9,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 3,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 6,
+    "team": "PAT",
+    "plays": [
+     "F.Fennelly pops out to 2B.",
+     "H.Stovey grounds out to 3B.",
+     "B.Purcell lines out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 6,
+      "h": 9,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 3,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 7,
+    "team": "LOU",
+    "plays": [
+     "J.Denny hits a shallow flyout down the LF line.",
+     "B.O'Brien hits a triple.",
+     "E.Hogan can't handle a flyball and T.Killingsworth reaches on the error. B.O'Brien scores.",
+     "P.Hines grounds into a 3-6-3 double play."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 7,
+      "h": 10,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 0,
+      "h": 3,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 7,
+    "team": "PAT",
+    "plays": [
+     "F.Pfeffer enters the game at CF to rest the starter.",
+     "D.Strawhecker enters the game at C to rest the starter.",
+     "M.Sherman enters the game at SS to rest the starter.",
+     "S.Zeppelin enters the game at 2B to rest the starter.",
+     "J.Werrick enters the game at 3B to rest the starter.",
+     "M.Allen enters the game at LF to rest the starter.",
+     "A.Hellyer enters the game at 1B to rest the starter.",
+     "J.Coleman grounds out to 1B.",
+     "C.Reipschlager hits a groundball single to RCF.",
+     "J.Whitney hits a line drive single to CF.",
+     "E.Hogan hits a shallow flyout to RF.",
+     "A.Myers crushes a 3-run homer to LF.",
+     "E.Cushman enters the game to pitch.",
+     "D.Lyons bloops a single to LF.",
+     "F.Fennelly hits into a 4-6 fielder's choice."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 7,
+      "h": 10,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 3,
+      "h": 7,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 8,
+    "team": "LOU",
+    "plays": [
+     "B.Hart enters the game to pitch.",
+     "D.Strawhecker grounds out to 3B.",
+     "E.Cushman grounds out to SS.",
+     "M.Sherman smokes a line drive single to LF.",
+     "B.Serad enters the game to pitch.",
+     "S.Zeppelin grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 7,
+      "h": 11,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 3,
+      "h": 7,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 8,
+    "team": "PAT",
+    "plays": [
+     "P.Dealy enters the game at C as a defensive replacement.",
+     "H.Stovey hits a shallow flyout to LF.",
+     "B.Purcell pops out to SS.",
+     "J.Coleman grounds out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 7,
+      "h": 11,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 3,
+      "h": 7,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 9,
+    "team": "LOU",
+    "plays": [
+     "E.Andrews grounds out to SS.",
+     "J.Werrick flies out to CF.",
+     "A.Hellyer is frozen on strike 3."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 7,
+      "h": 11,
+      "e": 2
+     },
+     "home": {
+      "team": "PAT",
+      "r": 3,
+      "h": 7,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 9,
+    "team": "PAT",
+    "plays": [
+     "L.Sylvester enters the game as a pinch-hitter for C.Reipschlager.",
+     "L.Sylvester hits an infield single to 3B.",
+     "J.O'Brien enters the game as a pinch-hitter for B.Serad.",
+     "J.O'Brien grounds out to SS.",
+     "J.Werrick fields the groundball but makes a bad throw to 1B. E.Hogan reaches on the throwing error.",
+     "R.Clem enters the game to pitch.",
+     "A.Myers pops out to 2B.",
+     "D.Lyons pops out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "LOU",
+      "r": 7,
+      "h": 11,
+      "e": 3
+     },
+     "home": {
+      "team": "PAT",
+      "r": 3,
+      "h": 8,
+      "e": 4
+     }
+    }
+   }
+  ]
+ },
+ {
+  "season": 1887,
+  "game_num": 59,
+  "gid": 48707309,
+  "date": "1887-06-03",
+  "home": "PHI",
+  "away": "BSN",
+  "location": "Philadelphia Base Ball Grounds",
+  "subtitle": "Regular Season \u2014 June 3, 1887",
+  "player_of_game": {
+   "player": "Billy Nash",
+   "team": "BSN",
+   "note": "drives in 5 runs"
+  },
+  "linescore": {
+   "innings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    {
+     "team": "BSN",
+     "label": "Boston Beaneaters",
+     "by_inning": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2,
+      4
+     ],
+     "R": 9,
+     "H": 8,
+     "E": 2
+    },
+    {
+     "team": "PHI",
+     "label": "Philadelphia Quakers",
+     "by_inning": [
+      3,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "R": 6,
+     "H": 12,
+     "E": 6
+    }
+   ]
+  },
+  "batting": {
+   "BSN": {
+    "rows": [
+     {
+      "player": "Tom Poorman",
+      "pos": "CF",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Bobby Wheelock",
+      "pos": "2B",
+      "ab": 5,
+      "r": 1,
+      "h": 2,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Chief Roseman",
+      "pos": "LF",
+      "ab": 4,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Dan Brouthers",
+      "pos": "1B",
+      "ab": 4,
+      "r": 3,
+      "h": 2,
+      "rbi": 2,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 1,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Billy Nash",
+      "pos": "3B",
+      "ab": 5,
+      "r": 1,
+      "h": 2,
+      "rbi": 5,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 1,
+      "sb": 1,
+      "cs": 1
+     },
+     {
+      "player": "Ed Daily",
+      "pos": "RF",
+      "ab": 4,
+      "r": 0,
+      "h": 2,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 2,
+      "cs": 0
+     },
+     {
+      "player": "Kid Baldwin",
+      "pos": "C",
+      "ab": 5,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Pop Smith",
+      "pos": "SS",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 2,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jim O'Rourke",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "John Meister",
+      "pos": "SS",
+      "ab": 0,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Billy Crowell",
+      "pos": "P",
+      "ab": 3,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ken Clem",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Bill White",
+      "pos": "PH",
+      "ab": 0,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Daren Aldrich",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 37,
+     "r": 9,
+     "h": 8,
+     "rbi": 9,
+     "bb": 6,
+     "so": 4,
+     "2b": 0,
+     "3b": 0,
+     "hr": 2,
+     "sb": 4,
+     "cs": 1
+    },
+    "footnotes": {
+     "HR": "D.Brouthers (6), B.Nash (3)",
+     "RBI": "B.Wheelock (12), D.Brouthers 2 (40), B.Nash 5 (46), E.Daily (4)",
+     "2-Out RBI": "D.Brouthers, B.Nash 4, E.Daily",
+     "SB": "D.Brouthers (16), B.Nash (26), E.Daily 2 (4)",
+     "CS": "B.Nash (15)",
+     "E": "B.Nash (11), E.Daily (2)"
+    }
+   },
+   "PHI": {
+    "rows": [
+     {
+      "player": "Joe Mulvey",
+      "pos": "3B",
+      "ab": 5,
+      "r": 1,
+      "h": 2,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Candy Nelson",
+      "pos": "RF",
+      "ab": 4,
+      "r": 1,
+      "h": 2,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Sid Farrar",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Sam Thompson",
+      "pos": "LF",
+      "ab": 5,
+      "r": 1,
+      "h": 1,
+      "rbi": 2,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 1,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "John Morrill",
+      "pos": "1B",
+      "ab": 4,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 1,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Fred Dunlap",
+      "pos": "2B",
+      "ab": 3,
+      "r": 0,
+      "h": 1,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Jocko Fields",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Arthur Irwin",
+      "pos": "SS",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Chris Fulmer",
+      "pos": "C",
+      "ab": 4,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ed Greer",
+      "pos": "CF",
+      "ab": 3,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Lave Cross",
+      "pos": "PH-CF",
+      "ab": 1,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Hank O'Day",
+      "pos": "P",
+      "ab": 3,
+      "r": 1,
+      "h": 2,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Seth Rosenthal",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 1,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Al Atkinson",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 39,
+     "r": 6,
+     "h": 12,
+     "rbi": 5,
+     "bb": 2,
+     "so": 1,
+     "2b": 1,
+     "3b": 1,
+     "hr": 0,
+     "sb": 3,
+     "cs": 1
+    },
+    "footnotes": {
+     "2B": "J.Morrill (15)",
+     "3B": "S.Thompson (8)",
+     "RBI": "C.Nelson (10), S.Thompson 2 (50), F.Dunlap (17), S.Rosenthal (1)",
+     "2-Out RBI": "S.Rosenthal",
+     "SB": "J.Mulvey (25), C.Nelson (12), F.Dunlap (9)",
+     "CS": "E.Greer (13)",
+     "E": "J.Mulvey 2 (27), S.Thompson (14), J.Morrill (2), A.Irwin (39), C.Fulmer (6)"
+    }
+   }
+  },
+  "pitching": {
+   "BSN": {
+    "rows": [
+     {
+      "player": "Billy Crowell",
+      "decision": "",
+      "ip": "7.2",
+      "h": 12,
+      "r": 6,
+      "er": 5,
+      "bb": 2,
+      "so": 0,
+      "hr": 0,
+      "era": "10.38"
+     },
+     {
+      "player": "Ken Clem",
+      "decision": "W (1-0)",
+      "ip": "0.1",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "8.68"
+     },
+     {
+      "player": "Daren Aldrich",
+      "decision": "SV (2)",
+      "ip": "1.0",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 1,
+      "hr": 0,
+      "era": "1.80"
+     }
+    ],
+    "totals": {
+     "h": 12,
+     "r": 6,
+     "er": 5,
+     "bb": 2,
+     "so": 1,
+     "hr": 0,
+     "ip": "9.0"
+    }
+   },
+   "PHI": {
+    "rows": [
+     {
+      "player": "Hank O'Day",
+      "decision": "",
+      "ip": "7.2",
+      "h": 6,
+      "r": 5,
+      "er": 3,
+      "bb": 2,
+      "so": 4,
+      "hr": 2,
+      "era": "5.45"
+     },
+     {
+      "player": "Seth Rosenthal",
+      "decision": "L (1-3)",
+      "ip": "1.0",
+      "h": 0,
+      "r": 3,
+      "er": 3,
+      "bb": 3,
+      "so": 0,
+      "hr": 0,
+      "era": "7.13"
+     },
+     {
+      "player": "Al Atkinson",
+      "decision": "BSV (2)",
+      "ip": "0.1",
+      "h": 2,
+      "r": 1,
+      "er": 1,
+      "bb": 1,
+      "so": 0,
+      "hr": 0,
+      "era": "4.15"
+     }
+    ],
+    "totals": {
+     "h": 8,
+     "r": 9,
+     "er": 7,
+     "bb": 6,
+     "so": 4,
+     "hr": 2,
+     "ip": "9.0"
+    }
+   }
+  },
+  "playbyplay": [
+   {
+    "half": "Top",
+    "inning": 1,
+    "team": "BSN",
+    "plays": [
+     "H.O'Day enters the game to pitch.",
+     "T.Poorman flies out to deep RF.",
+     "B.Wheelock grounds out to 2B.",
+     "C.Roseman grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 1,
+    "team": "PHI",
+    "plays": [
+     "B.Crowell enters the game to pitch.",
+     "J.Mulvey hits an infield single to 3B.",
+     "J.Mulvey swipes 2B.",
+     "C.Nelson hits a groundball single to RCF. J.Mulvey scores.",
+     "C.Nelson steals second base.",
+     "S.Thompson hits a triple. C.Nelson scores.",
+     "J.Morrill walks.",
+     "F.Dunlap takes ball four.",
+     "A.Irwin grounds into a 6-4-3 double play. S.Thompson scores.",
+     "C.Fulmer grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 3,
+      "h": 3,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 2,
+    "team": "BSN",
+    "plays": [
+     "A.Irwin misplays a routine grounder and D.Brouthers reaches on the error.",
+     "D.Brouthers steals 2B and C.Fulmer's throw sails into CF. All runners take an extra base.",
+     "B.Nash grounds out to 2B. D.Brouthers scores.",
+     "E.Daily flies out to CF.",
+     "K.Baldwin grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 1,
+      "h": 0,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 3,
+      "h": 3,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 2,
+    "team": "PHI",
+    "plays": [
+     "E.Greer grounds out to 3B.",
+     "H.O'Day grounds a single to LCF.",
+     "J.Mulvey grounds out to 1B.",
+     "C.Nelson flies out to RCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 1,
+      "h": 0,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 3,
+      "h": 4,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 3,
+    "team": "BSN",
+    "plays": [
+     "P.Smith strikes out on a ball out of the zone.",
+     "S.Thompson misplays a lazy flyball and B.Crowell reaches on the error.",
+     "T.Poorman draws the walk.",
+     "B.Wheelock hits a line drive single to RCF. B.Crowell scores.",
+     "C.Roseman grounds into a 4-6-3 double play."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 2,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 3,
+      "h": 4,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 3,
+    "team": "PHI",
+    "plays": [
+     "S.Thompson grounds out to SS.",
+     "J.Morrill rips a liner to RF for a double.",
+     "F.Dunlap hits a groundball single to CF. J.Morrill scores.",
+     "F.Dunlap swipes 2B.",
+     "A.Irwin grounds out to 1B.",
+     "C.Fulmer grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 2,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 4,
+      "h": 6,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 4,
+    "team": "BSN",
+    "plays": [
+     "D.Brouthers grounds it thru the hole to LF for a single.",
+     "B.Nash grounds one back to the pitcher who throws to second for the force.",
+     "B.Nash swipes 2B.",
+     "B.Nash is nailed stealing 3B.",
+     "E.Daily takes ball four.",
+     "E.Daily swipes 2B.",
+     "J.Mulvey can't handle a groundball and K.Baldwin reaches on the error.",
+     "P.Smith swings and misses for strike 3."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 2,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 4,
+      "h": 6,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 4,
+    "team": "PHI",
+    "plays": [
+     "E.Greer hits an infield single to SS.",
+     "E.Greer is caught stealing 2B.",
+     "H.O'Day grounds a single to LCF.",
+     "J.Mulvey hits a groundball single to LF.",
+     "C.Nelson hits a line drive single to RCF.",
+     "S.Thompson hits into a 6-4 fielder's choice. H.O'Day scores.",
+     "J.Morrill grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 2,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 4
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 5,
+    "team": "BSN",
+    "plays": [
+     "J.Mulvey can't handle a groundball and B.Crowell reaches on the error.",
+     "T.Poorman lines out to 2B.",
+     "B.Wheelock hits into a 6-4 fielder's choice.",
+     "C.Roseman pops out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 2,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 5
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 5,
+    "team": "PHI",
+    "plays": [
+     "F.Dunlap flies out to deep RF.",
+     "A.Irwin flies out to LCF.",
+     "C.Fulmer grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 2,
+      "h": 2,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 5
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 6,
+    "team": "BSN",
+    "plays": [
+     "D.Brouthers smacks a solo homer to RCF that barely clears the wall.",
+     "B.Nash strikes out looking.",
+     "E.Daily lines out to 3B.",
+     "K.Baldwin pops out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 3,
+      "h": 3,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 5
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 6,
+    "team": "PHI",
+    "plays": [
+     "E.Greer lines out to 3B.",
+     "H.O'Day flies out to deep LCF.",
+     "J.Mulvey lines out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 3,
+      "h": 3,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 5
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 7,
+    "team": "BSN",
+    "plays": [
+     "J.O'Rourke enters the game as a pinch-hitter for P.Smith.",
+     "J.Morrill drops a foulball and J.O'Rourke returns to the plate.",
+     "J.O'Rourke pops out to 1B.",
+     "B.Crowell grounds out to SS.",
+     "T.Poorman grounds out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 3,
+      "h": 3,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 6
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 7,
+    "team": "PHI",
+    "plays": [
+     "J.Meister enters the game at SS.",
+     "C.Nelson grounds out to 1B.",
+     "S.Thompson lines out to 1B.",
+     "J.Morrill grounds out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 3,
+      "h": 3,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 6
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 8,
+    "team": "BSN",
+    "plays": [
+     "B.Wheelock hits an infield single to SS.",
+     "C.Roseman strikes out on a ball out of the zone.",
+     "D.Brouthers hits a shallow flyout to RF.",
+     "B.Nash hits a flyball 2-run homer to LF.",
+     "E.Daily hits an infield single to 2B.",
+     "E.Daily steals second base.",
+     "S.Rosenthal enters the game to pitch.",
+     "K.Baldwin grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 5,
+      "h": 6,
+      "e": 0
+     },
+     "home": {
+      "team": "PHI",
+      "r": 5,
+      "h": 10,
+      "e": 6
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 8,
+    "team": "PHI",
+    "plays": [
+     "F.Dunlap flies out to LF.",
+     "A.Irwin lines out to 1B.",
+     "E.Daily misplays a drive and C.Fulmer reaches via the 2-base error.",
+     "L.Cross enters the game as a pinch-hitter for E.Greer.",
+     "L.Cross hits an infield single to SS.",
+     "S.Rosenthal grounds it thru the hole to RF for a single. C.Fulmer scores.",
+     "K.Clem enters the game to pitch.",
+     "J.Mulvey lines out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 5,
+      "h": 6,
+      "e": 1
+     },
+     "home": {
+      "team": "PHI",
+      "r": 6,
+      "h": 12,
+      "e": 6
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 9,
+    "team": "BSN",
+    "plays": [
+     "L.Cross remains in the game at CF.",
+     "J.Meister draws the walk.",
+     "B.White enters the game as a pinch-hitter for K.Clem.",
+     "B.White walks.",
+     "T.Poorman pops out to 1B.",
+     "B.Wheelock flies out to deep RF.",
+     "C.Roseman takes ball four.",
+     "A.Atkinson enters the game to pitch.",
+     "D.Brouthers draws the walk. J.Meister scores.",
+     "B.Nash grounds it thru the hole to LF for a single. B.White scores. C.Roseman scores.",
+     "E.Daily smokes a line drive single to CF. D.Brouthers scores.",
+     "K.Baldwin hits a shallow flyout to LF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 9,
+      "h": 8,
+      "e": 1
+     },
+     "home": {
+      "team": "PHI",
+      "r": 6,
+      "h": 12,
+      "e": 6
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 9,
+    "team": "PHI",
+    "plays": [
+     "D.Aldrich enters the game to pitch.",
+     "S.Farrar enters the game as a pinch-hitter for C.Nelson.",
+     "B.Nash fields the groundball but makes a bad throw to 1B. S.Farrar reaches on the throwing error.",
+     "S.Thompson pops out to 2B.",
+     "J.Morrill strikes out swinging.",
+     "J.Fields enters the game as a pinch-hitter for F.Dunlap.",
+     "J.Fields grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BSN",
+      "r": 9,
+      "h": 8,
+      "e": 2
+     },
+     "home": {
+      "team": "PHI",
+      "r": 6,
+      "h": 12,
+      "e": 6
+     }
+    }
+   }
+  ]
+ },
+ {
+  "season": 1887,
+  "game_num": 59,
+  "gid": 48707308,
+  "date": "1887-06-03",
+  "home": "STL",
+  "away": "BRO",
+  "location": "Sportsman's Park (II)",
+  "subtitle": "Regular Season \u2014 June 3, 1887",
+  "player_of_game": {
+   "player": "Bob Caruthers",
+   "team": "STL",
+   "note": "drives in 3 runs"
+  },
+  "linescore": {
+   "innings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    {
+     "team": "BRO",
+     "label": "Brooklyn Grays",
+     "by_inning": [
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "R": 3,
+     "H": 5,
+     "E": 3
+    },
+    {
+     "team": "STL",
+     "label": "St. Louis Browns",
+     "by_inning": [
+      3,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      null
+     ],
+     "R": 7,
+     "H": 9,
+     "E": 4
+    }
+   ]
+  },
+  "batting": {
+   "BRO": {
+    "rows": [
+     {
+      "player": "Hub Collins",
+      "pos": "RF",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 1,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jim McTamany",
+      "pos": "CF",
+      "ab": 3,
+      "r": 1,
+      "h": 1,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 1
+     },
+     {
+      "player": "Darby O'Brien",
+      "pos": "LF",
+      "ab": 4,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 1,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "Tommy Tucker",
+      "pos": "1B",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Paul Radford",
+      "pos": "SS",
+      "ab": 2,
+      "r": 1,
+      "h": 1,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 1
+     },
+     {
+      "player": "Jimmy Say",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Tom Daly",
+      "pos": "C",
+      "ab": 2,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Bill Gleason",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "George Pinkney",
+      "pos": "3B",
+      "ab": 2,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 2,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Charley Bassett",
+      "pos": "2B",
+      "ab": 3,
+      "r": 0,
+      "h": 1,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "George Shoch",
+      "pos": "PH",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jonathan Stoltenberg",
+      "pos": "PH",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Gus Weyhing",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Al Maul",
+      "pos": "P",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 29,
+     "r": 3,
+     "h": 5,
+     "rbi": 1,
+     "bb": 4,
+     "so": 1,
+     "2b": 1,
+     "3b": 1,
+     "hr": 0,
+     "sb": 3,
+     "cs": 3
+    },
+    "footnotes": {
+     "2B": "J.Say (4)",
+     "3B": "D.O'Brien (2)",
+     "RBI": "P.Radford (29)",
+     "2-Out RBI": "P.Radford",
+     "SH": "T.Daly, G.Weyhing 2",
+     "SB": "J.McTamany (24), P.Radford (19), G.Pinkney (24)",
+     "CS": "J.McTamany (13), D.O'Brien (20), P.Radford (9)",
+     "E": "P.Radford (34), G.Pinkney (16), C.Bassett (15)"
+    }
+   },
+   "STL": {
+    "rows": [
+     {
+      "player": "Pete Hotaling",
+      "pos": "RF",
+      "ab": 4,
+      "r": 1,
+      "h": 2,
+      "rbi": 1,
+      "bb": 0,
+      "so": 0,
+      "2b": 1,
+      "3b": 1,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Chicken Wolf",
+      "pos": "RF",
+      "ab": 1,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Yank Robinson",
+      "pos": "SS",
+      "ab": 3,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Bob Caruthers",
+      "pos": "CF",
+      "ab": 4,
+      "r": 1,
+      "h": 2,
+      "rbi": 3,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 1,
+      "cs": 0
+     },
+     {
+      "player": "Law Daniels",
+      "pos": "CF",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Roger Connor",
+      "pos": "1B",
+      "ab": 3,
+      "r": 2,
+      "h": 2,
+      "rbi": 2,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 1,
+      "hr": 1,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Deacon White",
+      "pos": "3B",
+      "ab": 3,
+      "r": 0,
+      "h": 3,
+      "rbi": 1,
+      "bb": 1,
+      "so": 0,
+      "2b": 1,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 1
+     },
+     {
+      "player": "George Gore",
+      "pos": "LF",
+      "ab": 3,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 1,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Ezra Sutton",
+      "pos": "2B",
+      "ab": 4,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Jimmy Peoples",
+      "pos": "C",
+      "ab": 4,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Toad Ramsey",
+      "pos": "P",
+      "ab": 3,
+      "r": 1,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     },
+     {
+      "player": "Charlie Ferguson",
+      "pos": "P",
+      "ab": 0,
+      "r": 0,
+      "h": 0,
+      "rbi": 0,
+      "bb": 0,
+      "so": 0,
+      "2b": 0,
+      "3b": 0,
+      "hr": 0,
+      "sb": 0,
+      "cs": 0
+     }
+    ],
+    "totals": {
+     "ab": 32,
+     "r": 7,
+     "h": 9,
+     "rbi": 7,
+     "bb": 3,
+     "so": 0,
+     "2b": 2,
+     "3b": 2,
+     "hr": 1,
+     "sb": 2,
+     "cs": 1
+    },
+    "footnotes": {
+     "2B": "P.Hotaling (4), D.White (10)",
+     "3B": "P.Hotaling (5), R.Connor (12)",
+     "HR": "R.Connor (12)",
+     "RBI": "P.Hotaling (31), B.Caruthers 3 (45), R.Connor 2 (64), D.White (55)",
+     "2-Out RBI": "P.Hotaling, B.Caruthers 2",
+     "HBP": "Y.Robinson",
+     "SH": "T.Ramsey",
+     "SB": "Y.Robinson (25), B.Caruthers (25)",
+     "CS": "D.White (5)",
+     "E": "Y.Robinson (30), D.White (18), J.Peoples (13), T.Ramsey (8)",
+     "PB": "J.Peoples"
+    }
+   }
+  },
+  "pitching": {
+   "BRO": {
+    "rows": [
+     {
+      "player": "Gus Weyhing",
+      "decision": "L (9-9)",
+      "ip": "7.0",
+      "h": 9,
+      "r": 7,
+      "er": 4,
+      "bb": 3,
+      "so": 0,
+      "hr": 1,
+      "era": "3.87"
+     },
+     {
+      "player": "Al Maul",
+      "decision": "",
+      "ip": "1.0",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "4.73"
+     }
+    ],
+    "totals": {
+     "h": 9,
+     "r": 7,
+     "er": 4,
+     "bb": 3,
+     "so": 0,
+     "hr": 1,
+     "ip": "8.0"
+    }
+   },
+   "STL": {
+    "rows": [
+     {
+      "player": "Toad Ramsey",
+      "decision": "W (14-9)",
+      "ip": "8.1",
+      "h": 5,
+      "r": 3,
+      "er": 1,
+      "bb": 4,
+      "so": 1,
+      "hr": 0,
+      "era": "2.75"
+     },
+     {
+      "player": "Charlie Ferguson",
+      "decision": "SV (6)",
+      "ip": "0.2",
+      "h": 0,
+      "r": 0,
+      "er": 0,
+      "bb": 0,
+      "so": 0,
+      "hr": 0,
+      "era": "3.09"
+     }
+    ],
+    "totals": {
+     "h": 5,
+     "r": 3,
+     "er": 1,
+     "bb": 4,
+     "so": 1,
+     "hr": 0,
+     "ip": "9.0"
+    }
+   }
+  },
+  "playbyplay": [
+   {
+    "half": "Top",
+    "inning": 1,
+    "team": "BRO",
+    "plays": [
+     "T.Ramsey enters the game to pitch.",
+     "H.Collins fouls out to shallow right.",
+     "J.McTamany hits a shallow flyout to LCF.",
+     "D.O'Brien hits a triple.",
+     "T.Tucker lines out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "STL",
+      "r": 0,
+      "h": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 1,
+    "team": "STL",
+    "plays": [
+     "G.Weyhing enters the game to pitch.",
+     "P.Hotaling flies out to RF.",
+     "Y.Robinson is hit in the knee by a pitch.",
+     "Y.Robinson steals second base.",
+     "B.Caruthers hits a groundball single to RCF. Y.Robinson scores.",
+     "R.Connor lines a 2-run homer off the leftfield foul pole.",
+     "D.White rips a liner to CF for a double.",
+     "D.White is nailed stealing 3B.",
+     "G.Gore grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 0,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "STL",
+      "r": 3,
+      "h": 3,
+      "e": 0
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 2,
+    "team": "BRO",
+    "plays": [
+     "P.Radford takes ball four.",
+     "P.Radford steals second base.",
+     "T.Daly lays down a sacrifice bunt to 3B. All runners advance.",
+     "G.Pinkney walks.",
+     "D.White boots a routine grounder and C.Bassett reaches on the error. P.Radford scores.",
+     "G.Weyhing lays down a sacrifice bunt to 3B. All runners advance.",
+     "J.Peoples can't handle the pitch and is charged with a passed ball. All runners advance. G.Pinkney scores.",
+     "H.Collins hits a shallow flyout to LF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 2,
+      "h": 1,
+      "e": 0
+     },
+     "home": {
+      "team": "STL",
+      "r": 3,
+      "h": 3,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 2,
+    "team": "STL",
+    "plays": [
+     "G.Pinkney boots a routine grounder and E.Sutton reaches on the error.",
+     "J.Peoples grounds out to SS.",
+     "T.Ramsey lays down a sacrifice bunt to 3B. All runners advance.",
+     "P.Hotaling hits a triple. E.Sutton scores.",
+     "Y.Robinson hits a shallow flyout to RCF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 2,
+      "h": 1,
+      "e": 1
+     },
+     "home": {
+      "team": "STL",
+      "r": 4,
+      "h": 4,
+      "e": 1
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 3,
+    "team": "BRO",
+    "plays": [
+     "J.McTamany takes ball four.",
+     "J.McTamany steals 2B and J.Peoples's throw sails into CF. All runners take an extra base.",
+     "D.O'Brien grounds out to 3B.",
+     "T.Tucker hits a shallow flyout to CF.",
+     "P.Radford grounds a single to RF. J.McTamany scores.",
+     "P.Radford is caught stealing 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 2,
+      "e": 1
+     },
+     "home": {
+      "team": "STL",
+      "r": 4,
+      "h": 4,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 3,
+    "team": "STL",
+    "plays": [
+     "B.Caruthers pops out to 2B.",
+     "C.Bassett can't handle a groundball and R.Connor reaches on the error.",
+     "D.White hits a line drive single to CF.",
+     "G.Gore takes ball four.",
+     "E.Sutton grounds into a 3-2-3 double play."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 2,
+      "e": 2
+     },
+     "home": {
+      "team": "STL",
+      "r": 4,
+      "h": 5,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 4,
+    "team": "BRO",
+    "plays": [
+     "T.Daly pops out to SS.",
+     "G.Pinkney takes ball four.",
+     "G.Pinkney swipes 2B.",
+     "C.Bassett grounds out to SS.",
+     "G.Weyhing hits a shallow flyout to LF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 2,
+      "e": 2
+     },
+     "home": {
+      "team": "STL",
+      "r": 4,
+      "h": 5,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 4,
+    "team": "STL",
+    "plays": [
+     "J.Peoples lines out to 3B.",
+     "P.Radford boots a routine grounder and T.Ramsey reaches on the error.",
+     "P.Hotaling skies one to RF that falls in for a double.",
+     "Y.Robinson grounds out to SS.",
+     "B.Caruthers grounds a single to LF. T.Ramsey scores. P.Hotaling scores.",
+     "B.Caruthers swipes 2B.",
+     "R.Connor draws the walk.",
+     "D.White walks.",
+     "G.Gore hits a shallow flyout to RF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 2,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 6,
+      "h": 7,
+      "e": 2
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 5,
+    "team": "BRO",
+    "plays": [
+     "H.Collins grounds out to 3B.",
+     "J.McTamany grounds a single to LF.",
+     "J.McTamany is caught trying to steal 2B.",
+     "Y.Robinson boots a routine grounder and D.O'Brien reaches on the error.",
+     "D.O'Brien is nailed stealing 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 3,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 6,
+      "h": 7,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 5,
+    "team": "STL",
+    "plays": [
+     "E.Sutton grounds out to SS.",
+     "J.Peoples pops out to 3B.",
+     "T.Ramsey fouls out to shallow left."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 3,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 6,
+      "h": 7,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 6,
+    "team": "BRO",
+    "plays": [
+     "T.Tucker grounds out to SS.",
+     "P.Radford flies out to deep LCF.",
+     "T.Daly pops out to 2B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 3,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 6,
+      "h": 7,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 6,
+    "team": "STL",
+    "plays": [
+     "P.Hotaling grounds out to 3B.",
+     "Y.Robinson flies out to LF.",
+     "B.Caruthers pops out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 3,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 6,
+      "h": 7,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 7,
+    "team": "BRO",
+    "plays": [
+     "G.Pinkney grounds out to 3B.",
+     "C.Bassett hits an infield single to SS.",
+     "G.Weyhing lays down a sacrifice bunt to 1B. All runners advance.",
+     "H.Collins swings and misses for strike 3."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 4,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 6,
+      "h": 7,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 7,
+    "team": "STL",
+    "plays": [
+     "R.Connor hits a triple.",
+     "D.White smokes a line drive single to RF. R.Connor scores.",
+     "G.Gore grounds into a 4-6-3 double play.",
+     "E.Sutton flies out to CF."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 4,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 7,
+      "h": 9,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 8,
+    "team": "BRO",
+    "plays": [
+     "L.Daniels enters the game at CF as a defensive replacement.",
+     "C.Wolf enters the game at RF as a defensive replacement.",
+     "J.McTamany grounds out to 2B.",
+     "D.O'Brien lines out to 2B.",
+     "T.Tucker grounds out to 3B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 4,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 7,
+      "h": 9,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Bottom",
+    "inning": 8,
+    "team": "STL",
+    "plays": [
+     "A.Maul enters the game to pitch.",
+     "J.Peoples pops out to SS.",
+     "T.Ramsey grounds out to 1B.",
+     "C.Wolf grounds out to SS."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 4,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 7,
+      "h": 9,
+      "e": 3
+     }
+    }
+   },
+   {
+    "half": "Top",
+    "inning": 9,
+    "team": "BRO",
+    "plays": [
+     "J.Say enters the game as a pinch-hitter for P.Radford.",
+     "J.Say hits a line drive double to LCF.",
+     "B.Gleason enters the game as a pinch-hitter for T.Daly.",
+     "B.Gleason hits a shallow flyout to LCF.",
+     "T.Ramsey misplays a routine grounder and G.Pinkney reaches on the error.",
+     "G.Shoch enters the game as a pinch-hitter for C.Bassett.",
+     "C.Ferguson enters the game to pitch.",
+     "J.Stoltenberg enters the game as a pinch-hitter for G.Shoch.",
+     "J.Stoltenberg lines out to SS.",
+     "A.Maul grounds out to 1B."
+    ],
+    "score_after": {
+     "away": {
+      "team": "BRO",
+      "r": 3,
+      "h": 5,
+      "e": 3
+     },
+     "home": {
+      "team": "STL",
+      "r": 7,
+      "h": 9,
+      "e": 4
+     }
+    }
+   }
+  ]
  }
 ]
