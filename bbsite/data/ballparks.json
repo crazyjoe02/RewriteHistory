@@ -1,0 +1,24 @@
+{
+ "_note": "WhatIfSports park effects (1B, 2B, 3B, HR LF, HR RF) on the -3..+3 scale; positive = event more likely. Each team-season's park is read from its home box scores. Teams WIS assigns to the generic WhatIfSports Park are shown under their real park name from Baseball-Reference (park_names), with all effects 0.",
+ "effects": {
+  "Bennett Park": [1, 0, -2, 3, 3],
+  "Ebbets Field": [-1, 1, 0, 1, 1],
+  "Exposition Park (III)": [0, 0, 0, -2, -2],
+  "Jefferson Street Ground": [2, 2, 1, -2, -2],
+  "League Park (II)": [1, 0, 0, 0, 0],
+  "National League Park II": [0, 3, 0, -1, -1],
+  "Oriole Park (IV)": [3, 1, 0, 0, 0],
+  "Philadelphia Base Ball Grounds": [0, 0, 0, 0, 0],
+  "Polo Grounds (IV)": [-1, 1, 0, -1, -1],
+  "South End Grounds III": [2, 0, 1, -1, -1],
+  "Sportsman's Park (II)": [-2, 0, 1, 0, 0],
+  "Washington Park III": [-1, 0, 0, -1, 1],
+  "West Side Grounds": [0, 0, 0, -1, 0],
+  "WhatIfSports Park": [0, 0, 0, 0, 0]
+ },
+ "park_names": {
+  "1885": {"CHC": "West Side Park I", "LOU": "Eclipse Park I"},
+  "1886": {"LOU": "Eclipse Park I"},
+  "1887": {"LOU": "Eclipse Park I"}
+ }
+}

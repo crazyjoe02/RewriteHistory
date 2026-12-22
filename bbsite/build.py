@@ -19,7 +19,7 @@ import os
 import re
 import shutil
 import glob
-from collections import defaultdict
+from collections import defaultdict, Counter
 from jinja2 import Environment, FileSystemLoader
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -588,6 +588,29 @@ def main():
     env.globals["stat_mark"] = stat_mark
 
 
+    # --- Ballparks: each team-season's home park (read from its home box scores) + WIS park effects ---
+    _bp_path = os.path.join(DATA_DIR, "ballparks.json")
+    _bp = json.load(open(_bp_path, encoding="utf-8")) if os.path.exists(_bp_path) else {"effects": {}, "park_names": {}}
+    _home_parks = defaultdict(Counter)
+    for _s in seasons:
+        _gp = os.path.join(DATA_DIR, str(_s), "games.json")
+        if os.path.exists(_gp):
+            for _g in json.load(open(_gp, encoding="utf-8")):
+                if _g.get("location"):
+                    _home_parks[(_s, _g["home"])][_g["location"]] += 1
+
+    def ballpark_for(season, abbr):
+        c = _home_parks.get((season, abbr))
+        if not c:
+            return None
+        wis = c.most_common(1)[0][0]
+        eff = _bp["effects"].get(wis)
+        name = _bp.get("park_names", {}).get(str(season), {}).get(abbr) or wis
+        if eff is None:
+            return {"name": name}
+        f = lambda v: f"{int(v)}" if v <= 0 else f"{int(v)}"
+        return {"name": name, "effects": f"HR LF/RF:{f(eff[3])}/{f(eff[4])} 1B:{f(eff[0])} 2B:{f(eff[1])} 3B:{f(eff[2])}"}
+
     # First pass: figure out which (season, abbr) pages will actually be built for each
     # franchise, so we can link "Prev Season" / "Next Season" across relocations too.
     franchise_season_pages = defaultdict(list)
@@ -676,6 +699,7 @@ def main():
             next_season = pages[idx + 1] if idx < len(pages) - 1 else None
             write(f"teams/{abbr}/{season}.html", "team_season.html",
                   team=team, season=season, standing=standing,
+                  ballpark=ballpark_for(season, abbr),
                   live_record=live_standings_by_season_team.get((abbr, season)),
                   prev_season=prev_season, next_season=next_season,
                   batters=batters, pitchers=pitchers,
