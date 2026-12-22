@@ -15,8 +15,19 @@ BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 D = os.path.join(BASE, "data", str(SEASON))
 rng = random.Random(SEED)
 
-AWAY, HOME = "AA", "NL"             # game at the Polo Grounds (NL park) -> NL is the home side
-LABEL = {AWAY: f"{SEASON} AA", HOME: f"{SEASON} NL"}
+def _arg(flag, default):
+    return sys.argv[sys.argv.index(flag) + 1] if flag in sys.argv else default
+# The league whose park hosts the game bats last. Defaults reproduce the 1886 game (Polo Grounds, NL home).
+HOME = _arg("--home", "NL"); AWAY = "AA" if HOME == "NL" else "NL"
+PARK = _arg("--park", "Polo Grounds (IV)"); CITY = _arg("--city", "New York City")
+GDATE = _arg("--date", f"{SEASON}-07-06")
+# WIS park effects 1B,2B,3B,HR LF,HR RF on the -3..+3 scale (positive = event more likely)
+PF = [float(x) for x in _arg("--factors", "0,0,0,0,0").split(",")]
+PF_HIT, PF_HR = 0.06, 0.10   # change in likelihood per point of park effect
+def pf(i): return 1 + PF_HIT*PF[i]
+HR_MULT = 1 + PF_HR*(PF[3] + PF[4])/2
+HR_LEFT_SHARE = (1 + PF_HR*PF[3]) / ((1 + PF_HR*PF[3]) + (1 + PF_HR*PF[4]))
+LABEL = {t: f"{SEASON} {t}" for t in (AWAY, HOME)}
 POS_ORDER = ["C", "1B", "2B", "3B", "SS", "LF", "CF", "RF"]
 
 def dn(raw):
@@ -100,8 +111,8 @@ def lineup(lgk):
 
 pitch_plan = {
     # outs each pitcher is scheduled to get (in roster order: SPs then RPs)
-    HOME: [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1],   # NL pitches the top halves: 27 outs
-    AWAY: [3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1],   # AA pitches the bottom halves: 24 outs (+ 9th if needed)
+    HOME: [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1],   # home staff pitches the top halves: 27 outs
+    AWAY: [3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1],   # visitors pitch the bottom halves: 24 outs (+ 9th if needed)
 }
 staff = {t: roster[t]["SP"] + roster[t]["RP"] for t in (AWAY, HOME)}
 
@@ -216,7 +227,7 @@ def half(inning, top):
             if inning >= 9 and not top and score[HOME] > score[AWAY]:
                 BS[batter]["pa"] -= 1; PS[pit]["bf"] -= 1; break
         pbb = odds(br["bb"], pr["bb"], L["bb"]); phbp = odds(br["hbp"], pr["hbp"], L["hbp"])
-        pso = odds(br["so"], pr["so"], L["so"]); phr = odds(br["hr"], pr["hr"], L["hr"])
+        pso = odds(br["so"], pr["so"], L["so"]); phr = odds(br["hr"], pr["hr"], L["hr"]) * HR_MULT
         x = rng.random()
         me = {"name": batter, "resp": pit}
         parts = []
@@ -243,7 +254,8 @@ def half(inning, top):
             BS[batter]["ab"] += 1; BS[batter]["h"] += 1; BS[batter]["hr"] += 1; PS[pit]["h"] += 1; PS[pit]["hr"] += 1
             hits[bteam] += 1
             n = 1 + sum(1 for b in bases if b)
-            where = rng.choice(["LF", "LCF", "CF", "RCF", "RF"])
+            where = (rng.choice(["LF", "LCF", "CF", "RCF", "RF"]) if PF[3] == PF[4] else
+                     rng.choice(["LF", "LCF", "CF"] if rng.random() < HR_LEFT_SHARE else ["CF", "RCF", "RF"]))
             kind = {1: "a solo homer", 2: "a 2-run homer", 3: "a 3-run homer", 4: "a grand slam"}[n]
             parts.append(f"{ab(batter)} {rng.choice(['crushes','hits','launches'])} {kind} to {where}.")
             for b in (bases[2], bases[1], bases[0]):
@@ -258,10 +270,12 @@ def half(inning, top):
             bases = [None, None, None]
         else:
             BS[batter]["ab"] += 1
-            phit = odds(br["hit_bip"], pr["hit_bip"], L["hit_bip"])
+            phit0 = odds(br["hit_bip"], pr["hit_bip"], L["hit_bip"])
+            p1, p2, p3 = phit0*(1-br["x2"]-br["x3"])*pf(0), phit0*br["x2"]*pf(1), phit0*br["x3"]*pf(2)
+            phit = min(p1 + p2 + p3, 0.95)
             if rng.random() < phit:
-                y = rng.random()
-                kind = 3 if y < br["x3"] else 2 if y < br["x3"] + br["x2"] else 1
+                y = rng.random()*(p1 + p2 + p3)
+                kind = 3 if y < p3 else 2 if y < p3 + p2 else 1
                 BS[batter]["h"] += 1; PS[pit]["h"] += 1; hits[bteam] += 1
                 if kind == 1:
                     parts.append(f"{ab(batter)} " + rng.choice(["lines a single to LF.", "grounds a single to RF.",
@@ -406,8 +420,10 @@ def mkfoot(t):
     if e: f["E"] = ", ".join(e)
     return f
 
-game = {"season": SEASON, "date": f"{SEASON}-07-06", "location": "Polo Grounds (IV)",
-        "subtitle": f"Exhibition Game — Tuesday, July 6, {SEASON} · Polo Grounds, New York City"
+import datetime as _dt
+_d = _dt.date.fromisoformat(GDATE)
+game = {"season": SEASON, "date": GDATE, "location": PARK,
+        "subtitle": f"Exhibition Game — {_d.strftime('%A, %B')} {_d.day}, {SEASON} · {PARK.split(' (')[0]}, {CITY}"
                     + (f" ({inning} innings)" if inning > 9 else ""),
         "linescore": {"innings": list(range(1, inning + 1)), "rows": [
             {"team": AWAY, "label": LABEL[AWAY], "by_inning": line[AWAY], "R": score[AWAY], "H": hits[AWAY], "E": errs[AWAY]},
@@ -448,7 +464,7 @@ for t in (AWAY, HOME):
     assert bt["r"] == ls["R"] == sum(x or 0 for x in ls["by_inning"]), (t, bt, ls)
     assert bt["h"] == ls["H"], t
     assert game["pitching"][other(t)]["totals"]["h"] == ls["H"] and game["pitching"][other(t)]["totals"]["r"] == ls["R"], t
-print(f"seed {SEED}: AA {score[AWAY]}-{hits[AWAY]}-{errs[AWAY]}  NL {score[HOME]}-{hits[HOME]}-{errs[HOME]}  inn {inning}"
+print(f"seed {SEED}: {AWAY} {score[AWAY]}-{hits[AWAY]}-{errs[AWAY]}  {HOME} {score[HOME]}-{hits[HOME]}-{errs[HOME]}  inn {inning}"
       f"  W {W}  L {Lp}  SV {SV}  PoG {best} ({note})  missing {sorted(missing)}")
 if WRITE:
     json.dump(game, open(os.path.join(D, "allstar_game.json"), "w"), indent=1)
