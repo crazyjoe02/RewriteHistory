@@ -7,7 +7,7 @@
 <h1 class="page-title">{{ season }} Season</h1>
 <div class="subtitle">
 {% if is_preseason %}Standings for the {{ season }} season &mdash; season not yet underway (teams listed alphabetically){% elif is_live %}Standings for the {{ season }} season &mdash; season in progress{% else %}Final standings for the {{ season }} season{% endif %}
-{% if has_allstar_game %} &middot; <a href="{{ root }}allstar-game/{{ season }}.html">All-Star Game Box Score</a>{% endif %}
+
 </div>
 
 <div class="league-columns">
@@ -86,6 +86,11 @@
 </div>
 {% endfor %}
 </div>
+
+{% if allstar %}
+<h2 class="section-title">All-Star Game</h2>
+<div class="subtitle">{{ allstar.result }}{% if allstar.location %} at {{ allstar.location }}{% endif %}{% if allstar.pog %} &middot; Player of the Game: {{ allstar.pog.player }} ({{ allstar.pog.team }}){% endif %} &middot; <a href="{{ root }}allstar-game/{{ season }}.html">Full results &amp; box score</a></div>
+{% endif %}
 
 <h2 class="section-title">Postseason</h2>
 {% if postseason %}

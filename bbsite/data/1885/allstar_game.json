@@ -1,11 +1,8 @@
 {
  "season": 1885,
- "subtitle": "Exhibition Game",
- "player_of_game": {
-  "player": "Pete Browning",
-  "team": "AA",
-  "note": "4 RBI"
- },
+ "date": "1885-07-07",
+ "location": "League Park (II)",
+ "subtitle": "Exhibition Game \u2014 Tuesday, July 7, 1885 \u00b7 League Park, Cincinnati, Ohio",
  "linescore": {
   "innings": [
    1,
@@ -25,35 +22,35 @@
     "by_inning": [
      0,
      0,
+     0,
+     0,
+     1,
+     1,
+     0,
      2,
-     0,
-     1,
-     0,
-     1,
-     0,
-     1
+     0
     ],
-    "R": 5,
-    "H": 8,
-    "E": 3
+    "R": 4,
+    "H": 6,
+    "E": 2
    },
    {
     "team": "AA",
     "label": "1885 AA",
     "by_inning": [
-     1,
-     6,
-     2,
      0,
-     2,
+     1,
      3,
+     0,
+     2,
      1,
      0,
+     1,
      null
     ],
-    "R": 15,
-    "H": 19,
-    "E": 4
+    "R": 8,
+    "H": 16,
+    "E": 1
    }
   ]
  },
@@ -61,61 +58,42 @@
   "NL": {
    "rows": [
     {
-     "player": "Dan Brouthers",
-     "pid": "broutda01",
-     "pos": "1B",
-     "ab": 5,
-     "r": 1,
-     "h": 0,
-     "rbi": 0,
-     "bb": 0,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    },
-    {
-     "player": "Hardy Richardson",
-     "pid": "richaha01",
-     "pos": "2B",
-     "ab": 5,
-     "r": 2,
-     "h": 1,
-     "rbi": 0,
-     "bb": 0,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    },
-    {
      "player": "Charley Jones",
-     "pid": "jonesch01",
      "pos": "CF",
-     "ab": 5,
-     "r": 0,
-     "h": 3,
-     "rbi": 3,
-     "bb": 0,
-     "so": 0,
-     "2b": 1,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 1
-    },
-    {
-     "player": "Abner Dalrymple",
-     "pid": "dalryab01",
-     "pos": "RF",
      "ab": 3,
      "r": 0,
      "h": 0,
-     "rbi": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Paul Hines",
+     "pos": "CF",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Dan Brouthers",
+     "pos": "1B",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
      "bb": 1,
      "so": 0,
      "2b": 0,
@@ -125,15 +103,14 @@
      "cs": 0
     },
     {
-     "player": "Jim O'Rourke",
-     "pid": "orourji01",
-     "pos": "C",
-     "ab": 5,
-     "r": 0,
+     "player": "Cap Anson",
+     "pos": "1B",
+     "ab": 1,
+     "r": 2,
      "h": 0,
      "rbi": 0,
-     "bb": 0,
-     "so": 1,
+     "bb": 1,
+     "so": 0,
      "2b": 0,
      "3b": 0,
      "hr": 0,
@@ -141,43 +118,40 @@
      "cs": 0
     },
     {
-     "player": "Ned Williamson",
-     "pid": "willine01",
-     "pos": "3B",
+     "player": "Abner Dalrymple",
+     "pos": "RF",
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 1
+    },
+    {
+     "player": "Ed Andrews",
+     "pos": "RF",
+     "ab": 0,
+     "r": 1,
+     "h": 0,
+     "rbi": 0,
+     "bb": 1,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Hardy Richardson",
+     "pos": "2B",
      "ab": 2,
      "r": 0,
-     "h": 0,
-     "rbi": 0,
-     "bb": 2,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 1,
-     "cs": 0
-    },
-    {
-     "player": "John Ward",
-     "pid": "wardjo01",
-     "pos": "SS",
-     "ab": 4,
-     "r": 0,
-     "h": 2,
-     "rbi": 0,
-     "bb": 0,
-     "so": 0,
-     "2b": 1,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    },
-    {
-     "player": "Pete Hotaling",
-     "pid": "hotalpe01",
-     "pos": "LF",
-     "ab": 4,
-     "r": 0,
      "h": 1,
      "rbi": 0,
      "bb": 0,
@@ -189,29 +163,12 @@
      "cs": 0
     },
     {
-     "player": "John Clarkson",
-     "pid": "clarkjo01",
-     "pos": "P",
-     "ab": 0,
+     "player": "Pop Smith",
+     "pos": "2B",
+     "ab": 2,
      "r": 0,
-     "h": 0,
-     "rbi": 0,
-     "bb": 0,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    },
-    {
-     "player": "Cap Anson",
-     "pid": "ansonca01",
-     "pos": "PH",
-     "ab": 1,
-     "r": 1,
      "h": 1,
-     "rbi": 0,
+     "rbi": 2,
      "bb": 0,
      "so": 0,
      "2b": 0,
@@ -221,26 +178,9 @@
      "cs": 0
     },
     {
-     "player": "Hank O'Day",
-     "pid": "odayha01",
-     "pos": "P",
-     "ab": 1,
-     "r": 0,
-     "h": 0,
-     "rbi": 0,
-     "bb": 0,
-     "so": 1,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    },
-    {
-     "player": "Tim Keefe",
-     "pid": "keefeti01",
-     "pos": "P",
-     "ab": 1,
+     "player": "Jim O'Rourke",
+     "pos": "C",
+     "ab": 2,
      "r": 0,
      "h": 0,
      "rbi": 0,
@@ -254,99 +194,23 @@
     },
     {
      "player": "King Kelly",
-     "pid": "kellyki01",
-     "pos": "PH",
-     "ab": 0,
-     "r": 1,
-     "h": 0,
-     "rbi": 0,
-     "bb": 1,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    }
-   ],
-   "totals": {
-    "ab": 36,
-    "r": 5,
-    "h": 8,
-    "rbi": 4,
-    "bb": 4,
-    "so": 2,
-    "2b": 2,
-    "3b": 0,
-    "hr": 0,
-    "sb": 1,
-    "cs": 1
-   },
-   "footnotes": {
-    "2B": "C.Jones (1), J.Ward (1)",
-    "RBI": "C.Jones 3, A.Dalrymple 1",
-    "2-Out RBI": "C.Jones",
-    "SF": "A.Dalrymple",
-    "SB": "N.Williamson (1)",
-    "CS": "C.Jones (1)",
-    "E": "H.Richardson (1), C.Jones 2 (2)"
-   }
-  },
-  "AA": {
-   "rows": [
-    {
-     "player": "Pete Browning",
-     "pid": "brownpe01",
-     "pos": "CF",
-     "ab": 5,
-     "r": 2,
-     "h": 3,
-     "rbi": 4,
-     "bb": 0,
-     "so": 0,
-     "2b": 2,
-     "3b": 0,
-     "hr": 0,
-     "sb": 0,
-     "cs": 0
-    },
-    {
-     "player": "Roger Connor",
-     "pid": "connoro01",
-     "pos": "1B",
-     "ab": 5,
-     "r": 2,
-     "h": 4,
-     "rbi": 1,
-     "bb": 1,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 1,
-     "cs": 0
-    },
-    {
-     "player": "Chicken Wolf",
-     "pid": "wolfch01",
-     "pos": "RF",
-     "ab": 6,
-     "r": 1,
-     "h": 3,
-     "rbi": 3,
-     "bb": 0,
-     "so": 0,
-     "2b": 0,
-     "3b": 0,
-     "hr": 0,
-     "sb": 1,
-     "cs": 1
-    },
-    {
-     "player": "Buck Ewing",
-     "pid": "ewingbu01",
      "pos": "C",
-     "ab": 5,
+     "ab": 2,
+     "r": 0,
+     "h": 1,
+     "rbi": 1,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Ned Williamson",
+     "pos": "3B",
+     "ab": 2,
      "r": 0,
      "h": 0,
      "rbi": 0,
@@ -359,12 +223,11 @@
      "cs": 0
     },
     {
-     "player": "Ned Hanlon",
-     "pid": "hanlone01",
-     "pos": "LF",
-     "ab": 5,
-     "r": 1,
-     "h": 2,
+     "player": "Ezra Sutton",
+     "pos": "3B",
+     "ab": 2,
+     "r": 0,
+     "h": 0,
      "rbi": 0,
      "bb": 0,
      "so": 0,
@@ -375,11 +238,363 @@
      "cs": 0
     },
     {
-     "player": "Sam Barkley",
-     "pid": "barklsa01",
-     "pos": "2B",
-     "ab": 5,
-     "r": 3,
+     "player": "Pete Hotaling",
+     "pos": "LF",
+     "ab": 1,
+     "r": 1,
+     "h": 0,
+     "rbi": 0,
+     "bb": 1,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Jack Rowe",
+     "pos": "LF",
+     "ab": 2,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "John Ward",
+     "pos": "SS",
+     "ab": 2,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Candy Nelson",
+     "pos": "SS",
+     "ab": 2,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "John Clarkson",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Tim Keefe",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Guy Hecker",
+     "pos": "P",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Charlie Ferguson",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Dave Foutz",
+     "pos": "P",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 1,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Lady Baldwin",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Ed Daily",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Dupee Shaw",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Billy Taylor",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Hank O'Day",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 1,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "John Kirby",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Bill Vinton",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Daisy Davis",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Dan Casey",
+     "pos": "P",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 1,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    }
+   ],
+   "totals": {
+    "ab": 31,
+    "r": 4,
+    "h": 6,
+    "rbi": 4,
+    "bb": 5,
+    "so": 2,
+    "2b": 0,
+    "3b": 0,
+    "hr": 0,
+    "sb": 0,
+    "cs": 1
+   },
+   "footnotes": {
+    "RBI": "P.Smith 2, K.Kelly, D.Foutz",
+    "2-Out RBI": "P.Smith, K.Kelly",
+    "CS": "A.Dalrymple (1)",
+    "E": "P.Hines (1), N.Williamson (1)"
+   }
+  },
+  "AA": {
+   "rows": [
+    {
+     "player": "Pete Browning",
+     "pos": "CF",
+     "ab": 2,
+     "r": 1,
+     "h": 1,
+     "rbi": 0,
+     "bb": 1,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 1,
+     "cs": 0
+    },
+    {
+     "player": "George Gore",
+     "pos": "CF",
+     "ab": 1,
+     "r": 1,
+     "h": 1,
+     "rbi": 1,
+     "bb": 1,
+     "so": 0,
+     "2b": 1,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Roger Connor",
+     "pos": "1B",
+     "ab": 3,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 1
+    },
+    {
+     "player": "Bill Phillips",
+     "pos": "1B",
+     "ab": 2,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 1,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Ned Hanlon",
+     "pos": "LF",
+     "ab": 3,
+     "r": 1,
      "h": 2,
      "rbi": 1,
      "bb": 0,
@@ -387,17 +602,106 @@
      "2b": 1,
      "3b": 0,
      "hr": 0,
-     "sb": 1,
+     "sb": 0,
      "cs": 0
     },
     {
-     "player": "Hick Carpenter",
-     "pid": "carpehi01",
-     "pos": "3B",
-     "ab": 5,
+     "player": "John Reilly",
+     "pos": "LF",
+     "ab": 2,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Buck Ewing",
+     "pos": "C",
+     "ab": 2,
      "r": 1,
-     "h": 2,
-     "rbi": 1,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 1,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "John Kerins",
+     "pos": "C",
+     "ab": 2,
+     "r": 1,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Chicken Wolf",
+     "pos": "RF",
+     "ab": 3,
+     "r": 1,
+     "h": 1,
+     "rbi": 2,
+     "bb": 0,
+     "so": 1,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 1,
+     "cs": 1
+    },
+    {
+     "player": "Fred Mann",
+     "pos": "RF",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 1,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 1
+    },
+    {
+     "player": "Hick Carpenter",
+     "pos": "3B",
+     "ab": 3,
+     "r": 1,
+     "h": 3,
+     "rbi": 3,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 1,
+     "sb": 0,
+     "cs": 1
+    },
+    {
+     "player": "Arlie Latham",
+     "pos": "3B",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
      "bb": 0,
      "so": 0,
      "2b": 0,
@@ -408,30 +712,268 @@
     },
     {
      "player": "Jack Glasscock",
-     "pid": "glassja01",
      "pos": "SS",
-     "ab": 4,
-     "r": 3,
-     "h": 2,
-     "rbi": 1,
-     "bb": 1,
+     "ab": 2,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
      "so": 0,
-     "2b": 1,
-     "3b": 1,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 1,
+     "cs": 0
+    },
+    {
+     "player": "Germany Smith",
+     "pos": "SS",
+     "ab": 2,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 1,
+     "2b": 0,
+     "3b": 0,
      "hr": 0,
      "sb": 0,
      "cs": 0
     },
     {
-     "player": "Bob Caruthers",
-     "pid": "carutbo01",
-     "pos": "P",
-     "ab": 4,
-     "r": 2,
+     "player": "Sam Barkley",
+     "pos": "2B",
+     "ab": 2,
+     "r": 0,
      "h": 1,
-     "rbi": 2,
+     "rbi": 0,
      "bb": 0,
-     "so": 1,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 1,
+     "cs": 0
+    },
+    {
+     "player": "Bid McPhee",
+     "pos": "2B",
+     "ab": 2,
+     "r": 0,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 1
+    },
+    {
+     "player": "Bob Caruthers",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Henry Boyle",
+     "pos": "P",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Charley Radbourn",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Mickey Welch",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Bobby Mathews",
+     "pos": "P",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Henry Porter",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Charlie Getzien",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Jim Whitney",
+     "pos": "P",
+     "ab": 1,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Toad Ramsey",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Larry McKeon",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Stump Wiedman",
+     "pos": "P",
+     "ab": 1,
+     "r": 1,
+     "h": 1,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Frank Foreman",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "John Healy",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
+     "2b": 0,
+     "3b": 0,
+     "hr": 0,
+     "sb": 0,
+     "cs": 0
+    },
+    {
+     "player": "Jumbo McGinnis",
+     "pos": "P",
+     "ab": 0,
+     "r": 0,
+     "h": 0,
+     "rbi": 0,
+     "bb": 0,
+     "so": 0,
      "2b": 0,
      "3b": 0,
      "hr": 0,
@@ -440,28 +982,26 @@
     }
    ],
    "totals": {
-    "ab": 44,
-    "r": 15,
-    "h": 19,
-    "rbi": 13,
-    "bb": 2,
+    "ab": 36,
+    "r": 8,
+    "h": 16,
+    "rbi": 7,
+    "bb": 3,
     "so": 2,
     "2b": 4,
-    "3b": 1,
-    "hr": 0,
-    "sb": 3,
-    "cs": 1
+    "3b": 0,
+    "hr": 1,
+    "sb": 4,
+    "cs": 5
    },
    "footnotes": {
-    "2B": "P.Browning 2 (2), S.Barkley (1), J.Glasscock (1)",
-    "3B": "J.Glasscock (1)",
-    "RBI": "P.Browning 4, R.Connor 1, C.Wolf 3, S.Barkley 1, H.Carpenter 1, J.Glasscock 1, B.Caruthers 2",
-    "2-Out RBI": "P.Browning 3, H.Carpenter",
-    "HBP": "P.Browning",
-    "SH": "B.Caruthers",
-    "SB": "R.Connor (1), C.Wolf (1), S.Barkley (1)",
-    "CS": "C.Wolf (1)",
-    "E": "P.Browning (1), N.Hanlon 3 (3)"
+    "2B": "G.Gore (1), B.Phillips (1), N.Hanlon (1), B.Ewing (1)",
+    "HR": "H.Carpenter (1)",
+    "RBI": "G.Gore, N.Hanlon, C.Wolf 2, H.Carpenter 3",
+    "2-Out RBI": "H.Carpenter 2",
+    "SB": "P.Browning (1), C.Wolf (1), J.Glasscock (1), S.Barkley (1)",
+    "CS": "R.Connor (1), C.Wolf (1), F.Mann (1), H.Carpenter (1), B.McPhee (1)",
+    "E": "F.Mann (1)"
    }
   }
  },
@@ -470,76 +1010,360 @@
    "rows": [
     {
      "player": "John Clarkson",
-     "pid": "clarkjo01",
-     "decision": "L (0-1)",
-     "ip": "2.0",
-     "h": 8,
-     "r": 7,
-     "er": 7,
-     "bb": 0,
-     "so": 1,
-     "hr": 0,
-     "era": "31.50"
-    },
-    {
-     "player": "Hank O'Day",
-     "pid": "odayha01",
      "decision": "",
-     "ip": "3.0",
-     "h": 4,
-     "r": 4,
-     "er": 2,
-     "bb": 1,
+     "ip": "1.0",
+     "h": 2,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
      "so": 0,
      "hr": 0,
-     "era": "6.00"
+     "era": "0.00"
     },
     {
      "player": "Tim Keefe",
-     "pid": "keefeti01",
+     "decision": "L (0-1)",
+     "ip": "0.2",
+     "h": 2,
+     "r": 1,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Guy Hecker",
      "decision": "",
-     "ip": "3.0",
-     "h": 7,
-     "r": 4,
-     "er": 4,
+     "ip": "0.2",
+     "h": 1,
+     "r": 1,
+     "er": 1,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "13.50"
+    },
+    {
+     "player": "Charlie Ferguson",
+     "decision": "",
+     "ip": "0.2",
+     "h": 4,
+     "r": 2,
+     "er": 2,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "27.00"
+    },
+    {
+     "player": "Dave Foutz",
+     "decision": "",
+     "ip": "1.0",
+     "h": 1,
+     "r": 0,
+     "er": 0,
      "bb": 1,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Lady Baldwin",
+     "decision": "",
+     "ip": "0.2",
+     "h": 1,
+     "r": 1,
+     "er": 1,
+     "bb": 0,
      "so": 1,
      "hr": 0,
-     "era": "12.00"
+     "era": "13.50"
+    },
+    {
+     "player": "Ed Daily",
+     "decision": "",
+     "ip": "0.2",
+     "h": 1,
+     "r": 1,
+     "er": 1,
+     "bb": 0,
+     "so": 0,
+     "hr": 1,
+     "era": "13.50"
+    },
+    {
+     "player": "Dupee Shaw",
+     "decision": "",
+     "ip": "0.2",
+     "h": 1,
+     "r": 1,
+     "er": 0,
+     "bb": 1,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Billy Taylor",
+     "decision": "",
+     "ip": "0.1",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 1,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Hank O'Day",
+     "decision": "",
+     "ip": "0.2",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 1,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "John Kirby",
+     "decision": "",
+     "ip": "0.0",
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Bill Vinton",
+     "decision": "",
+     "ip": "0.1",
+     "h": 1,
+     "r": 1,
+     "er": 1,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "27.00"
+    },
+    {
+     "player": "Daisy Davis",
+     "decision": "",
+     "ip": "0.1",
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Dan Casey",
+     "decision": "",
+     "ip": "0.1",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
     }
    ],
    "totals": {
     "ip": "8.0",
-    "h": 19,
-    "r": 15,
-    "er": 13,
-    "bb": 2,
+    "h": 16,
+    "r": 8,
+    "er": 6,
+    "bb": 3,
     "so": 2,
-    "hr": 0
+    "hr": 1
    }
   },
   "AA": {
    "rows": [
     {
      "player": "Bob Caruthers",
-     "pid": "carutbo01",
-     "decision": "W (1-0)",
-     "ip": "9.0",
-     "h": 8,
-     "r": 5,
-     "er": 2,
-     "bb": 4,
-     "so": 2,
+     "decision": "",
+     "ip": "1.0",
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 1,
+     "so": 0,
      "hr": 0,
-     "era": "2.00"
+     "era": "0.00"
+    },
+    {
+     "player": "Henry Boyle",
+     "decision": "W (1-0)",
+     "ip": "1.0",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 1,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Charley Radbourn",
+     "decision": "",
+     "ip": "0.2",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Mickey Welch",
+     "decision": "",
+     "ip": "0.2",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Bobby Mathews",
+     "decision": "",
+     "ip": "0.2",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Henry Porter",
+     "decision": "",
+     "ip": "0.2",
+     "h": 1,
+     "r": 1,
+     "er": 1,
+     "bb": 1,
+     "so": 0,
+     "hr": 0,
+     "era": "13.50"
+    },
+    {
+     "player": "Charlie Getzien",
+     "decision": "",
+     "ip": "1.0",
+     "h": 1,
+     "r": 1,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Jim Whitney",
+     "decision": "",
+     "ip": "0.2",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Toad Ramsey",
+     "decision": "",
+     "ip": "0.2",
+     "h": 1,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Larry McKeon",
+     "decision": "",
+     "ip": "0.2",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 1,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Stump Wiedman",
+     "decision": "",
+     "ip": "0.1",
+     "h": 2,
+     "r": 2,
+     "er": 2,
+     "bb": 2,
+     "so": 0,
+     "hr": 0,
+     "era": "54.00"
+    },
+    {
+     "player": "Frank Foreman",
+     "decision": "",
+     "ip": "0.1",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "John Healy",
+     "decision": "",
+     "ip": "0.1",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 0,
+     "hr": 0,
+     "era": "0.00"
+    },
+    {
+     "player": "Jumbo McGinnis",
+     "decision": "SV (1)",
+     "ip": "0.1",
+     "h": 0,
+     "r": 0,
+     "er": 0,
+     "bb": 0,
+     "so": 1,
+     "hr": 0,
+     "era": "0.00"
     }
    ],
    "totals": {
     "ip": "9.0",
-    "h": 8,
-    "r": 5,
-    "er": 2,
-    "bb": 4,
+    "h": 6,
+    "r": 4,
+    "er": 3,
+    "bb": 5,
     "so": 2,
     "hr": 0
    }
@@ -552,15 +1376,17 @@
    "team": "NL",
    "plays": [
     "B.Caruthers enters the game to pitch.",
-    "D.Brouthers grounds out to 2B.",
-    "H.Richardson grounds out to 2B.",
-    "C.Jones grounds out to SS."
+    "C.Jones grounds out to SS.",
+    "D.Brouthers is issued the free pass.",
+    "A.Dalrymple flies out to CF.",
+    "H.Richardson hits a groundball single to CF. D.Brouthers advances to 3B.",
+    "J.O'Rourke grounds out to the pitcher."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
      "r": 0,
-     "h": 0,
+     "h": 1,
      "e": 0
     },
     "home": {
@@ -577,39 +1403,11 @@
    "team": "AA",
    "plays": [
     "J.Clarkson enters the game to pitch.",
-    "P.Browning grounds out to SS.",
-    "R.Connor bloops a single to LF.",
-    "R.Connor steals second base.",
-    "C.Wolf grounds a single to LCF. R.Connor scores.",
-    "C.Wolf is caught stealing 2B.",
-    "B.Ewing hits a shallow flyout to RF."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 0,
-     "h": 0,
-     "e": 0
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 1,
-     "h": 2,
-     "e": 0
-    }
-   }
-  },
-  {
-   "inning": 2,
-   "half": "Top",
-   "team": "NL",
-   "plays": [
-    "A.Dalrymple pops out to 2B.",
-    "J.O'Rourke lines out to 2B.",
-    "N.Williamson takes ball four.",
-    "N.Williamson steals second base.",
-    "J.Ward hits an infield single to 3B.",
-    "P.Hotaling hits into a 6-4 fielder's choice."
+    "P.Browning grounds out to 3B.",
+    "R.Connor hits a groundball single to CF.",
+    "R.Connor is caught trying to steal 2B.",
+    "N.Hanlon skies one to CF that falls in for a double.",
+    "B.Ewing flies out to deep LCF."
    ],
    "score_after": {
     "away": {
@@ -620,7 +1418,7 @@
     },
     "home": {
      "team": "1885 AA",
-     "r": 1,
+     "r": 0,
      "h": 2,
      "e": 0
     }
@@ -628,21 +1426,13 @@
   },
   {
    "inning": 2,
-   "half": "Bottom",
-   "team": "AA",
+   "half": "Top",
+   "team": "NL",
    "plays": [
-    "N.Hanlon grounds a single to RCF.",
-    "S.Barkley hits a laser beam into CF for a double. N.Hanlon scores.",
-    "H.Carpenter flies out to LCF. S.Barkley is safe at 3B in a close play.",
-    "J.Glasscock hits a triple. S.Barkley scores.",
-    "B.Caruthers lines a single to RF. J.Glasscock scores.",
-    "P.Browning is plunked in the arm by a pitch.",
-    "R.Connor hits an infield single to SS.",
-    "C.Wolf grounds a single to LF. B.Caruthers scores. P.Browning scores.",
-    "C.Wolf swipes 2B.",
-    "B.Ewing takes strike 3 looking.",
-    "J.Clarkson uncorks a wild pitch and all runners advance. R.Connor scores.",
-    "N.Hanlon grounds out to SS."
+    "H.Boyle enters the game to pitch.",
+    "N.Williamson takes strike 3 looking.",
+    "P.Hotaling flies out to LF.",
+    "J.Ward pops out to 3B."
    ],
    "score_after": {
     "away": {
@@ -653,224 +1443,276 @@
     },
     "home": {
      "team": "1885 AA",
-     "r": 7,
-     "h": 8,
+     "r": 0,
+     "h": 2,
      "e": 0
     }
    }
   },
   {
-   "inning": 3,
-   "half": "Top",
-   "team": "NL",
-   "plays": [
-    "C.Anson enters the game as a pinch-hitter for J.Clarkson.",
-    "C.Anson hits a line drive single to LF.",
-    "D.Brouthers pops out to 2B.",
-    "N.Hanlon misplays a deep drive and H.Richardson reaches via the 2-base error.",
-    "C.Jones hits a line drive single to RCF. C.Anson scores. H.Richardson scores.",
-    "C.Jones is nailed stealing 2B.",
-    "N.Hanlon has the ball ricochet off his glove and A.Dalrymple reaches on a 2-base error.",
-    "J.O'Rourke strikes out looking."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 2,
-     "h": 3,
-     "e": 0
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 7,
-     "h": 8,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 3,
-   "half": "Bottom",
-   "team": "AA",
-   "plays": [
-    "H.O'Day enters the game to pitch.",
-    "H.Richardson fields the groundball but makes a bad throw to 1B. S.Barkley reaches on the throwing error.",
-    "S.Barkley steals 2B.",
-    "H.Carpenter pops out to SS.",
-    "J.Glasscock flies out to LF. S.Barkley is safe at 3B in a close play.",
-    "C.Jones misplays a lazy flyball and B.Caruthers reaches on the error. S.Barkley scores.",
-    "P.Browning hits a flyball double to CF. B.Caruthers scores.",
-    "R.Connor takes ball four.",
-    "C.Wolf hits a shallow flyout to LF."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 2,
-     "h": 3,
-     "e": 2
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 9,
-     "h": 9,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 4,
-   "half": "Top",
-   "team": "NL",
-   "plays": [
-    "N.Williamson flies out to RF.",
-    "J.Ward pops out to 3B.",
-    "P.Hotaling hits a line drive single to LF.",
-    "H.O'Day strikes out swinging."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 2,
-     "h": 4,
-     "e": 2
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 9,
-     "h": 9,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 4,
-   "half": "Bottom",
-   "team": "AA",
-   "plays": [
-    "B.Ewing grounds out to 2B.",
-    "C.Jones botches a routine flyball and N.Hanlon reaches on the error.",
-    "S.Barkley hits a shallow flyout to RCF.",
-    "H.Carpenter grounds out to SS."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 2,
-     "h": 4,
-     "e": 3
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 9,
-     "h": 9,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 5,
-   "half": "Top",
-   "team": "NL",
-   "plays": [
-    "D.Brouthers flies out to deep CF.",
-    "H.Richardson smokes a line drive single to LF.",
-    "C.Jones lines a single to LF.",
-    "A.Dalrymple flies out to RCF. C.Wolf's throw is off the mark up the 1B line and H.Richardson scores.",
-    "J.O'Rourke flies out to deep RF."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 3,
-     "h": 6,
-     "e": 3
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 9,
-     "h": 9,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 5,
-   "half": "Bottom",
-   "team": "AA",
-   "plays": [
-    "J.Glasscock rips a liner to LCF for a double.",
-    "B.Caruthers hits a sacrifice bunt to the left side of the mound. All runners advance.",
-    "P.Browning bloops a double to LCF. J.Glasscock scores.",
-    "R.Connor hits a line drive single to LF. P.Browning scores.",
-    "C.Wolf pops out to 3B.",
-    "B.Ewing hits a shallow flyout to LF."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 3,
-     "h": 6,
-     "e": 3
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 11,
-     "h": 12,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 6,
-   "half": "Top",
-   "team": "NL",
-   "plays": [
-    "N.Williamson walks.",
-    "J.Ward pops out to 2B.",
-    "P.Hotaling grounds into a 4-6-3 double play."
-   ],
-   "score_after": {
-    "away": {
-     "team": "1885 NL",
-     "r": 3,
-     "h": 6,
-     "e": 3
-    },
-    "home": {
-     "team": "1885 AA",
-     "r": 11,
-     "h": 12,
-     "e": 2
-    }
-   }
-  },
-  {
-   "inning": 6,
+   "inning": 2,
    "half": "Bottom",
    "team": "AA",
    "plays": [
     "T.Keefe enters the game to pitch.",
-    "N.Hanlon hits a shallow flyout to RCF.",
-    "S.Barkley hits a Texas League single to LF.",
-    "H.Carpenter lines a single to CF.",
-    "J.Glasscock draws the walk.",
-    "B.Caruthers grounds out to SS. S.Barkley scores.",
-    "P.Browning smokes a line drive single to LCF. H.Carpenter scores. J.Glasscock scores.",
-    "R.Connor grounds out to 1B."
+    "N.Williamson fields the groundball but makes a bad throw to 1B. C.Wolf reaches on the throwing error.",
+    "C.Wolf steals 2B.",
+    "H.Carpenter grounds it thru the hole to LF for a single. C.Wolf scores.",
+    "H.Carpenter is nailed stealing 2B.",
+    "J.Glasscock grounds it past the mound into CF for a single.",
+    "J.Glasscock steals second base.",
+    "S.Barkley flies out to RCF.",
+    "G.Hecker enters the game to pitch.",
+    "H.Boyle pops out to SS."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
-     "r": 3,
-     "h": 6,
-     "e": 3
+     "r": 0,
+     "h": 1,
+     "e": 1
     },
     "home": {
      "team": "1885 AA",
-     "r": 14,
-     "h": 15,
+     "r": 1,
+     "h": 4,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 3,
+   "half": "Top",
+   "team": "NL",
+   "plays": [
+    "C.Radbourn enters the game to pitch.",
+    "G.Hecker grounds out to SS.",
+    "C.Jones flies out to LF.",
+    "M.Welch enters the game to pitch.",
+    "D.Brouthers grounds out to SS."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 0,
+     "h": 1,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 1,
+     "h": 4,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 3,
+   "half": "Bottom",
+   "team": "AA",
+   "plays": [
+    "P.Browning grounds it thru the hole to LF for a single.",
+    "P.Browning swipes 2B.",
+    "R.Connor flies out to LCF.",
+    "C.Ferguson enters the game to pitch.",
+    "N.Hanlon grounds it thru the hole to LF for a single. P.Browning scores.",
+    "B.Ewing smokes a linedrive double down the leftfield line.",
+    "C.Wolf lines a single to LF. N.Hanlon scores. B.Ewing scores.",
+    "C.Wolf is caught stealing 2B.",
+    "H.Carpenter grounds a single to RF.",
+    "J.Glasscock grounds out to the pitcher."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 0,
+     "h": 1,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 4,
+     "h": 9,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 4,
+   "half": "Top",
+   "team": "NL",
+   "plays": [
+    "A.Dalrymple grounds out to SS.",
+    "B.Mathews enters the game to pitch.",
+    "H.Richardson grounds out to SS.",
+    "J.O'Rourke grounds out to SS."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 0,
+     "h": 1,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 4,
+     "h": 9,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 4,
+   "half": "Bottom",
+   "team": "AA",
+   "plays": [
+    "D.Foutz enters the game to pitch.",
+    "S.Barkley grounds it thru the hole to LF for a single.",
+    "S.Barkley steals 2B.",
+    "B.Mathews grounds out to SS.",
+    "P.Browning is issued the free pass.",
+    "R.Connor grounds into a 5-4-3 double play."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 0,
+     "h": 1,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 4,
+     "h": 10,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 5,
+   "half": "Top",
+   "team": "NL",
+   "plays": [
+    "B.Phillips enters the game at 1B as a defensive replacement.",
+    "J.Kerins enters the game at C as a defensive replacement.",
+    "G.Smith enters the game at SS as a defensive replacement.",
+    "B.McPhee enters the game at 2B as a defensive replacement.",
+    "H.Porter enters the game to pitch.",
+    "N.Williamson grounds out to 2B.",
+    "P.Hotaling takes ball four.",
+    "J.Ward smokes a line drive single to RCF. P.Hotaling advances to 3B.",
+    "D.Foutz grounds out to SS. P.Hotaling scores.",
+    "C.Getzien enters the game to pitch.",
+    "C.Jones flies out to deep RCF."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 1,
+     "h": 2,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 4,
+     "h": 10,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 5,
+   "half": "Bottom",
+   "team": "AA",
+   "plays": [
+    "C.Anson enters the game at 1B as a defensive replacement.",
+    "P.Smith enters the game at 2B as a defensive replacement.",
+    "K.Kelly enters the game at C as a defensive replacement.",
+    "C.Nelson enters the game at SS as a defensive replacement.",
+    "L.Baldwin enters the game to pitch.",
+    "N.Hanlon flies out to deep RCF.",
+    "J.Kerins hits a groundball single to CF.",
+    "C.Wolf takes strike 3 looking.",
+    "E.Daily enters the game to pitch.",
+    "H.Carpenter launches a 2-run homer to LCF.",
+    "G.Smith grounds out to the pitcher."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 1,
+     "h": 2,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 6,
+     "h": 12,
+     "e": 0
+    }
+   }
+  },
+  {
+   "inning": 6,
+   "half": "Top",
+   "team": "NL",
+   "plays": [
+    "G.Gore enters the game at CF as a defensive replacement.",
+    "J.Reilly enters the game at LF as a defensive replacement.",
+    "F.Mann enters the game at RF as a defensive replacement.",
+    "A.Latham enters the game at 3B as a defensive replacement.",
+    "F.Mann misplays a lazy flyball and C.Anson reaches on the error.",
+    "A.Dalrymple grounds it past the mound into CF for a single. C.Anson advances to 3B.",
+    "A.Dalrymple is nailed stealing 2B.",
+    "P.Smith grounds out to SS. C.Anson scores.",
+    "J.Whitney enters the game to pitch.",
+    "K.Kelly pops out to 3B."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 2,
+     "h": 3,
+     "e": 1
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 6,
+     "h": 12,
+     "e": 1
+    }
+   }
+  },
+  {
+   "inning": 6,
+   "half": "Bottom",
+   "team": "AA",
+   "plays": [
+    "P.Hines enters the game at CF as a defensive replacement.",
+    "E.Andrews enters the game at RF as a defensive replacement.",
+    "E.Sutton enters the game at 3B as a defensive replacement.",
+    "J.Rowe enters the game at LF as a defensive replacement.",
+    "B.McPhee hits a shallow flyout to LCF.",
+    "D.Shaw enters the game to pitch.",
+    "J.Whitney grounds out to SS.",
+    "G.Gore takes ball four.",
+    "B.Phillips hits a flyball double to RF.",
+    "P.Hines misplays a lazy flyball and J.Reilly reaches on the error. G.Gore scores.",
+    "J.Kerins grounds out to the pitcher."
+   ],
+   "score_after": {
+    "away": {
+     "team": "1885 NL",
+     "r": 2,
+     "h": 3,
      "e": 2
+    },
+    "home": {
+     "team": "1885 AA",
+     "r": 7,
+     "h": 13,
+     "e": 1
     }
    }
   },
@@ -879,24 +1721,23 @@
    "half": "Top",
    "team": "NL",
    "plays": [
-    "N.Hanlon misplays a lazy flyball and T.Keefe reaches on the error.",
-    "D.Brouthers grounds to 3B. They get the force at 2B, but the batter beats the throw to 1B to avoid the DP.",
-    "H.Richardson grounds out to 3B.",
-    "C.Jones skies one to LF that falls in for a double. D.Brouthers scores.",
-    "A.Dalrymple grounds out to 1B."
+    "E.Sutton grounds out to 3B.",
+    "T.Ramsey enters the game to pitch.",
+    "J.Rowe hits a groundball single to CF.",
+    "C.Nelson grounds into a 5-4-3 double play."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
-     "r": 4,
-     "h": 7,
-     "e": 3
+     "r": 2,
+     "h": 4,
+     "e": 2
     },
     "home": {
      "team": "1885 AA",
-     "r": 14,
-     "h": 15,
-     "e": 3
+     "r": 7,
+     "h": 13,
+     "e": 1
     }
    }
   },
@@ -905,25 +1746,25 @@
    "half": "Bottom",
    "team": "AA",
    "plays": [
-    "C.Wolf hits an infield single to SS.",
-    "B.Ewing flies out to LF.",
-    "N.Hanlon bloops a single to CF.",
-    "S.Barkley hits a shallow flyout to CF.",
-    "H.Carpenter hits a line drive single to LF. C.Wolf scores.",
-    "J.Glasscock hits a shallow flyout to LF."
+    "B.Taylor enters the game to pitch.",
+    "F.Mann is issued the free pass.",
+    "A.Latham flies out to deep CF.",
+    "H.O'Day enters the game to pitch.",
+    "F.Mann is caught trying to steal 2B.",
+    "G.Smith strikes out swinging."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
-     "r": 4,
-     "h": 7,
-     "e": 3
+     "r": 2,
+     "h": 4,
+     "e": 2
     },
     "home": {
      "team": "1885 AA",
-     "r": 15,
-     "h": 18,
-     "e": 3
+     "r": 7,
+     "h": 13,
+     "e": 1
     }
    }
   },
@@ -932,23 +1773,28 @@
    "half": "Top",
    "team": "NL",
    "plays": [
-    "J.O'Rourke lines out to 2B.",
-    "N.Williamson flies out to deep LF.",
-    "J.Ward hits a flyball double to RCF.",
-    "P.Hotaling grounds out to 1B."
+    "L.McKeon enters the game to pitch.",
+    "H.O'Day takes ball four.",
+    "P.Hines grounds into a 5-4-3 double play.",
+    "S.Wiedman enters the game to pitch.",
+    "C.Anson draws the walk.",
+    "E.Andrews draws the walk.",
+    "P.Smith bloops a single to LCF. C.Anson scores. E.Andrews advances to 3B.",
+    "K.Kelly grounds it thru the hole to LF for a single. E.Andrews scores. P.Smith advances to 3B.",
+    "E.Sutton grounds out to the pitcher."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
      "r": 4,
-     "h": 8,
-     "e": 3
+     "h": 6,
+     "e": 2
     },
     "home": {
      "team": "1885 AA",
-     "r": 15,
-     "h": 18,
-     "e": 3
+     "r": 7,
+     "h": 13,
+     "e": 1
     }
    }
   },
@@ -957,23 +1803,29 @@
    "half": "Bottom",
    "team": "AA",
    "plays": [
-    "B.Caruthers swings and misses for strike 3.",
-    "P.Browning grounds out to 3B.",
-    "R.Connor hits a flyball single to RF.",
-    "C.Wolf fouls out to the C along the screen."
+    "J.Kirby enters the game to pitch.",
+    "B.McPhee hits an infield single to SS.",
+    "B.Vinton enters the game to pitch.",
+    "B.McPhee is nailed stealing 2B.",
+    "S.Wiedman smokes a line drive single to RCF.",
+    "D.Davis enters the game to pitch.",
+    "G.Gore rips a liner to LCF for a double. S.Wiedman scores.",
+    "B.Phillips grounds out to 1B.",
+    "D.Casey enters the game to pitch.",
+    "J.Reilly grounds out to 2B."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
      "r": 4,
-     "h": 8,
-     "e": 3
+     "h": 6,
+     "e": 2
     },
     "home": {
      "team": "1885 AA",
-     "r": 15,
-     "h": 19,
-     "e": 3
+     "r": 8,
+     "h": 16,
+     "e": 1
     }
    }
   },
@@ -982,28 +1834,32 @@
    "half": "Top",
    "team": "NL",
    "plays": [
-    "K.Kelly enters the game as a pinch-hitter for T.Keefe.",
-    "K.Kelly takes ball four.",
-    "D.Brouthers hits a shallow flyout to LCF.",
-    "H.Richardson grounds out to SS.",
-    "P.Browning can't handle a flyball and C.Jones reaches on the error. K.Kelly scores.",
-    "A.Dalrymple walks.",
-    "J.O'Rourke flies out to RCF."
+    "F.Foreman enters the game to pitch.",
+    "J.Rowe grounds out to 3B.",
+    "J.Healy enters the game to pitch.",
+    "C.Nelson grounds out to 1B.",
+    "J.McGinnis enters the game to pitch.",
+    "D.Casey is frozen on strike 3."
    ],
    "score_after": {
     "away": {
      "team": "1885 NL",
-     "r": 5,
-     "h": 8,
-     "e": 3
+     "r": 4,
+     "h": 6,
+     "e": 2
     },
     "home": {
      "team": "1885 AA",
-     "r": 15,
-     "h": 19,
-     "e": 4
+     "r": 8,
+     "h": 16,
+     "e": 1
     }
    }
   }
- ]
+ ],
+ "player_of_game": {
+  "player": "Hick Carpenter",
+  "team": "AA",
+  "note": "homers, 3 RBI"
+ }
 }

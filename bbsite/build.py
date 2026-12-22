@@ -1835,13 +1835,35 @@ def main():
             for row in team_data.get("rows", []):
                 row["pid"] = name_to_pid.get(row["player"])
 
+    ASG_LEAGUE_NAME = {"AA": "American Association", "NL": "National League"}
     allstar_game_seasons = set()
+    allstar_summary_by_season = {}
     for season in seasons:
         asg_path = os.path.join(DATA_DIR, str(season), "allstar_game.json")
         if os.path.exists(asg_path):
             with open(asg_path, encoding="utf-8") as f:
                 game_data = json.load(f)
             resolve_pids(game_data)
+            # Display the full league names ("1885 American Association All-Stars") instead of "1885 AA".
+            full = {code: f"{season} {name} All-Stars" for code, name in ASG_LEAGUE_NAME.items()}
+            short = {f"{season} {code}": full[code] for code in ASG_LEAGUE_NAME}
+            for lsrow in game_data["linescore"]["rows"]:
+                lsrow["label"] = full.get(lsrow["team"], lsrow["label"])
+            for half in game_data.get("playbyplay", []):
+                half["team"] = full.get(half["team"], half["team"])
+                for side in ("away", "home"):
+                    sa = half.get("score_after", {}).get(side)
+                    if sa: sa["team"] = short.get(sa["team"], sa["team"])
+            pog = game_data.get("player_of_game")
+            if pog: pog["team"] = ASG_LEAGUE_NAME.get(pog["team"], pog["team"])
+            rows = sorted(game_data["linescore"]["rows"], key=lambda r: -r["R"])
+            n_inn = len(game_data["linescore"]["innings"])
+            allstar_summary_by_season[season] = {
+                "result": f'{rows[0]["label"].split(" ", 1)[1]} {rows[0]["R"]}, {rows[1]["label"].split(" ", 1)[1]} {rows[1]["R"]}'
+                          + (f" ({n_inn} innings)" if n_inn > 9 else ""),
+                "location": (game_data.get("location") or "").split(" (")[0],
+                "pog": pog,
+            }
             write(f"allstar-game/{season}.html", "allstar_game.html", season=season, game=game_data)
             allstar_game_seasons.add(season)
 
@@ -1895,6 +1917,7 @@ def main():
               leagues=year_leagues_ctx[season], season=season,
               categories=awards_by_season[season],
               has_allstar_game=season in allstar_game_seasons,
+              allstar=allstar_summary_by_season.get(season),
               postseason=postseason_by_season.get(season),
               has_draft=season in draft_by_season,
               trades=trades_by_season.get(season, []),

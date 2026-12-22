@@ -42,6 +42,15 @@ def ab(name):
 
 BAT = {dn(r["Player"]): r for r in csv.DictReader(open(os.path.join(D, "batting.csv")))}
 PIT = {dn(r["Player"]): r for r in csv.DictReader(open(os.path.join(D, "pitching.csv")))}
+# Older seasons (1885) lack PA / BFP / pitcher HBP: rebuild them from the counting stats.
+for r in BAT.values():
+    if not str(r.get("PA") or "").strip():
+        r["PA"] = str(num(r.get("AB")) + num(r.get("BB")) + num(r.get("HBP")) + num(r.get("SF")) + num(r.get("SH")))
+for r in PIT.values():
+    if not str(r.get("BFP") or "").strip():
+        ip = num(r.get("IP")); outs = round(ip * 3)
+        r["BFP"] = str(outs + num(r.get("H")) + num(r.get("BB")))
+        r["_no_hbp"] = True
 
 # ---- league baselines -------------------------------------------------------------------
 lg = defaultdict(float)
@@ -76,9 +85,9 @@ def batter_rates(name):
 
 def pitcher_rates(name):
     r = PIT[name]; bf = num(r["BFP"]); w = 150
-    h, hr, bb, so, hbp = num(r["H"]), num(r["HR"]), num(r["BB"]), num(r["SO"]), num(r["HBP"])
+    h, hr, bb, so, hbp = num(r["H"]), num(r["HR"]), num(r["BB"]), num(r["SO"]), num(r.get("HBP"))
     bip = max(bf - bb - hbp - so - hr, 1)
-    return {"bb": shrink(bb, bf, L["bb"], w), "hbp": shrink(hbp, bf, L["hbp"], w),
+    return {"bb": shrink(bb, bf, L["bb"], w), "hbp": L["hbp"] if r.get("_no_hbp") else shrink(hbp, bf, L["hbp"], w),
             "so": shrink(so, bf, L["so"], w), "hr": shrink(hr, bf, L["hr"], w),
             "hit_bip": shrink(h - hr, bip, L["hit_bip"], w), "wp": (num(r.get("WP")) + 2) / (bf + 200)}
 
