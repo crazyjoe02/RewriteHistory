@@ -20,8 +20,9 @@ for blk in text.split("@@@ GID ")[1:]:
     (ia, an), (ih, hn) = pos[0], pos[1]
     atoks = ls[ia+len(an):ih].split(); htoks = ls[ih+len(hn):].split()
     alabel, hlabel = norm(an), norm(hn)
-    line = {'a':[int(x) for x in atoks[:9]], 'h':[None if x=='x' else int(x) for x in htoks[:9]]}
-    rhe = {'a':[int(x) for x in atoks[9:12]], 'h':[int(x) for x in htoks[9:12]]}
+    ni = len(atoks)-3
+    line = {'a':[int(x) for x in atoks[:ni]], 'h':[None if x=='x' else int(x) for x in htoks[:ni]]}
+    rhe = {'a':[int(x) for x in atoks[ni:ni+3]], 'h':[int(x) for x in htoks[ni:ni+3]]}
     # PBP
     k = 3; pbp = []; half_team = None; ibb = {'a':[], 'h':[]}
     while L[k].startswith("### ") or not (norm(L[k]) in (alabel, hlabel) and L[k+1].startswith("Basic View")):
@@ -31,6 +32,20 @@ for blk in text.split("@@@ GID ")[1:]:
         if m: ibb[half_team].append(m.group(1))
         k += 1
     open(f"/tmp/g1887box{gnum}/{gid}.md","w").write("\n".join(pbp)+"\n")
+    # WIS line score shows only the last 10 innings; rebuild early innings from PBP
+    nin = max(int(re.match(r"### Inning (\d+)", x).group(1)) for x in pbp if x.startswith("###"))
+    if nin > len(line['a']):
+        runs = {}; cur = None
+        for x in pbp:
+            if x.startswith("###"):
+                m2 = re.match(r"### Inning (\d+) - (.*)", x); cur = (int(m2.group(1)), 'a' if norm(m2.group(2))==alabel else 'h'); runs[cur] = 0; continue
+            n = x.count(' scores')
+            if re.search(r'homer|homerun|grand slam', x):
+                mm = re.search(r'(\d)-run', x); n += int(mm.group(1)) if mm else (4 if 'grand slam' in x else 1)
+            runs[cur] += n
+        k = nin - len(line['a'])
+        for t in 'ah': line[t] = [runs.get((i, t), 0) for i in range(1, k+1)] + line[t]
+        print("  prepended innings 1 -", k, "from PBP")
     # tables
     side = {}; cur = None; mode = None
     for s in L[k:]:
